@@ -33,11 +33,17 @@ jobs:
         uses: actions/checkout@v4
       - name: Setup Pages
         uses: actions/configure-pages@v5
+      - name: Prepare the public article
+        run: |
+          article=smartPortfolios/docs/smartPortfolios.html
+          mkdir -p _site/smartPortfolios/docs
+          cp "$article" "_site/$article"
+          cp "$article" _site/smartPortfolios.html
+          cp "$article" _site/index.html
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          # Upload entire repository
-          path: '.'
+          path: _site
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
