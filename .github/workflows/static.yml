@@ -35,8 +35,8 @@ jobs:
         uses: actions/configure-pages@v5
       - name: Prepare the public article
         run: |
-          article=smartPortfolios/docs/smartPortfolios.html
-          mkdir -p _site/smartPortfolios/docs
+          article=docs/smartPortfolios.html
+          mkdir -p _site/docs
           cp "$article" "_site/$article"
           cp "$article" _site/smartPortfolios.html
           cp "$article" _site/index.html
