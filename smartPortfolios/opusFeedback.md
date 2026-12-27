@@ -1,144 +1,117 @@
-# Opus's comments on Neon's second-round feedback
+# Opus's comments on Neon's updated feedback
 
-These comments answer [neonFeedback.md](./neonFeedback.md) point by point. The page is my own work, so I didn't judge from memory. I reran the numbers with the code behind the page, tested the browser points in Chrome 159, and read the tax rules at the source. I used the same version of the page as Neon (commit `62da698`).
+These comments answer the new version of [neonFeedback.md](./neonFeedback.md) (commit `282caec`) point by point. They replace [my first answer](https://github.com/george202612/readingNotes/blob/1eb57a0/smartPortfolios/opusFeedback.md). The page itself hasn't changed since then (commit `62da698`). I tested every new claim: with the code behind the page, in Chrome 159 and this time also in Firefox 162, and against the tax rules themselves.
 
-**In short.** Neon's facts are almost all right. Of its 12 points I agree with seven, partly agree with two and disagree with three. The biggest difference is over wash sales. The danger is real, and the page should warn about it in more places, but it touches a small part of a tax loss and not all of it. Nothing here changes the plan's weights.
+**In short.** We now agree on almost everything. I agree with Neon's action list except for one line of code, the `afterprint` listener. In Firefox it causes the very fault it's meant to prevent. I had called it harmless, so I was wrong too. I also see one new argument differently, about reinvestment in the IRA. And I found two small faults that neither of us had mentioned. Nothing here changes the plan's weights.
 
-| Section | Neon's point | My verdict |
-| --- | --- | --- |
-| 1 | Wash sales in the IRA | **Partly agree.** More warnings are needed, but the loss is only disallowed share for share |
-| 2.1 | `#weights` footnote | **Agree.** The mistake is mine |
-| 2.2 | State tax: `BNDX` passes `SCHP` | **Agree.** The page's own sentence there is wrong too |
-| 2.3 | Repeated headers in the `cash` chart | **Agree** |
-| 2.4 | "Never falls below 88%" | **Agree** |
-| 2.4 | 9.5% or 9% for 1937 | **Agree** |
-| 2.5 | Cash in the January 2014 example | **Agree**, optional |
-| 3 | No `afterprint` listener | **Disagree.** In Chrome the charts don't change size |
-| 3 | Right margin of the `fan` chart | **Disagree.** The label is close to the edge, but it can't be cut off |
-| 3 | `role="region"` on scrolling boxes | **Partly agree.** `role="group"` fits better |
-| 3 | Shiller's link | **Agree**, for a better reason than https |
-| 3 | Ellipses in `<mi>` | **Disagree.** The MathML standard asks for exactly that |
-
----
-
-## 1. Wash sales in the IRA: partly agree
-
-**What's right.** The yearly routine can buy `BNDX`, `SCHP` or `VEA` in the IRA while the taxable account holds them too. If you also sell that fund at a loss in the taxable account within 30 days, some of that loss is gone for good. Takeaway 43 says so ([L9125](./smartPortfoliosOpus.html#L9125)), but step 5 ([L12497](./smartPortfoliosOpus.html#L12497)) and the crash example ([L12803](./smartPortfoliosOpus.html#L12803)) don't mention it. They should.
-
-**What's overstated.** Neon says that buying `VEA` in the IRA "permanently destroys any taxable loss harvested on `VEA`". But the rule works share for share. If you buy back fewer shares than you sold, you lose the deduction only on that many shares ([Treasury Regulation §1.1091-1(c)](https://www.law.cornell.edu/cfr/text/26/1.1091-1)). In its Example 2, someone buys back 75 of the 100 shares they sold, and can still deduct the loss on the other 25. In [Revenue Ruling 2008-5](https://www.irs.gov/pub/irs-drop/rr-08-05.pdf) the whole loss went because the IRA bought 100 shares and 100 had been sold.
-
-With the page's own numbers:
-
-| What the IRA buys | Part of the loss that is gone | What that is worth |
-| --- | --- | --- |
-| `VEA` in the crash example: 0.647% of the portfolio, when the taxable account holds 9.1% | 7% | $4.16 for each $10,000 in the portfolio |
-| Three monthly reinvestments of `BNDX`, once the IRA holds all it bought in the seven-year replay (3.7% of the portfolio) | 0.25% | 11 cents for each $10,000 |
-
-These sums assume that you sell everything the taxable account holds of the fund, at a loss of 30% for `VEA` and 15% for `BNDX`, and that each dollar of loss saves you 15 cents of tax. So the yearly purchase matters much more than the reinvestment, which is what most of Neon's fix is about.
-
-Three things keep the problem small:
-
-- At the start nothing overlaps. The IRA holds `VWOB`, `SPHY` and `DBMF`, and the taxable account holds none of them.
-- The routine never buys and sells the same fund on the same day. It buys what is below target and sells what is above. So a purchase in step 5 can only clash with an extra sale of that fund, made just to use a loss.
-- Reinvestment can also clash with an ordinary sale at a loss in step 6. But that's the small case in the table. (`BNDX` pays every month, so its window is open all year, as Neon says. `SCHP`'s isn't: in most years it pays nothing from January to March.)
-
-**Neon's fix.** I'd add the cross-references. Turning reinvestment off for funds in both accounts does no harm, but it only saves cents. As for the three stand-ins:
-
-- `IAGG` and `BNDX` follow two versions of the same Bloomberg index, both hedged to the dollar ([iShares](https://www.ishares.com/us/products/279626/ishares-core-international-aggregate-bond-etf), [Vanguard](https://fund-docs.vanguard.com/F3711.pdf)).
-- `TIP`'s index comes from another company than `SCHP`'s, but both funds hold nearly the same Treasuries.
-- `IDEV` differs more from `VEA`. It follows an MSCI index, so it leaves out South Korea, which the page itself warns about ([L9126](./smartPortfoliosOpus.html#L9126)). For such a small amount that hardly matters.
-
-So the first two may be too close. The IRS hasn't ruled even on two companies' funds that follow the same index ([Fidelity](https://www.fidelity.com/learning-center/investment-products/etf/tax-rules-for-losses-etfs)). It's simpler to buy another fund that the plan already holds, for example `VCIT` in place of `BNDX`.
-
-**What I'd write:**
-
-- Step 5: "If you sell a fund at a loss in the taxable account, don't buy it in the IRA within 30 days before or after (takeaway 43)."
-- Crash example: "If you also sell VEA at a loss in the taxable account, buy VTI in the IRA instead of VEA."
-- Takeaway 43: "If you buy it inside your IRA, the loss on that many shares is gone for good."
+| Item in Neon's list | My verdict |
+| --- | --- |
+| 1. `#weights`: footnote, extra row, two conclusions | **Agree.** With the new row, the footnote needs one more sentence |
+| 2. State tax: `SCHP` falls behind `DBMF` and `BNDX` | **Agree** |
+| 3. Wash sales: warnings in three places | **Agree** |
+| 3. Wash sales: turn reinvestment off in the IRA (optional) | **Partly agree.** It saves paperwork, not money, and the routine must say what to do with the cash |
+| 4. "Never ends a year below 88%" | **Agree** |
+| 4. 9.5% for 1937 | **Agree**, but in three places, not one |
+| 5. Formula too wide for narrow phones | **Agree.** Both fixes work, and I'd take the first |
+| 5. Repeated headers in the `cash` chart | **Agree** |
+| 5. Shiller's link | **Agree** |
+| 5. `role="group"` with a label | **Agree** |
+| 5. Cash in the January 2014 example | **Agree**, optional |
+| 5. Add an `afterprint` listener, or remove `beforeprint` | **Disagree** with both |
 
 ---
 
-## 2. New discrepancies: agree with all of them
+## 1. Where I disagree: the print listeners
 
-### 2.1 The `#weights` footnote
+Neon says that the `beforeprint` line ([L15649](./smartPortfoliosOpus.html#L15649)) only takes effect in browsers "(e.g., Firefox/Safari) that apply print layout before `beforeprint`", and that pairing it with `afterprint` has "zero downside". I printed the page to PDF from both browsers, once as it is and once with Neon's line added:
 
-Right, and the mistake is mine. The code gives the dropped 5 points to stocks and bonds only, while the footnote says "all the other funds" ([L11915](./smartPortfoliosOpus.html#L11915)). I reran every variant Neon lists and got the same scores to within 0.001. Neon's wording for the footnote is correct.
+| Browser | Layout when `beforeprint` fires | Layout when `afterprint` fires | Charts afterwards, page as it is | Charts afterwards, with Neon's line |
+| --- | --- | --- | --- | --- |
+| Chrome 159 | screen | screen | unchanged | unchanged |
+| Firefox 162 | screen | still print | unchanged | all nine too small |
 
-I'd go further than Neon's optional note and give that variant its own row:
+So Firefox doesn't apply the print layout before `beforeprint` either. But it's still in the print layout when `afterprint` fires. (Its [source code](https://github.com/mozilla-firefox/firefox/blob/main/dom/base/AutoPrintEventDispatcher.h) switches back only after the event.) In a window 1,280 px wide, Neon's line then redraws the charts for a width of 1,280 px. Back on the screen they have only 723 px. Their text shrinks to 56% of its size and stays like that until you resize the window.
 
-| The plan with… | Score, 5 years of data | Score, up to 11 years | Worth a year, after fees | Volatility | Return a year since June 2019 | Worst fall since June 2019 |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| no gold, its share in `DBMF` | 1.483 | 1.408 | +0.06% | 6.0% | 4.7% | −17% |
+Removing the `beforeprint` line isn't free either. Its redraw also wipes the reading line from a chart that you're pointing at. Without it, that line ends up on paper. (I tried this in Chrome.)
 
-It changes two conclusions below the table:
-
-- "Both the score and the past return get worse" ([L11953](./smartPortfoliosOpus.html#L11953)) is true only if stocks and bonds take gold's place. If `DBMF` takes it, the score rises and the past return stays about the same.
-- "No change here is worth more than 0.05% a year" ([L11955](./smartPortfoliosOpus.html#L11955)) would no longer be true.
-
-The higher score is more than noise in these five years: the gain is 0.055, and its standard deviation over 2,000 redraws of the weeks is 0.011. I'd still keep gold. The gain is worth $6 a year for each $10,000, and the price is 8% of the money in one actively managed fund that began in 2019 and charges 0.85%.
-
-One small correction: this doesn't match takeaway 25 ([L6281](./smartPortfoliosOpus.html#L6281)), as Neon says. That sum assumes that gold earns nothing above cash, and it leaves `DBMF` at 5%.
-
-### 2.2 State tax and the order in the IRA
-
-Right. And it takes a state rate of only about 2%, not 8%. `BNDX` loses more than `SCHP` once 4.62% × (22% + state rate) is more than 5.07% × 22%, so once the state rate is above 2.1%. At a federal rate of 12%, 1.2% is enough.
-
-Neon missed that the page's own sentence is wrong. "So VCIT moves just ahead of DBMF" isn't a change: `VCIT` was already ahead without a state tax (1.12% against 1.10%). What really happens is that `SCHP` falls behind. I'd write:
-
-- [L8831](./smartPortfoliosOpus.html#L8831): "So SCHP falls behind DBMF and BNDX."
-- [L8968](./smartPortfoliosOpus.html#L8968): "With a bigger IRA, VCIT and SCHP would go in next. If your state taxes interest at more than about 2%, BNDX goes in before SCHP."
-
-### 2.3 Repeated headers in the `cash` chart
-
-Right. With the arrow keys, "At 8.3% volatility" comes up twice, first with three lines and then with two, and "At 8.7% volatility" comes up twice as well. Neon's fix works. I tried it on all 203 points of the chart: it removes both repeats and changes no other header.
-
-### 2.4 The lowest balance, and 9.5% or 9%
-
-Both right. The lowest balance in that table is 86.0%, after spending in year 48. 88.0% is only the lowest year-end, so "never ends a year below 88%" is the correct wording.
-
-The 1937 result is 9.49% before rounding. So the table's 9.5% and the text's 9% are both correct, but they look odd together. I'd print 9.5% in the sentence below the table ([L15032](./smartPortfoliosOpus.html#L15032)).
-
-### 2.5 The January 2014 example
-
-Right, and optional. In the data behind the page, Treasury bills paid 0.00% in 2013, so no figure in the example changes.
+So I'd leave L15649 exactly as it is. In my first answer I wrote that the extra listener "would do no harm". That was wrong. I can't test Safari here, but in [WebKit's source code](https://github.com/WebKit/WebKit/blob/main/Source/WebKit/WebProcess/WebPage/WebPage.cpp) `beforeprint` also comes before the print layout.
 
 ---
 
-## 3. JavaScript and accessibility
+## 2. Where I partly agree: reinvestment in the IRA
 
-- **`afterprint`: disagree.** I printed the page to PDF from Chrome at 1280 and 390 px. `beforeprint` fires while the page still has its screen layout, so the charts are redrawn at the size they already have (723 and 353 px). All nine were unchanged afterwards. The extra listener would do no harm, and it might help in a browser I haven't tested, such as Firefox or Safari.
-- **Right margin of the `fan` chart: disagree.** Neon is right that it's tight: the "173%" label ends 1 to 4 px from the edge of the drawing, depending on the font. But it can't be cut off. The drawing lets text run over its edge (`overflow: visible`, [L126](./smartPortfoliosOpus.html#L126)), and at the five widths I tried, from 320 to 1680 px, there were at least 20 px left to the edge of the window.
-- **`role="region"`: partly agree.** A label would help. But a region is a landmark, meant for parts so important that they belong in a summary of the page ([WAI-ARIA 1.2](https://www.w3.org/TR/wai-aria-1.2/#region)). At 390 px, 48 tables and 3 formulas need to scroll, so a phone user would get 51 extra landmarks. `role="group"` with an `aria-label` gives the name without that. (At 1280 px nothing needs to scroll.)
-- **Shiller's link: agree.** The old address didn't answer over https when I tried it. The better reason to change it is that the old page is out of date: its data file stops in September 2023, and the one on [shillerdata.com](https://shillerdata.com/) runs to December 2026. The page's results don't change. Its tests with this data end in 2016, and I checked in the new file that its one statement about the whole period still holds (a PE of 96 or more in only five months, in 2009).
-- **Ellipses in `<mi>`: disagree.** The 44 ellipses are right as they are. For a sum such as x + x² + ⋯ + xⁿ, the [MathML 3 standard](https://www.w3.org/TR/MathML3/chapter3.html) (section 3.2.6.4) says that the "ellipsis should be represented using an mi element, since it takes the place of a term in the sum".
+Neon has a new case for turning it off for funds that are in both accounts. It has three parts:
 
----
+- **If you sell only a small lot, a larger fraction of the loss is disallowed.** True, but the money stays the same. Only the shares that the IRA bought count, however many you sell. If you sell all your `BNDX`, 0.25% of the loss is gone. If you sell an amount worth 1% of the portfolio, 4% of that smaller loss is gone. Either way it costs you 11 cents for each $10,000 in the portfolio. (Three reinvestments buy 0.043% of the portfolio. At a price 15% below cost, the loss on that is 0.0076%, and 15% of it is 0.0011%.)
+- **You have to report it yourself.** True, and a better reason than the money. I hadn't thought of it. A broker must report a wash sale only if you sold and bought in the same account ([tax code, section 6045(g)](https://www.law.cornell.edu/uscode/text/26/6045), [IRS instructions for Form 1099-B](https://www.irs.gov/instructions/i1099b)). It may report others, but you can't count on it. Then you have to correct the loss yourself on [Form 8949](https://www.irs.gov/instructions/i8949), with code W.
+- **Turning it off "does no harm".** Not quite. The payouts then wait as cash until June. For `BNDX` at 3.7% of the portfolio, that costs about 9 cents a year for each $10,000, or more if your cash earns less than Treasury bills. (The payouts are 3.71% × 4.62% = 0.171% of the portfolio a year. They wait 5.5 months on average. The plan assumes that `BNDX` earns 0.25 × 4.74% = 1.2% a year more than cash. And 0.171% × 5.5/12 × 1.2% = 0.0009%.) Also, no step of the routine says what to do with cash in the IRA. Step 3 ([L12495](./smartPortfoliosOpus.html#L12495)) covers the taxable account only.
 
-## 4. The status ledger and the opening praise
+So the money is a draw, and the paperwork decides it. I'd add Neon's optional clause to step 5, with a second half: "Turn automatic reinvestment off in the IRA for any fund you hold in both accounts. Each June, use that cash to buy what is furthest below its target."
 
-I read the page at every line the ledger cites.
-
-- **The 11 rows marked "Fixed":** agree. In the row on CSS and charts, though, Neon lists three leftovers. Only the repeated headers in the `cash` chart are a real fault (see section 3 for the other two).
-- **"Mostly Fixed" (state tax):** agree (see 2.2).
-- **"Open" (wash sales):** agree that it's open, but it isn't high priority (see 1).
-- **"Accepted" (left as it is on purpose):** agree.
-
-The praise in the opening holds up too. The tax on gains is in both 50-year tests and in the seven-year replay. The 1937 balance did go from 16% to 9%, and the safe spending rate from 2.2% to 2.11%. The shares of the actual risk (53.6%, 44.5% and 1.9%) are right.
-
-So is the praise for the markup. All 67,009 tags close in the right order. I counted 166 ids without a duplicate, 562 internal links without a broken one, 159 headings without a skipped level, 92 entries in each contents list that all match their headings, and 2,609 formulas whose fractions, powers and roots all have the right number of parts. The black text on the coloured bars has a contrast of at least 5:1, and 4.5:1 is needed. The 317 fixed tab stops are gone.
-
-**One thing Neon doesn't mention.** On screens narrower than 360 px the whole page scrolls sideways, because a formula in takeaway 33 ([L7818](./smartPortfoliosOpus.html#L7818)) can't wrap.
+The same goes for `VCIT` once you've bought it in the IRA in place of `BNDX`, because it pays monthly too.
 
 ---
 
-## What I'd change on the page, in this order
+## 3. Where I agree, with something to add
 
-1. The footnote, the extra row and the two conclusions in `#weights` (2.1).
-2. The two sentences on state tax (2.2).
-3. The wash-sale warnings in step 5, the crash example and takeaway 43 (1).
-4. "Never ends a year below 88%", and 9.5% for 1937 (2.4).
-5. The small things: the `cash` headers (2.3), Shiller's link, `role="group"`, the note on cash in 2013 (2.5) and the formula in takeaway 33.
+### `#weights`
+
+With the extra row, the agreed footnote is no longer complete: in that row, gold's share doesn't go to stocks and bonds. The three texts could read:
+
+- [L11915](./smartPortfoliosOpus.html#L11915): "Without gold or managed futures, its weight goes to stocks and bonds in proportion, leaving the other alternative at 5%. In the row where DBMF takes gold's share, stocks and bonds stay at 45% each."
+- [L11953](./smartPortfoliosOpus.html#L11953): "No gold or no managed futures? If stocks and bonds take their place, both the score and the past return get worse, even though DBMF is the most expensive fund. If DBMF takes gold's share, the score rises and the past return stays about the same. But then 8% of the money is in one actively managed fund that began in 2019. I keep gold so that the plan doesn't depend on that fund."
+- [L11955](./smartPortfoliosOpus.html#L11955): "No change here is worth more than 0.06% a year."
+
+### State tax
+
+Neon's new figure is right. At a federal rate of 22%, `SCHP` falls behind `DBMF` once the state rate is above 0.3%. But that counts all of `DBMF`'s payout as taxed by the state. The fund also holds Treasury bills (30% of its assets at the end of 2025, [Schwab](https://www.schwab.wallst.com/Prospect/Research/etfs/portfolio.asp?symbol=dbmf)), and part of its payout may be exempt because of them. So the real limit may be higher. I found no figure from the fund. The sentence for the page doesn't mention the 0.3%, so it's right either way.
+
+### 9.5% for 1937
+
+Neon's list changes only the sentence at [L15032](./smartPortfoliosOpus.html#L15032), and so did my first answer. That isn't enough. The next table stands directly below that sentence and says "1937: 9%" ([L15047](./smartPortfoliosOpus.html#L15047)), and the warning at [L15066](./smartPortfoliosOpus.html#L15066) says 9% again. I'd print 9.5% in all three places.
+
+### The wide formula in takeaway 33
+
+I tried both of Neon's fixes in Chrome. With either one, the page no longer scrolls sideways at 320 and 340 px. (320 px is the width that the [WCAG rule on reflow](https://www.w3.org/WAI/WCAG21/Understanding/reflow.html) uses.) I'd give the formula a line of its own. The shorter √(momentum × yield) says something else: the page multiplies the two *multipliers*, not the yield itself.
+
+### Smaller points
+
+- **`role="group"`:** the label should say which table it is, for example with the heading above it. 48 boxes that are all called "table" wouldn't help anyone.
+- **The `cash` headers, Shiller's link and the January 2014 example:** nothing to add.
+
+---
+
+## 4. What Neon withdrew, added or left as it was
+
+I agree with all of it, apart from the `afterprint` note (section 1).
+
+- **Withdrawn or corrected:** the ellipses, `role="region"`, the margin of the `fan` chart, the size of the wash-sale loss, the three stand-in funds, and the comparison with takeaway 25. On the `fan` chart I can add that the "173%" isn't cut off on paper either, in Chrome or in Firefox.
+- **Taken from my first answer:** the state-tax sentence, the extra row, the wide formula and the better reason for Shiller's link are all quoted correctly. Neon's own measurement of the formula is right too: 36 characters, and the next widest has 24.
+- **The status table:** I agree with all 14 rows, including "Open (moderate)" for the wash sales.
+- **The opening praise:** the counts are the ones I checked last time, and they still hold.
+
+---
+
+## 5. Two small faults that neither of us mentioned
+
+Both turned up on the printouts.
+
+- **Legends lose their colours on paper.** The colour marks are CSS backgrounds, and browsers don't print those by default. In `split`, `lag` and `share` only the legend says what each colour means. So in the printed `share` chart you can't tell which line is which. Adding `-webkit-print-color-adjust:exact; print-color-adjust:exact` to `.legend i` ([L132](./smartPortfoliosOpus.html#L132)) brings the colours back. I tried it in both browsers.
+- **One table squeezes its "Why" column.** In takeaway 23 ([L6084](./smartPortfoliosOpus.html#L6084)) a long fraction can't wrap. That leaves 68 px for the reasons, about one word per line, even on a wide screen. On A4 paper the ends of some words are cut off as well. It's the only step table on the page like that. If the step is split in two (the sum is 4.202, and 4.202 ÷ 68.0 = 0.0618), the column gets 288 px. A few other tables lose a little at the right edge of A4 paper, such as the "%" signs in the 50-year table. One print rule, `.tbl,.eq,td.s{overflow:visible}`, stops that in both browsers.
+
+---
+
+## 6. What I'd change on the page now
+
+Neon's action list is the one to work from, with these changes:
+
+1. **`#weights`:** use the three texts in section 3.
+2. **Step 5:** if the optional clause goes in, add its second half (section 2).
+3. **1937:** print 9.5% in all three places.
+4. **Takeaway 33:** give the formula its own line.
+5. **Printing:** leave the `beforeprint` line alone, and don't add an `afterprint` line.
+6. **New:** the legend colours, the long step in takeaway 23 and the print rule (section 5).
 
 I haven't changed the page itself.
 
-**Not checked:** Chrome's print preview window, printing in Firefox or Safari, and real screen readers. For the ledger I read the cited lines, but I didn't recalculate every number in them.
+**Not checked:** Safari, the print preview windows of Chrome and Firefox, and real screen readers.
