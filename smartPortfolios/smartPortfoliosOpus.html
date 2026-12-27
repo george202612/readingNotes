@@ -129,7 +129,7 @@ figure.viz text.v{fill:var(--ink); font-weight:600; font-size:13px}
 figure.viz text.n{fill:var(--ink)}
 .legend{display:flex; flex-wrap:wrap; gap:.25rem 1.1rem; font-size:.88rem; margin:0 0 .6rem; padding:0; list-style:none; color:var(--ink)}
 .legend li{margin:0; display:flex; align-items:center; gap:.45rem}
-.legend i{width:12px; height:12px; border-radius:3px; flex:none}
+.legend i{width:12px; height:12px; border-radius:3px; flex:none; -webkit-print-color-adjust:exact; print-color-adjust:exact}      /* browsers leave backgrounds off the paper, and a legend is useless without its colours */
 .legend i.ln{height:3px; width:18px; border-radius:2px}
 .tip{position:absolute; pointer-events:none; background:var(--bg); color:var(--ink); border:1px solid var(--axis); border-radius:6px; padding:.45rem .6rem; font-size:.85rem; line-height:1.4; box-shadow:0 3px 12px rgba(0,0,0,.14); opacity:0; transition:opacity .1s; max-width:17rem; z-index:3}
 .tip.on{opacity:1}
@@ -175,6 +175,7 @@ main:focus{outline:none}
   h1{break-before:page} h1.title{break-before:auto}
   h2,h3{break-after:avoid} blockquote,tr,figure.viz,p.do,p.result{break-inside:avoid}
   a{color:inherit; text-decoration:none}
+  .tbl,.eq,table.steps td.s{overflow:visible}      /* paper can't scroll, so nothing may be cut off at the edge */
 }
 
 .nb{white-space:nowrap}
@@ -6081,8 +6082,13 @@ Years
 </tr>
 <tr class="even">
 <td class="n">2</td>
-<td class="s"><math><mfrac><mrow><mn>11.6</mn><mo>×</mo><mn>0.15</mn><mo>+</mo><mn>17.0</mn><mo>×</mo><mn>0.07</mn><mo>+</mo><mn>15.9</mn><mo>×</mo><mn>0.03</mn><mo>+</mo><mn>14.4</mn><mo>×</mo><mn>0.03</mn><mo>+</mo><mn>4.6</mn><mo>×</mo><mn>0.03</mn><mo>+</mo><mn>4.5</mn><mo>×</mo><mn>0.05</mn></mrow><mn>68.0</mn></mfrac></math> <math><mo form="infix" lspace="0">=</mo><mn>0.0618</mn></math></td>
-<td class="w">The six bond funds: VWOB, BNDX, VTEB, SCHP, VCIT, SPHY</td>
+<td class="s"><math><mn>11.6</mn><mo>×</mo><mn>0.15</mn><mo>+</mo><mn>17.0</mn><mo>×</mo><mn>0.07</mn></math> <math><mo form="infix" lspace="0">+</mo><mn>15.9</mn><mo>×</mo><mn>0.03</mn><mo>+</mo><mn>14.4</mn><mo>×</mo><mn>0.03</mn></math> <math><mo form="infix" lspace="0">+</mo><mn>4.6</mn><mo>×</mo><mn>0.03</mn><mo>+</mo><mn>4.5</mn><mo>×</mo><mn>0.05</mn></math> <math><mo form="infix" lspace="0">=</mo><mn>4.202</mn></math></td>
+<td class="w">The six bond funds: VWOB, BNDX, VTEB, SCHP, VCIT, SPHY. This is share × fee, added up.</td>
+</tr>
+<tr class="odd">
+<td class="n">3</td>
+<td class="s"><math><mrow><mfrac><mn>4.202</mn><mn>68.0</mn></mfrac><mo>=</mo><mn>0.0618</mn></mrow></math></td>
+<td class="w">Divide by the share of all six</td>
 </tr>
 </tbody>
 </table></div>
@@ -7325,7 +7331,7 @@ Years
 <tr class="odd">
 <td class="n">1</td>
 <td class="s"><math><mrow><mfrac><mn>35.2</mn><mn>15</mn></mfrac><mo>=</mo><mn>2.35</mn></mrow></math> and <math><mrow><mfrac><mrow><mo>−</mo><mn>8.6</mn></mrow><mn>6</mn></mfrac><mo>=</mo><mo>−</mo><mn>1.43</mn></mrow></math></td>
-<td class="w">In 2013 US stocks returned 35.2% and Treasuries −8.6%. Divide by the volatilities I assume, 15% and 6%.</td>
+<td class="w">In 2013 US stocks returned 35.2% and Treasuries −8.6%. (Cash paid almost nothing in 2013, so there is nothing to subtract.) Divide by the volatilities I assume, 15% and 6%.</td>
 </tr>
 <tr class="even">
 <td class="n">2</td>
@@ -7815,7 +7821,9 @@ US and other developed stocks
 </tr>
 </tbody>
 </table></div>
-<p>The last column repeats this with <math><msqrt><mrow><mtext>momentum multiplier</mtext><mo>×</mo><mtext>yield multiplier</mtext></mrow></msqrt></math> inside the stock group and the bond group. Gold and managed futures get the momentum multiplier only. VTEB pays 3.56%, but free of federal tax. To compare it with the taxed funds, I count it as <span class="nb"><math><mrow><mfrac><mrow><mn>3.56</mn><mtext>%</mtext></mrow><mrow><mn>1</mn><mo>−</mo><mn>0.22</mn></mrow></mfrac><mo>=</mo><mn>4.56</mn><mtext>%</mtext></mrow></math>,</span> the taxed yield that leaves the same amount at a rate of 22%.</p>
+<p>The last column repeats this. But inside the stock group and the bond group, both signals count, and the multiplier is:</p>
+<div class="eq"><math display="block"><msqrt><mrow><mtext>momentum multiplier</mtext><mspace width="0.167em"></mspace><mo>×</mo><mspace width="0.167em"></mspace><mtext>yield multiplier</mtext></mrow></msqrt></math></div>
+<p>Gold and managed futures get the momentum multiplier only. VTEB pays 3.56%, but free of federal tax. To compare it with the taxed funds, I count it as <span class="nb"><math><mrow><mfrac><mrow><mn>3.56</mn><mtext>%</mtext></mrow><mrow><mn>1</mn><mo>−</mo><mn>0.22</mn></mrow></mfrac><mo>=</mo><mn>4.56</mn><mtext>%</mtext></mrow></math>,</span> the taxed yield that leaves the same amount at a rate of 22%.</p>
 <p><strong>In this plan.</strong> I'd leave these out. They're shown so that you can see how small the changes would be.</p>
 <h3 class="take" id="t34">34. If you have a strong opinion, give it a small budget</h3>
 <p class="do"><strong>What to do.</strong> Best of all, don't forecast. If you can't resist, score each asset from −20 to +20, look up the multiplier in the book's Table 60, and change nothing else.</p>
@@ -8828,7 +8836,7 @@ The six lines with US history
 </table></div>
 <p><strong>Two things this table doesn't show.</strong> <em>Gold</em> pays nothing, but it has a tax rule of its own. The law treats a gold fund as a collectible. If you sell at a gain after more than a year, the rate is your ordinary rate, up to 28%, and not the 15% for shares (<a href="#sources">IRS Topic 409</a>). The fund also sells a little gold each year to pay its fee, and you owe tax on the gain in that small part. I still keep it in the taxable account, because you'll rarely sell it. <em>Municipal bond interest</em> is free of federal income tax, but it still counts when the government works out how much of your Social Security is taxed (IRS Publication 915) and what you pay for Medicare.</p>
 <p><strong>With lower rates</strong> every loss is smaller. At 12% on interest and 0% on qualified dividends, SPHY loses <math><mn>7.54</mn><mtext>%</mtext><mo>×</mo><mn>12</mn><mtext>%</mtext></math> <math><mo form="infix" lspace="0">=</mo><mn>0.90</mn><mtext>%</mtext></math> and VEA <math><mn>2.66</mn><mtext>%</mtext><mo>×</mo><mn>0.3371</mn><mo>×</mo><mn>12</mn><mtext>%</mtext></math> <span class="nb"><math><mo form="infix" lspace="0">=</mo><mn>0.11</mn><mtext>%</mtext></math>,</span> where 0.3371 is the part that isn't qualified. But the bond funds and DBMF are still at the top, in the same order, so the same funds belong in the IRA.</p>
-<p><strong>With a state tax</strong> the order can change a little. States don't tax the interest on Treasuries, which SCHP holds. They do tax the other interest here, and most of what VTEB pays. At a state rate of 8%, for example, interest is taxed at <span class="nb"><math><mrow><mn>22</mn><mtext>%</mtext><mo>+</mo><mn>8</mn><mtext>%</mtext><mo>=</mo><mn>30</mn><mtext>%</mtext></mrow></math>.</span> SPHY then loses <math><mn>7.54</mn><mtext>%</mtext><mo>×</mo><mn>30</mn><mtext>%</mtext></math> <span class="nb"><math><mo form="infix" lspace="0">=</mo><mn>2.26</mn><mtext>%</mtext></math>,</span> VWOB 1.87%, VCIT 1.52%, DBMF 1.50% and BNDX 1.39%, while SCHP stays at 1.12%. So VCIT moves just ahead of DBMF.</p>
+<p><strong>With a state tax</strong> the order can change a little. States don't tax the interest on Treasuries, which SCHP holds. They do tax the other interest here, and most of what VTEB pays. At a state rate of 8%, for example, interest is taxed at <span class="nb"><math><mrow><mn>22</mn><mtext>%</mtext><mo>+</mo><mn>8</mn><mtext>%</mtext><mo>=</mo><mn>30</mn><mtext>%</mtext></mrow></math>.</span> SPHY then loses <math><mn>7.54</mn><mtext>%</mtext><mo>×</mo><mn>30</mn><mtext>%</mtext></math> <span class="nb"><math><mo form="infix" lspace="0">=</mo><mn>2.26</mn><mtext>%</mtext></math>,</span> VWOB 1.87%, VCIT 1.52%, DBMF 1.50% and BNDX 1.39%, while SCHP stays at 1.12%. So SCHP falls behind DBMF and BNDX.</p>
 <p><strong>Why the top of the list goes in.</strong> It's an exchange argument. Suppose the IRA holds a dollar of VEA, while a dollar of SPHY sits outside.</p>
 <div class="tbl st"><table class="steps">
 
@@ -8965,7 +8973,7 @@ The six lines with US history
 </tbody>
 </table></div>
 <p>The plan saves <math><mn>0.6240</mn><mtext>%</mtext><mo>−</mo><mn>0.4990</mn><mtext>%</mtext></math> <math><mo form="infix" lspace="0">=</mo><mn>0.1250</mn><mtext>%</mtext></math> of the portfolio a year, $12.50 for each $10,000. (The totals were added up before rounding, so the last digit can differ from the sum of the rows.) The real bill can be lower, because the first part of everyone's income is taxed at 0%, 10% and 12%.</p>
-<p>DBMF goes in ahead of VCIT and SCHP, although last year it cost slightly less in tax. It fits the room left in the IRA exactly, and its payouts can jump (9.6% in 2021). With a bigger IRA, VCIT and SCHP would go in next.</p>
+<p>DBMF goes in ahead of VCIT and SCHP, although last year it cost slightly less in tax. It fits the room left in the IRA exactly, and its payouts can jump (9.6% in 2021). With a bigger IRA, VCIT and SCHP would go in next. If your state taxes interest at more than about 2%, BNDX goes in before SCHP.</p>
 <p>Foreign stock funds have one more reason to stay in the taxable account. You can claim a credit for the foreign taxes they pay (IRS Publication 514). In an IRA you'd lose it.</p>
 <p><strong>Caveats.</strong> An ordinary IRA is only tax-<em>deferred</em>: you'll pay income tax when you withdraw. A Roth is truly tax-free. If you have both, it matters little which of the two holds what. Suppose withdrawals are taxed at 22% and an investment doubles:</p>
 <div class="tbl"><table>
@@ -9122,7 +9130,7 @@ The six lines with US history
 </table></div>
 <p><strong>What the 0% rate doesn't cover.</strong> You must have held the shares for more than a year. Gold funds don't get this rate (<a href="#t42">takeaway 42</a>). Your state may still tax the gain. And the gain counts as income even at 0%. So it can make more of your Social Security taxable, raise your Medicare premiums two years later, or cut a subsidy for health insurance.</p>
 <p><strong>In this plan.</strong> Allow about two hours a year. That is my estimate. When I replayed the routine on real prices, no year needed more than 5 trades. <a href="#routine">Part 5</a> has the full routine with the plan's numbers.</p>
-<p><strong>Caveat.</strong> In step 6, mind the US "wash sale" rule. If you buy the same or a nearly identical fund within 30 days before or after the sale, <em>including through automatic reinvestment</em>, the tax loss is postponed. If you buy it <em>inside your IRA</em>, the loss is gone for good (IRS Revenue Ruling 2008-5). Swap into a similar fund that tracks a different index.</p>
+<p><strong>Caveat.</strong> In step 6, mind the US "wash sale" rule. If you buy the same or a nearly identical fund within 30 days before or after the sale, <em>including through automatic reinvestment</em>, the tax loss is postponed. If you buy it <em>inside your IRA</em>, the loss on that many shares is gone for good (IRS Revenue Ruling 2008-5). Swap into a similar fund that tracks a different index.</p>
 <p>For the stock funds, check where the new index puts South Korea. FTSE, whose indexes VEA and VWO follow, counts it as a developed market. So VEA holds it (<a href="#t27">takeaway 27</a>) and VWO doesn't. MSCI still counts it as an emerging market. With an MSCI fund in place of VWO you'd hold South Korea twice. With one in place of VEA you'd hold none of it.</p>
 <h3 class="take" id="t44">44. If you already own investments, repair the worst fault first</h3>
 <p class="do"><strong>What to do.</strong> Skip this if your money is still in cash. If not, decide on the final portfolio first, then move towards it in the book's order of priority.</p>
@@ -10513,7 +10521,7 @@ Oct 2026
 <li>Have payouts in the taxable account swept into the money-market reserve, and set up a fixed monthly transfer from it to your checking account. That is your paycheck.</li>
 <li>If you ever need to <em>sell</em> on a schedule, mutual funds have a real advantage. Vanguard's recurring-transaction service, for example, supports both buying and selling its mutual funds, but only buying ETFs (terms updated November 2026). With this plan you shouldn't need it.</li>
 </ul>
-<p class="do"><strong>What to do.</strong> Reinvestment <em>off</em> in the taxable account. Reinvestment <em>on</em> in the IRA, where there is no tax and no spending to fund.</p>
+<p class="do"><strong>What to do.</strong> Reinvestment <em>off</em> in the taxable account. Reinvestment <em>on</em> in the IRA, where there is no tax and no spending to fund. The one exception is a fund you hold in both accounts. Turn it off for that fund, because a reinvested payout can cancel part of a tax loss (<a href="#routine">step 5 of the yearly routine</a>).</p>
 <h1 id="portfolio">Part 5. The portfolio</h1>
 <p>This is the maximum Sharpe ratio portfolio, built with the book's method and December 2026 data. Prices are to 16 December 2026 and yields to 22 December 2026.</p>
 <h2 id="buy">What to buy, and where</h2>
@@ -11893,6 +11901,15 @@ All correlations between the 11 funds, five years of weekly returns
 <td class="nw" style="text-align: right;">−17%</td>
 </tr>
 <tr class="even">
+<td>no gold, its share in DBMF</td>
+<td class="nw" style="text-align: right;">1.483</td>
+<td class="nw" style="text-align: right;">1.408</td>
+<td class="nw" style="text-align: right;">+0.06%</td>
+<td class="nw" style="text-align: right;">6.0%</td>
+<td class="nw" style="text-align: right;">4.7%</td>
+<td class="nw" style="text-align: right;">−17%</td>
+</tr>
+<tr class="odd">
 <td>no managed futures</td>
 <td class="nw" style="text-align: right;">1.337</td>
 <td class="nw" style="text-align: right;">1.321</td>
@@ -11901,7 +11918,7 @@ All correlations between the 11 funds, five years of weekly returns
 <td class="nw" style="text-align: right;">4.5%</td>
 <td class="nw" style="text-align: right;">−19%</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>neither gold nor managed futures</td>
 <td class="nw" style="text-align: right;">1.303</td>
 <td class="nw" style="text-align: right;">1.293</td>
@@ -11912,7 +11929,7 @@ All correlations between the 11 funds, five years of weekly returns
 </tr>
 </tbody>
 </table></div>
-<p><em>The scores are worked out like <a href="#scoreby">the plan's</a>, from correlations over five years and over up to 11 years. The volatility is from five years of weekly returns. The last two columns use real prices, reset each June, as in <a href="#record">the next section</a>. What a fund gives up goes to the other funds of its class. Without gold or managed futures, it goes to all the other funds in proportion.</em></p>
+<p><em>The scores are worked out like <a href="#scoreby">the plan's</a>, from correlations over five years and over up to 11 years. The volatility is from five years of weekly returns. The last two columns use real prices, reset each June, as in <a href="#record">the next section</a>. What a fund gives up goes to the other funds of its class. Without gold or managed futures, its weight goes to stocks and bonds in proportion, leaving the other alternative at 5%. In the row where DBMF takes gold's share, stocks and bonds stay at 45% each.</em></p>
 <p>"Worth a year" turns the difference in score into a return, as in <a href="#simple">what simplicity costs</a>. For the row with VWOB halved:</p>
 <div class="tbl st"><table class="steps">
 
@@ -11950,9 +11967,9 @@ All correlations between the 11 funds, five years of weekly returns
 <ul>
 <li><strong>How much in the US?</strong> By the score, 20%, 40% and 62% are almost the same. The past returns aren't: 5.3% a year with 62%, against 4.8%. But in those years US stocks beat almost everything. <a href="#t27">Takeaway 27</a> shows other years, in which they did badly. So the question isn't which share diversifies better. It's which one you can stay with.</li>
 <li><strong>Less in emerging-market bonds?</strong> They move with stocks, so halving VWOB makes the plan a little calmer. The gain in score of 0.027 is more than luck: I redrew the weeks 2,000 times, as above, and its standard deviation was 0.006. But it is worth only 0.05% a year, $5 for each $10,000. And that is the gain at the <em>same</em> risk, so you'd have to hold more stocks to collect it. With nothing else changed, you'd have earned slightly less.</li>
-<li><strong>No gold or no managed futures?</strong> Both the score and the past return get worse, even though DBMF is the most expensive fund.</li>
+<li><strong>No gold or no managed futures?</strong> If stocks and bonds take their place, both the score and the past return get worse, even though DBMF is the most expensive fund. If DBMF takes gold's share, the score rises and the past return stays about the same. But then 8% of the money is in one actively managed fund that began in 2019. I keep gold so that the plan doesn't depend on that fund.</li>
 </ul>
-<p><strong>So I kept the book's weights.</strong> No change here is worth more than 0.05% a year. If you want VWOB at half its weight, or 40% of the stock weight in the US, choose that before you start. Then stay with it.</p>
+<p><strong>So I kept the book's weights.</strong> No change here is worth more than 0.06% a year. If you want VWOB at half its weight, or 40% of the stock weight in the US, choose that before you start. Then stay with it.</p>
 <h2 id="record">How this mix has done lately</h2>
 <p>The managed futures fund began in 2019, so this is as far back as the whole plan can be tested on real prices. Each mix is reset to its targets every June. Spending and tax are left out.</p>
 <div class="tbl"><table>
@@ -12494,13 +12511,13 @@ All correlations between the 11 funds, five years of weekly returns
 <li><strong>Refill the reserve</strong> to one year of spending, and set aside the tax you owe, also on last year's gains. If the year's payouts fell short, sell a little of whatever is furthest above target, smallest gain first.</li>
 <li><strong>Put leftover cash</strong> into the taxable fund furthest below its target. If two are level, take the one with the larger target.</li>
 <li><strong>List funds still outside their zone</strong> (±2.3 points).</li>
-<li><strong>Fix them inside the IRA if you can.</strong> Sales there aren't taxed, and the IRA can hold any of the 11 funds. Just don't buy VTEB there. It yields less than a Treasury (4.01% against 4.92%) because its interest is tax-free, and in an IRA that saves you nothing. If VTEB is too low, fix it in the taxable account.</li>
+<li><strong>Fix them inside the IRA if you can.</strong> Sales there aren't taxed, and the IRA can hold any of the 11 funds. Just don't buy VTEB there. It yields less than a Treasury (4.01% against 4.92%) because its interest is tax-free, and in an IRA that saves you nothing. If VTEB is too low, fix it in the taxable account. If you sell a fund at a loss in the taxable account, don't buy it in the IRA within 30 days before or after (<a href="#t43">takeaway 43</a>). Turn automatic reinvestment off in the IRA for any fund you hold in both accounts. Each June, use that cash to buy what is furthest below its target.</li>
 <li><strong>In the taxable account,</strong> sell funds that show a loss or almost no gain. Leave funds with a large gain alone, unless stocks as a whole are more than 5 points above target (<a href="#t41">takeaway 41</a>).</li>
 <li><strong>Trade only to the edge of the zone,</strong> and skip anything under 0.1% of the portfolio, the smallest trade the book thinks worth making (<a href="#t39">takeaway 39</a>).</li>
 <li><strong>Every few years, update the volatilities.</strong> Change the money targets only if they have clearly moved. Don't change the risk weights.</li>
 <li><strong>Once a year, check fees and fund size.</strong> Switch only if the saving beats the cost and the tax.</li>
 </ol>
-<p><strong>How much work is that?</strong> I replayed these steps on real prices from June 2019 to June 2026, with 2% spending that rose 3.5% a year (inflation averaged 3.7% from 2019 to 2025). For tax I took off 0.5% a year, as worked out <a href="#income">above</a>, and 15% of every gain in the year after the sale. The gains cost 0.43% in all. All amounts are in percent of the portfolio of June 2019. The routine needed 15 trades in 7 years, and never more than 5 in one year. US stocks boomed, so the stock share rose from 24% to 29%. Only 3 of the trades were sales at a large gain, all of them under the 5-point rule.</p>
+<p><strong>How much work is that?</strong> I replayed these steps on real prices from June 2019 to June 2026, with 2% spending that rose 3.5% a year (inflation averaged 3.7% from 2019 to 2025). For tax I took off 0.5% a year, as worked out <a href="#income">above</a>, and 15% of every gain in the year after the sale. The gains cost 0.43% in all. Inside the IRA I reinvested every payout. The cash that step 5 leaves there instead would have added up to only 0.15% by June 2026. All amounts are in percent of the portfolio of June 2019. The routine needed 15 trades in 7 years, and never more than 5 in one year. US stocks boomed, so the stock share rose from 24% to 29%. Only 3 of the trades were sales at a large gain, all of them under the 5-point rule.</p>
 <p>In all seven years the payouts fell short of spending and tax. In June 2022 the gap was only 0.02%, too small for a trade. In the other six years, step 2 sold a little. Yields were very low until 2022. After that the funds needed years to replace their old low-yield bonds, while spending kept rising. (The 0.5% fits current yields. In the year to June 2021 the tax would have been about 0.25%, so the replay makes the first years look a little worse than they were.) June 2021 was the worst case:</p>
 <div class="tbl st"><table class="steps">
 
@@ -12800,7 +12817,7 @@ All 15 trades of the replay
 </tr>
 </tbody>
 </table></div>
-<p>Sell that much VWOB inside the IRA and buy VEA there. VWOB is the IRA fund furthest above its target (12.58% against 11.6%). Normally VEA belongs in the taxable account, because in an IRA you lose the credit for the foreign tax it pays. On such a small amount that costs very little, and buying it there would mean selling something in the taxable account, perhaps at a gain.</p>
+<p>Sell that much VWOB inside the IRA and buy VEA there. VWOB is the IRA fund furthest above its target (12.58% against 11.6%). Normally VEA belongs in the taxable account, because in an IRA you lose the credit for the foreign tax it pays. On such a small amount that costs very little, and buying it there would mean selling something in the taxable account, perhaps at a gain. If you also sell VEA at a loss in the taxable account, buy VTI in the IRA instead of VEA.</p>
 <h2 id="ira">US rules the book can't tell you</h2>
 <p><em>(The book is British, and this part is mine.)</em></p>
 <ul>
@@ -13315,7 +13332,7 @@ All 15 trades of the replay
 </tr>
 </tbody>
 </table></div>
-<p>The computer gets the same without rounding the three returns. Repeat this 49 more times and you have one future. This one ends with 101% of the starting portfolio, after inflation, and never falls below 88%.</p>
+<p>The computer gets the same without rounding the three returns. Repeat this 49 more times and you have one future. This one ends with 101% of the starting portfolio, after inflation, and never ends a year below 88%.</p>
 <details class="more">
 <summary>
 All 50 years of this future
@@ -15029,7 +15046,7 @@ All 50 years from 1937
 </tbody>
 </table></div>
 </details>
-<p>The tax on gains adds up to 4.5% of the starting portfolio over these 50 years. At the end 9% of the starting portfolio is left. Both figures are after inflation. The results for all 49 starting years:</p>
+<p>The tax on gains adds up to 4.5% of the starting portfolio over these 50 years. At the end 9.5% of the starting portfolio is left. Both figures are after inflation. The results for all 49 starting years:</p>
 <div class="tbl"><table>
 
 <thead>
@@ -15044,7 +15061,7 @@ All 50 years from 1937
 <tr class="odd">
 <td><strong>Maximum Sharpe ratio</strong></td>
 <td style="text-align: right;">0 of 49</td>
-<td style="text-align: right;">1937: 9%</td>
+<td style="text-align: right;">1937: 9.5%</td>
 <td class="nw" style="text-align: right;">2.11%</td>
 </tr>
 <tr class="even">
@@ -15063,7 +15080,7 @@ All 50 years from 1937
 </table></div>
 <p><em>The last column was found by trial: I raised the spending until one of the 49 periods ran out of money. The periods overlap heavily, so they hold less evidence than the number suggests.</em></p>
 <p><strong>Why a tax of 20% on bond interest?</strong> It's a round figure. It's a little below the 22% used elsewhere on this page, because the first part of everyone's income is taxed at lower rates. The choice matters little. With 12% instead, the 2.11% in the table would be 2.18%, and with 25% it would be 2.07%.</p>
-<p><strong>This is the most important caution on this page.</strong> At 2% nothing ever failed. But the maximum Sharpe ratio portfolio had the thinnest margin. The worst starting year, 1937, left only 9% of the starting portfolio, and it runs out if you spend more than 2.11% a year.</p>
+<p><strong>This is the most important caution on this page.</strong> At 2% nothing ever failed. But the maximum Sharpe ratio portfolio had the thinnest margin. The worst starting year, 1937, left only 9.5% of the starting portfolio, and it runs out if you spend more than 2.11% a year.</p>
 <p><strong>Why 1937?</strong> The danger for a bond-heavy portfolio isn't a crash. It's <strong>decades of inflation with low bond yields</strong>, as in the 1940s and again in the 1970s. Prices rose while the bonds' payments didn't. From 1940 to 1951, prices rose 5.5% a year and Treasuries returned only 2.1%. Over those 12 years, each dollar in bonds lost about a third of what it could buy:</p>
 <div class="eq"><math display="block"><mrow><mn>1</mn><mo>−</mo><msup><mrow><mo form="prefix" stretchy="true">(</mo><mfrac><mn>1.021</mn><mn>1.055</mn></mfrac><mo form="postfix" stretchy="true">)</mo></mrow><mn>12</mn></msup><mo>=</mo><mn>32.5</mn><mtext>%</mtext></mrow></math></div>
 <p>By the end of 1950 the portfolio of 1937 was down to 59% of its starting size.</p>
@@ -15514,7 +15531,7 @@ All 50 years from 1937
 <p><strong>Funds.</strong> Vanguard: <a href="https://advisors.vanguard.com/investments/bidaskspread" rel="noopener" target="_blank">spreads</a>, <a href="https://investor.vanguard.com/investment-products/etfs/profile/bndx" rel="noopener" target="_blank">BNDX</a>, <a href="https://investor.vanguard.com/investment-products/etfs/profile/vteb" rel="noopener" target="_blank">VTEB</a>, <a href="https://investor.vanguard.com/investment-products/etfs/profile/vwob" rel="noopener" target="_blank">VWOB</a>, <a href="https://investor.vanguard.com/investment-products/etfs/profile/vcit" rel="noopener" target="_blank">VCIT</a>, fact sheets for <a href="https://fund-docs.vanguard.com/F0936.pdf" rel="noopener" target="_blank">VEA</a>, <a href="https://fund-docs.vanguard.com/F3141.pdf" rel="noopener" target="_blank">VT</a>, <a href="https://fund-docs.vanguard.com/F0964.pdf" rel="noopener" target="_blank">VWO</a> and <a href="https://fund-docs.vanguard.com/F3061.pdf" rel="noopener" target="_blank">BNDW</a>, <a href="https://investor.vanguard.com/investor-resources-education/taxes/qdi-yearend-qualified-dividend-income" rel="noopener" target="_blank">qualified dividends</a> and <a href="https://investor.vanguard.com/content/dam/retail/us/en/pdfs/taxes/ftcws-012026.pdf" rel="noopener" target="_blank">foreign tax</a>, <a href="https://investor.vanguard.com/investor-resources-education/etfs/what-is-an-etf" rel="noopener" target="_blank">turning a mutual fund into its ETF</a> · BlackRock: <a href="https://www.blackrock.com/us/individual/products/259622/HEFA" rel="noopener" target="_blank">HEFA</a> (hedged foreign stocks) · State Street: <a href="https://www.ssga.com/us/en/intermediary/etfs/state-street-spdr-portfolio-high-yield-bond-etf-sphy" rel="noopener" target="_blank">SPHY</a>, <a href="https://www.ssga.com/us/en/intermediary/etfs/spdr-gold-minishares-trust-gldm" rel="noopener" target="_blank">GLDM</a>, <a href="https://www.ssga.com/library-content/products/fund-data/etfs/us/holdings-daily-us-en-spy.xlsx" rel="noopener" target="_blank">S&amp;P 500 holdings</a> · <a href="https://www.dbmf.com/" rel="noopener" target="_blank">DBMF</a> · mutual fund fees: Schwab's research pages, for example <a href="https://www.schwab.wallst.com/Prospect/Research/mutualfunds/summary.asp?symbol=vtsax" rel="noopener" target="_blank">the one on VTSAX</a> (Vanguard also has <a href="https://investor.vanguard.com/investment-products/mutual-funds/profile/vtsax" rel="noopener" target="_blank">a page on it</a>) · SCHP's fee, yield and duration: <a href="https://www.schwab.wallst.com/Prospect/Research/etfs/summary.asp?symbol=SCHP" rel="noopener" target="_blank">Schwab's research page on SCHP</a> · South Korea: developed for FTSE (VEA's fact sheet above), and still emerging in MSCI's review of <a href="https://www.koreatimes.co.kr/economy/20260624/seoul-to-continue-push-for-msci-developed-market-status-bid-after-remaining-in-emerging-category" rel="noopener" target="_blank">June 2026</a> · payouts of the past 12 months: the fund pages of stockanalysis.com on 16 December 2026, for example <a href="https://stockanalysis.com/etf/vti/" rel="noopener" target="_blank">VTI</a></p>
 <p><strong>Brokers.</strong> <a href="https://www.schwab.com/mutual-funds/costs-fees" rel="noopener" target="_blank">Schwab's mutual fund charges</a> · <a href="https://www.fidelity.com/trading/commissions-margin" rel="noopener" target="_blank">Fidelity's charges</a> and its <a href="https://www.fidelity.com/bin-public/060_www_fidelity_com/documents/noindex/service-fee-eligible-ETFs.pdf" rel="noopener" target="_blank">list of ETFs with a purchase fee</a> · <a href="https://investor.vanguard.com/client-benefits/investment-fees/compare-fees" rel="noopener" target="_blank">Vanguard's comparison of broker charges</a> and its <a href="https://investor.vanguard.com/content/dam/retail/us/en/pdfs/dollar-based-trading-and-recurring-transactions-terms.pdf" rel="noopener" target="_blank">recurring-transaction terms</a></p>
 <p><strong>Mutual funds and ETFs.</strong> <a href="https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/mutual-fund-conversion-exchange-traded-fund" rel="noopener" target="_blank">Investor.gov on taxes</a> · <a href="https://www.govinfo.gov/content/pkg/FR-2026-03-20/pdf/2026-05473.pdf" rel="noopener" target="_blank">SEC order on ETF share classes, Federal Register</a> · <a href="https://public-inspection.federalregister.gov/2026-11997.pdf" rel="noopener" target="_blank">SEC order on the smallest price step</a> (one cent until November 2027 at least)</p>
-<p><strong>Long-run returns.</strong> <a href="https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html" rel="noopener" target="_blank">Ken French</a> · <a href="http://www.econ.yale.edu/~shiller/data.htm" rel="noopener" target="_blank">Robert Shiller</a> · <a href="https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histretSP.html" rel="noopener" target="_blank">Aswath Damodaran</a> · fund prices and the 10-year yield since 1962: Yahoo Finance</p>
+<p><strong>Long-run returns.</strong> <a href="https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html" rel="noopener" target="_blank">Ken French</a> · <a href="https://shillerdata.com/" rel="noopener" target="_blank">Robert Shiller</a> · <a href="https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histretSP.html" rel="noopener" target="_blank">Aswath Damodaran</a> · fund prices and the 10-year yield since 1962: Yahoo Finance</p>
 <p><em>This is general information for you to check and adapt, not personal financial, tax or legal advice.</em></p>
 <aside class="footnotes footnotes-end-of-document" id="footnotes" role="doc-endnotes">
 <hr/>
@@ -15624,7 +15641,7 @@ var charts={
    tipx:function(x){return x+'% stocks, '+(100-x)+'% bonds';},rows:function(i){return [{v:c.g[i].toFixed(2)+'%',n:'compound return',c:'s1'},{v:c.v[i].toFixed(1)+'%',n:'volatility'}];}});},
  cash:function(f,b){var c=D.cash,nm=['Bonds','Best mix (68% bonds, 32% stocks)','Stocks'],k=['s2','s3','s1'];lines(f,b[0],{h:300,x:c.x,series:c.y.map(function(y,i){return {n:nm[i],k:k[i],y:y};}),xd:[0,20],yd:[0,5.5],xt:[0,5,10,15,20],yt:[0,1,2,3,4,5],xf:pct,yf:pct,xl:'Volatility (risk)',
    end:['Bonds','Best mix','Stocks'],off:[[4,20],[-8,-10,'end'],[-8,-10,'end']],label:'Three straight lines from cash at zero. The line to the best mix is the steepest, the line to bonds is the flattest.',
-   tipx:function(x){return 'At '+x.toFixed(1)+'% volatility';},rows:function(i){return c.y.map(function(y,j){return y.length>i?{v:y[i].toFixed(2)+'%',n:nm[j],c:k[j]}:null;}).filter(Boolean).reverse();}});},
+   tipx:function(x){return 'At '+(Math.round(x*10)===x*10?x.toFixed(1):x.toFixed(2))+'% volatility';},rows:function(i){return c.y.map(function(y,j){return y.length>i?{v:y[i].toFixed(2)+'%',n:nm[j],c:k[j]}:null;}).filter(Boolean).reverse();}});},
  bell:function(f,b){var c=D.bell,n=c.x.length,z=c.y.map(function(){return 0;}),W=b[0].clientWidth<520;lines(f,b[0],{h:240,x:c.x,series:[{n:'',k:'s1',y:c.y}],band:{lo:z,hi:c.y,n:c.x.indexOf(0)+1,k:'neg',o:.45},xd:[c.x[0],c.x[n-1]],yd:[0,1.12],xt:[-4,-2,0,2,4,6,8],yt:[0],xf:function(t){return (t<0?'−':'')+Math.abs(t)+'%';},yf:function(){return '';},xl:W?'Compound return a year over 20 years':'Compound return a year, averaged over 20 years',
    note:[{x:W?-4.2:-2.6,y:W?.92:.62,a:W?'start':'middle',t:W?['11.7%','of the area:','a loss after','20 years']:['11.7% of the area','a loss after 20 years'],fr:[W?-2.6:-2,W?.52:.42],to:[-.75,.1]},{x:W?5.6:6.1,y:W?1.02:.8,t:['Centre: 2.31%','Spread: 1.94%']}],label:'A bell curve centred on 2.31% a year. The part below zero, 11.7% of the area, is shaded.',
    tipx:function(x){return 'Return of '+(x<0?'−':'')+Math.abs(x).toFixed(1)+'% a year';},rows:function(i){return [{v:c.p[i].toFixed(1)+'%',n:'chance of doing worse'}];}});},
@@ -15642,8 +15659,10 @@ var charts={
 var figs=[].slice.call(document.querySelectorAll('figure.viz'));
 function draw(f){if(f===figs[0])shut=[];var b=[].slice.call(f.querySelectorAll('.plot'));if(b[0].clientWidth)charts[f.dataset.chart](f,b);}
 figs.forEach(function(f){draw(f);});
-/* a table or formula that is wider than the page can be scrolled with the keyboard; the others are not a stop for the Tab key */
-function reach(){[].map.call(document.querySelectorAll('.tbl,.eq,td.s'),function(b){return [b,b.scrollWidth>b.clientWidth+1&&b.clientWidth>0];}).forEach(function(q){if(q[1])q[0].setAttribute('tabindex','0');else q[0].removeAttribute('tabindex');});}
+/* a table or formula that is wider than the page can be scrolled with the keyboard, and screen readers name it after the heading above it; the others are not a stop for the Tab key */
+function reach(){var head='';[].map.call(document.querySelectorAll('main h1,main h2,main h3,main h4,.tbl,.eq,td.s'),function(b){if(b.tagName[0]==='H'){head=b.textContent;return 0;}return [b,b.scrollWidth>b.clientWidth+1&&b.clientWidth>0,head];}).forEach(function(q){if(!q)return;
+  var b=q[0],a={tabindex:'0'};if(b.tagName!=='TD'){a.role='group';a['aria-label']=(b.className==='eq'?'Formula: ':'Table: ')+q[2];}      /* a cell stays a cell: another role would take it out of its table */
+  for(var k in a)if(q[1])b.setAttribute(k,a[k]);else b.removeAttribute(k);});}
 reach();document.addEventListener('toggle',reach,true);
 var last=innerWidth,tm;addEventListener('resize',function(){if(innerWidth===last)return;last=innerWidth;clearTimeout(tm);tm=setTimeout(function(){figs.forEach(draw);reach();},120);});
 addEventListener('beforeprint',function(){figs.forEach(draw);});
