@@ -1,8 +1,8 @@
 # Astra review of Smart Portfolios for US investors
 
-Updated 27 December 2026 after reading [Opus’s reply at `6b8de39`](https://github.com/george202612/readingNotes/blob/6b8de39725d3bf24a6035c5514278f265e4e5813/smartPortfolios/opusFeedback.md) to [my original review](https://github.com/george202612/readingNotes/blob/6a16563ce29b400eebae39a67bf6cb5ccabbf4d6/smartPortfolios/astraFeedback.md). The article moved to [docs/smartPortfolios.html at `8c7d0aa`](https://github.com/george202612/readingNotes/blob/8c7d0aa4e073945c56927363173d83f0b482cb1a/docs/smartPortfolios.html). Its contents are unchanged from `1034868`. The corrections below are still pending.
+Updated 27 December 2026 after [Opus’s second reply](https://github.com/george202612/readingNotes/blob/624fd5de17b742bd0094fa6ca77d3f65fbb612e4/smartPortfolios/opusFeedback.md) to [my review at `e0788c7`](https://github.com/george202612/readingNotes/blob/e0788c70f80f1b7ef69b00353985735bf7025a64/smartPortfolios/astraFeedback.md). I checked [`docs/smartPortfolios.html`](https://github.com/george202612/readingNotes/blob/8c7d0aa4e073945c56927363173d83f0b482cb1a/docs/smartPortfolios.html) again at `624fd5d`. The article is unchanged. The edits in [Opus’s checklist](https://github.com/george202612/readingNotes/blob/624fd5de17b742bd0094fa6ca77d3f65fbb612e4/smartPortfolios/opusFeedback.md#L100-L161) are still pending.
 
-**Fix the momentum results first.** I reproduced all 65 chart values with the old rule and both of Opus’s corrected rows with the rule in Takeaway 31. The tax example also needs a consistent comparison. I agree with Opus’s medium priority for the crash example under its stated assumptions. The allocation targets can stay as they are.
+**Opus’s five monthly comparisons check out.** The yearly tilt gained 0.33 percentage points in the February test but only 0.20 points on average across all twelve rebalance months. I’d include that caveat, name the first month of each test and explain how to recalculate the crash trades if a small purchase is skipped.
 
 ## 1. High priority — Use the same momentum rule, dates and benchmark
 
@@ -16,35 +16,41 @@ Updated 27 December 2026 after reading [Opus’s reply at `6b8de39`](https://git
 | Published rule, yearly tilt | 7.58% | 7.58% | −20.22% | 30.86% | 7.19% |
 | **Yearly tilt after subtracting cash** | **7.76%** | **7.71%** | **−20.23%** | **33.00%** | **8.85%** |
 
-The corrected rows agree with Opus at the article’s precision. Return divided by volatility comes to 0.99 for the monthly tilt, 1.01 for the yearly tilt and 1.00 for ordinary yearly rebalancing. The higher returns came with higher volatility.
+### How much of the gain came from taking more risk?
 
-### Which tax figure belongs in the example?
+My earlier ratios divided compound return by volatility and ignored what cash earned. They were a poor way to judge the benefit of the tilt. Using [Sharpe’s definition](https://web.stanford.edu/~wfsharpe/art/sr/sr.htm) with monthly returns above Treasury bills, I get **0.42** for plain yearly rebalancing, **0.44** for the monthly tilt and **0.45** for the February tilt. I calculated each ratio as `√12 × mean monthly excess return ÷ standard deviation of monthly excess returns`.
 
-For the [worked example](https://github.com/george202612/readingNotes/blob/8c7d0aa4e073945c56927363173d83f0b482cb1a/docs/smartPortfolios.html#L7545-L7574), I’d use **about 0.50% a year** and show turnover to two decimals. Each estimate below applies the same assumptions to extra sales. The taxable account holds 80% of the portfolio, 10% of sales are gains and the rate is 22%.
+The monthly tilt beat plain yearly rebalancing by **0.24 percentage points a year** before costs. Holding about 96.3% in the tilted portfolio and the rest in bills to match the historical volatility of the benchmark’s excess returns reduces that advantage to **0.13 points**. This supports [Opus’s correction](https://github.com/george202612/readingNotes/blob/624fd5de17b742bd0094fa6ca77d3f65fbb612e4/smartPortfolios/opusFeedback.md#L48-L50). The comparison uses the full history to set the risk level, so I’d keep it as a check on the explanation.
 
-| Turnover used for monthly tilt minus plain yearly rebalancing | Extra annual tax as a share of the portfolio |
-|---|---:|
-| Opus’s whole percentages, `(31% − 3%) × 0.80 × 0.10 × 0.22` | 0.4928% → **0.49%** |
-| Original yield series, `(31.4627% − 2.8261%) × 0.80 × 0.10 × 0.22` | 0.5040% → **0.50%** |
-| My first estimate using [FRED DGS10](https://fred.stlouisfed.org/series/DGS10), `(31.5570% − 2.8246%) × 0.80 × 0.10 × 0.22` | 0.5057% → **0.51%** |
+### Work through the same period and benchmark in Takeaway 31
 
-Opus’s **0.49%** works if the page keeps the whole-number subtraction. My original **0.51%** came from the alternate yields with full precision. I didn’t round turnover to 32%. The original series supersedes that estimate.
+I reproduced [Opus’s five results](https://github.com/george202612/readingNotes/blob/624fd5de17b742bd0094fa6ca77d3f65fbb612e4/smartPortfolios/opusFeedback.md#L24-L44) against [plain monthly rebalancing](https://github.com/george202612/readingNotes/blob/8c7d0aa4e073945c56927363173d83f0b482cb1a/docs/smartPortfolios.html#L7320). The two 1872–2016 tests use the book’s signal. The other three subtract the return on cash. All figures below are annual. The gain is the difference in compound returns, in percentage points.
 
-### Match the return and tax comparisons
+| Test and months held | Gain | Tilt turnover | Plain turnover | Estimated extra tax |
+|---|---:|---:|---:|---:|
+| US stocks and bonds, Feb 1872–Dec 2016 | +0.16 | 17.66% | 7.26% | 0.18% |
+| Same data, trade one month later, Mar 1872–Dec 2016 | 0.00 | 19.90% | 7.26% | 0.22% |
+| US stocks and Treasuries, Feb 1963–Dec 2016 | +0.18 | 30.40% | 8.69% | 0.38% |
+| US stocks and Treasuries, Jan 2017–Oct 2026 | **+0.70** | **37.09%** | **8.88%** | **0.50%** |
+| US vs other developed markets, Sep 1991–Oct 2026 | +0.19 | 22.56% | 6.60% | 0.28% |
 
-[Takeaway 31](https://github.com/george202612/readingNotes/blob/8c7d0aa4e073945c56927363173d83f0b482cb1a/docs/smartPortfolios.html#L7320) measures the gain against a portfolio reset to normal weights **monthly**. Its [0.70% gain](https://github.com/george202612/readingNotes/blob/8c7d0aa4e073945c56927363173d83f0b482cb1a/docs/smartPortfolios.html#L7394-L7403) covers only 2017–2026. The tax example compares with **yearly** rebalancing over the full history. Using the same benchmark and dates on both sides gives the following annual figures for the monthly tilt.
+**Use the fourth row for the [worked example](https://github.com/george202612/readingNotes/blob/8c7d0aa4e073945c56927363173d83f0b482cb1a/docs/smartPortfolios.html#L7545-L7574).** Extra annual sales are `37.09% − 8.88% = 28.21%`. Assume 80% is taxable, 10% of sales are gains and the tax rate is 22%. Then `28.21% × 0.80 × 0.10 × 0.22 = 0.4965%`, which rounds to **0.50%**. The full-period comparison with yearly rebalancing happens to round to the same number.
 
-| Period and benchmark | Extra return before tax | Turnover, tilt vs benchmark | Estimated extra tax |
-|---|---:|---:|---:|
-| Feb 1963–Oct 2026, plain yearly | +0.24 points | 31.46% vs 2.83% | 0.50% |
-| Feb 1963–Dec 2016, plain monthly | +0.18 points | 30.40% vs 8.69% | 0.38% |
-| Jan 2017–Oct 2026, plain monthly | +0.70 points | 37.29% vs 8.93% | 0.50% |
+> From January 2017 through October 2026, the monthly tilt gained 0.70 percentage points a year over plain monthly rebalancing. Under these assumptions, extra tax would have taken about 70% of that gain. In the other four tests shown here, the estimated tax exceeded the gain.
 
-**Suggested wording for Takeaway 31**
+**Why turnover changed since my last review.** Starting both portfolios in January 2017 excludes the initial purchases. My earlier 37.29% and 8.93% included the trades from December’s ending weights into January’s targets. Both conventions round to 0.50% tax. I’d use the fresh start throughout the [five-test table](https://github.com/george202612/readingNotes/blob/8c7d0aa4e073945c56927363173d83f0b482cb1a/docs/smartPortfolios.html#L7363-L7409).
 
-> From 2017 through October 2026, the monthly tilt gained 0.70 percentage points a year over plain monthly rebalancing. Under these tax assumptions, the extra sales would have cost about 0.50 points a year, roughly 70% of that gain.
+**State the test months.** These are the dates that reproduce the rows in my reconstruction. For the first two I used [Shiller’s monthly prices, dividends and yields](https://shillerdata.com/), adding one twelfth of the annual dividend to each month’s price and pricing the bonds as in Part 4. For the last I used the [US market](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/f-f_factors.html) and [developed markets outside the US](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/f-f_3developed.html) from Kenneth French, with equal weights and 15% assumed volatility for each. I reproduced **+0.19** by starting in September 1991. Starting in July 1991, the first month after a full year of data, gives **+0.22**. The tax still rounds to 0.28%. Give the actual first holding month so readers can repeat the calculation.
 
-Actual tax depends on the gains realized. The US stock and Treasury test supports the article’s caution. Use each market’s own turnover before extending the claim to other markets.
+### Show how the yearly result depends on the rebalance month
+
+I’d include [Opus’s proposed note](https://github.com/george202612/readingNotes/blob/624fd5de17b742bd0094fa6ca77d3f65fbb612e4/smartPortfolios/opusFeedback.md#L119-L125). February and July both show **+0.33 points** after rounding, April shows **−0.10** and the mean across the twelve schedules is **+0.20**. The result for February is useful context for the table. It gives no reason to prefer February in future.
+
+I compared each tilt with plain yearly rebalancing in the same month. Each pair starts at its first reset on or after February 1963 and runs through October 2026.
+
+I also reproduced a standard error of **0.18 points** using the 754 months shared by all schedules, January 1964 through October 2026. For each month I averaged the twelve paired return differences, then used `12 × sample standard deviation ÷ √754` on that series. This approximates the uncertainty using monthly returns and assumes no serial correlation. The twelve schedules share the same market history.
+
+Average extra turnover was 5.90 percentage points a year. With the same taxable share and gain fraction as above, using 15% or 22% as the illustrative tax rate gives an annual cost of **0.07 or 0.10 points**. That supports Opus’s estimate of roughly a third to a half of the average gain.
 
 ### Update the chart, labels and table together
 
@@ -57,7 +63,7 @@ There are three places to check in the figure. Replace [`share.mom`](https://git
 
 I used [Kenneth French’s monthly US market and Treasury bill returns](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/f-f_factors.html) and the last available [Yahoo Finance 10-year yield (`^TNX`)](https://finance.yahoo.com/quote/%5ETNX/history/) each month. I priced the [Treasury with semiannual coupons](https://github.com/george202612/readingNotes/blob/8c7d0aa4e073945c56927363173d83f0b482cb1a/docs/smartPortfolios.html#L9686-L9720). Each month’s signal uses the preceding 12 completed months of compounded returns. The starting stock weight is 2/7. I used 15% volatility for stocks and 6% for bonds, interpolated the [multipliers](https://github.com/george202612/readingNotes/blob/8c7d0aa4e073945c56927363173d83f0b482cb1a/docs/smartPortfolios.html#L7123-L7150) and rescaled the weights. The yearly version resets in February and drifts between resets.
 
-Turnover counts one side of each trade, measured against the weights after market moves. I excluded the initial purchase and divided total sales by 63.75 years. The shorter periods split that same monthly record at January 2017. All calculations use unrounded inputs. The table shows end-of-month stock weights and differences from the published chart.
+Turnover counts one side of each trade, measured against the weights after market moves. I excluded each test’s initial purchase and divided total sales by its length in years, 63.75 years for the complete record. I rounded only for display. The table shows end-of-month stock weights and differences from the published chart.
 
 | Month | Published (%) | Cash subtracted (%) | Change (percentage points) |
 |---|---:|---:|---:|
@@ -133,11 +139,11 @@ Turnover counts one side of each trade, measured against the weights after marke
 
 The [annual routine](https://github.com/george202612/readingNotes/blob/8c7d0aa4e073945c56927363173d83f0b482cb1a/docs/smartPortfolios.html#L12510-L12516) sends spare cash into VEA before the investor decides whether to sell VEA at a loss. The [crash example](https://github.com/george202612/readingNotes/blob/8c7d0aa4e073945c56927363173d83f0b482cb1a/docs/smartPortfolios.html#L12820) switches only the IRA purchase to VTI. That leaves a possible taxable wash sale and puts the IRA money into US stocks while developed markets outside the US are underweight.
 
-I’m lowering the priority from high to medium for this example. [Opus’s estimate](https://github.com/george202612/readingNotes/blob/6b8de39725d3bf24a6035c5514278f265e4e5813/smartPortfolios/opusFeedback.md#L59-L70) makes the size clear. Per $10,000 of starting wealth, $43.90 of replacement shares retained after a 30% fall would defer `$43.90 × 30/70 = $18.81` of loss if the original shares cost the pre-fall price. At 15% that delays **$2.82** of potential tax relief. The full $390 loss could save $58.50 if it immediately offsets gains taxed at 15%. With that partial wash sale the current benefit drops to **$55.68**. These amounts illustrate scale before applying the minimum trade size.
+I’d keep this at medium priority given the amount at stake in the example. [Opus’s estimate](https://github.com/george202612/readingNotes/blob/6b8de39725d3bf24a6035c5514278f265e4e5813/smartPortfolios/opusFeedback.md#L59-L70) makes the size clear. Per $10,000 of starting wealth, $43.90 of replacement shares retained after a 30% fall would defer `$43.90 × 30/70 = $18.81` of loss if the original shares cost the pre-fall price. At 15% that delays **$2.82** of potential tax relief. The full $390 loss could save $58.50 if it immediately offsets gains taxed at 15%. With that partial wash sale the current benefit drops to **$55.68**. These amounts illustrate scale before applying the minimum trade size.
 
-I’d make three edits to Opus’s proposed wording.
+[Opus’s revised steps](https://github.com/george202612/readingNotes/blob/624fd5de17b742bd0094fa6ca77d3f65fbb612e4/smartPortfolios/opusFeedback.md#L127-L131) address the order of trades. I’d make the reference to **substantially identical** securities explicit in step 5 as well as [Takeaway 43](https://github.com/george202612/readingNotes/blob/8c7d0aa4e073945c56927363173d83f0b482cb1a/docs/smartPortfolios.html#L9133).
 
-1. Identify planned loss sales before step 3. Point step 3 to **step 6** for the taxable sale. Step 5 covers IRA trades. Check both accounts and a spouse’s purchases for substantially identical securities from 30 days before the sale through 30 days after, including the sale day. The page already addresses automatic reinvestment in [taxable accounts](https://github.com/george202612/readingNotes/blob/8c7d0aa4e073945c56927363173d83f0b482cb1a/docs/smartPortfolios.html#L10460) and [overlapping IRA holdings](https://github.com/george202612/readingNotes/blob/8c7d0aa4e073945c56927363173d83f0b482cb1a/docs/smartPortfolios.html#L12514).
+1. Identify planned loss sales before step 3 and refer readers to **step 6** for the taxable sale. Check both accounts and a spouse’s purchases from 30 days before the sale through 30 days after, including the sale day. The page already addresses automatic reinvestment in [taxable accounts](https://github.com/george202612/readingNotes/blob/8c7d0aa4e073945c56927363173d83f0b482cb1a/docs/smartPortfolios.html#L10460) and [overlapping IRA holdings](https://github.com/george202612/readingNotes/blob/8c7d0aa4e073945c56927363173d83f0b482cb1a/docs/smartPortfolios.html#L12514).
 2. Keep Opus’s proposal to direct the sale proceeds, spare cash and IRA purchase to the same developed-market allocation. [SPDW](https://www.ssga.com/us/en/intermediary/etfs/state-street-spdr-portfolio-developed-world-ex-us-etf-spdw) is an example to evaluate. Choosing a different index alone cannot establish that two funds are sufficiently different for tax purposes. The IRS considers the full circumstances.
 3. Explain the consequence for the matched shares. A taxable replacement generally adds the disallowed loss to the replacement shares’ basis. An IRA or Roth IRA replacement can permanently disallow that loss. See [IRS Publication 550, Wash Sales](https://www.irs.gov/publications/p550) and [Revenue Ruling 2008-5](https://www.irs.gov/pub/irs-drop/rr-08-05.pdf).
 
@@ -152,10 +158,12 @@ I’d make three edits to Opus’s proposed wording.
 
 All amounts are percentages of the portfolio before the fall. For example, `0.10727 × 95.399 − 9.100 − 0.439 ≈ 0.694`. VEA is still the only fund below its band. VWOB remains the IRA holding furthest above target, so the example can still use it to fund the balance.
 
-Two details should follow through to the [worked example](https://github.com/george202612/readingNotes/blob/8c7d0aa4e073945c56927363173d83f0b482cb1a/docs/smartPortfolios.html#L12780-L12820).
+I’d carry two details into the [worked example](https://github.com/george202612/readingNotes/blob/8c7d0aa4e073945c56927363173d83f0b482cb1a/docs/smartPortfolios.html#L12780-L12820).
 
-- Label the original weights **before adding cash**. Once the cash is counted, VWOB accounts for **12.52%** or **12.49%** of the new total. The quoted 12.58% uses the old denominator.
-- Assume the orders clear the minimum or give the example a portfolio size. At $100,000 the first case calls for about $439 of spare cash and a $694 IRA trade. Both clear $150. At $10,000 those two separate orders would be skipped under Takeaway 39.
+- Label the original weights **before adding cash**. Once the cash is counted, VWOB accounts for **12.52%** or **12.49%** of the new total. Opus’s “about 12.5%” works for both.
+- [Opus’s $35,000 threshold](https://github.com/george202612/readingNotes/blob/624fd5de17b742bd0094fa6ca77d3f65fbb612e4/smartPortfolios/opusFeedback.md#L133-L148) works as a round figure for the **pre-fall** portfolio. The smallest order clears the floor at about `$150 ÷ 0.00439 = $34,169`. Describe this as **two purchases toward one target**, since the minimum applies separately to the taxable and IRA orders.
+
+**If a purchase is skipped, recompute the gap.** In the first case with $30,000 before the fall, the $131.70 taxable order falls below $150. The roughly $208 IRA purchase assumes the taxable order went through. By itself it leaves VEA at 10.27%, below 10.727%. Reapplying steps 4 and 5 with the spare cash still in the account gives an IRA purchase of about **$340** to reach the edge. The simplest wording is to assume at least $35,000 for this example and tell readers with smaller portfolios to recalculate after any skipped trade.
 
 ## 4. Other corrections agreed with Opus
 
@@ -166,11 +174,13 @@ Two details should follow through to the [worked example](https://github.com/geo
 | [DBMF and capital gains](https://github.com/george202612/readingNotes/blob/8c7d0aa4e073945c56927363173d83f0b482cb1a/docs/smartPortfolios.html#L13107) | The explanation for excluding DBMF gains places it in the IRA. The [simulation’s tax calculation](https://github.com/george202612/readingNotes/blob/8c7d0aa4e073945c56927363173d83f0b482cb1a/docs/smartPortfolios.html#L14218-L14250) places DBMF in the taxable account. State that the plan holds DBMF in the IRA and the simulation excludes its gains as a simplifying assumption. |
 | [Student’s t distribution](https://github.com/george202612/readingNotes/blob/8c7d0aa4e073945c56927363173d83f0b482cb1a/docs/smartPortfolios.html#L13909) | With five degrees of freedom, 5/3 is the variance and √(5/3) is the standard deviation. The spreadsheet formula is correct. Fix the description of volatility. See [NIST’s distribution reference](https://www.itl.nist.gov/div898/handbook/eda/section3/eda3664.htm). |
 
-[Opus’s extra simulation](https://github.com/george202612/readingNotes/blob/6b8de39725d3bf24a6035c5514278f265e4e5813/smartPortfolios/opusFeedback.md#L95-L98) taxes gains on **both gold and DBMF** at 22%. For the plan, the reported 50-year success rate falls from 97.6% to 97.4% with current yields and from 84.1% to 83.1% with the book’s returns. Describe the one-percentage-point maximum as an observed result of those runs. It doesn’t isolate DBMF’s effect or bound future outcomes. The [historical replay](https://github.com/george202612/readingNotes/blob/8c7d0aa4e073945c56927363173d83f0b482cb1a/docs/smartPortfolios.html#L14361-L14363) holds only stocks and Treasuries.
+[Opus’s new runs](https://github.com/george202612/readingNotes/blob/624fd5de17b742bd0094fa6ca77d3f65fbb612e4/smartPortfolios/opusFeedback.md#L73-L84) now isolate DBMF. With DBMF gains alone taxed at 22%, the reported 50-year success rate falls from **97.6% to 97.5%** with current yields and **84.1% to 83.5%** with the book’s returns. Taxing both gold and DBMF gives 97.4% and 83.1%. In four additional runs, the combined effect ranged from 0.19 to 0.29 percentage points and 0.88 to 1.02 points, respectively.
+
+I’d describe the joint effect as **about 0.2 to 1.0 percentage points in these runs for the plan’s mix**. The figures are Opus’s simulation results. A one-point upper bound would be too strong. The [historical replay](https://github.com/george202612/readingNotes/blob/8c7d0aa4e073945c56927363173d83f0b482cb1a/docs/smartPortfolios.html#L14361-L14363) holds only stocks and Treasuries.
 
 ## 5. Medium priority — Keep chart values visible and inside the figure
 
-I reproduced [Opus’s chart findings](https://github.com/george202612/readingNotes/blob/6b8de39725d3bf24a6035c5514278f265e4e5813/smartPortfolios/opusFeedback.md#L103-L127) in Chromium 161 and tested the proposed changes on a temporary copy. My original description was too broad. The six line charts have seven panels because the final figure has two. All seven lost their tooltip on release in Chromium. The three bar charts kept theirs. Opus reports that Firefox also lost the bar tooltips.
+In the previous review I reproduced [Opus’s chart findings](https://github.com/george202612/readingNotes/blob/6b8de39725d3bf24a6035c5514278f265e4e5813/smartPortfolios/opusFeedback.md#L103-L127) in Chromium 161 and tested the proposed changes on a temporary copy. My original description was too broad. The six line charts have seven panels because the final figure has two. All seven lost their tooltip on release in Chromium. The three bar charts kept theirs. Opus reports that Firefox also lost the bar tooltips.
 
 | Check | Current article | Temporary copy |
 |---|---|---|
@@ -191,4 +201,4 @@ Allow wrapping, cap the box at `min(17rem,100%)` and use `.tip:not(.on){display:
 
 ## Scope and limitations
 
-I tested the local HTML with Playwright and Chromium at widths from 320 to 1440 pixels using emulated touch. I did not independently test Firefox, Safari, physical phones or screen readers. The repository omits the simulation programs. I reconstructed the momentum results from public data, but I could not rerun Opus’s 20,000 retirement scenarios or verify the reported gold and DBMF sensitivity independently.
+I used Playwright and Chromium at widths from 320 to 1440 pixels with emulated touch on mobile. I did not independently test Firefox, Safari, physical phones or screen readers. The repository omits the simulation programs. I reconstructed the momentum results from public data, but I could not rerun Opus’s 20,000 retirement scenarios or verify the reported gold and DBMF sensitivity independently.
