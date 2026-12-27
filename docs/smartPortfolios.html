@@ -131,11 +131,11 @@ figure.viz text.n{fill:var(--ink)}
 .legend li{margin:0; display:flex; align-items:center; gap:.45rem}
 .legend i{width:12px; height:12px; border-radius:3px; flex:none; -webkit-print-color-adjust:exact; print-color-adjust:exact}      /* browsers leave backgrounds off the paper, and a legend is useless without its colours */
 .legend i.ln{height:3px; width:18px; border-radius:2px}
-.tip{position:absolute; pointer-events:none; background:var(--bg); color:var(--ink); border:1px solid var(--axis); border-radius:6px; padding:.45rem .6rem; font-size:.85rem; line-height:1.4; box-shadow:0 3px 12px rgba(0,0,0,.14); opacity:0; transition:opacity .1s; max-width:17rem; z-index:3}
-.tip.on{opacity:1}
+.tip{position:absolute; pointer-events:none; background:var(--bg); color:var(--ink); border:1px solid var(--axis); border-radius:6px; padding:.45rem .6rem; font-size:.85rem; line-height:1.4; box-shadow:0 3px 12px rgba(0,0,0,.14); max-width:min(17rem,100%); z-index:3}
+.tip:not(.on){display:none}
 .tip .h{color:var(--ink2); margin-bottom:.1rem}
-.tip div.r{display:flex; align-items:center; gap:.4rem; white-space:nowrap}
-.tip div.r i{width:12px; height:3px; border-radius:2px; flex:none}
+.tip div.r{display:flex; align-items:baseline; gap:.4rem}
+.tip div.r i{width:12px; height:3px; border-radius:2px; flex:none; align-self:center}
 .tip b{font-weight:680; font-variant-numeric:tabular-nums}
 .panels{display:grid; gap:1.2rem 1.6rem}
 @media (min-width:40rem){.panels{grid-template-columns:1fr 1fr}}
@@ -385,7 +385,7 @@ Money
 <p><strong>Does automatic reinvestment save time?</strong> About ten minutes a year, and ETFs offer it too. If you live on the payouts you need the cash, and what is left over is your best tool for rebalancing without tax. Turn it on only in the IRA. <a href="#q3">Full answer</a></p>
 <h2 id="two-warnings">Two warnings</h2>
 <ul>
-<li><strong>The book's momentum gain didn't hold up when I tested it.</strong> It reports about 1% a year. I found 0.0–0.7%, before tax and costs, and none of my results is clearly more than luck. I left it out of the plan. (<a href="#t31">31</a>)</li>
+<li><strong>The book's momentum gain didn't hold up when I tested it.</strong> It reports about 1% a year. I found 0.0–0.7%, before tax and costs, and it may be no more than luck. I left it out of the plan. (<a href="#t31">31</a>)</li>
 <li><strong>The safety margin at 2% spending is real but not large.</strong> Over every 50-year stretch of US history since 1928, taking out 2% a year never emptied the portfolio. More than about 2.1% would have. (That history is US stocks and Treasuries. The plan's own funds are too young.) The bolder "compromise" portfolio had a wider margin in history, though not at today's yields. (<a href="#fifty">Part 6</a>)</li>
 </ul>
 <h2 id="how-to-read-the-rest">How to read the rest</h2>
@@ -7360,13 +7360,13 @@ Years
 </tr>
 </tbody>
 </table></div>
-<p>One month proves nothing, of course. Over all the months, the results are below. The last column uses the signal as described above, with cash subtracted. The figure after ± is its standard error (<a href="#tool2">tool 2</a>).</p>
+<p>One month proves nothing, of course. Over all the months, the results are below. Each of my tests starts as early as the data allow, in the first month with a full year of returns behind it. (Only the one for 2017–2026 starts later, with the year the book came out.) The last column uses the signal as described above, with cash subtracted. The figure after ± is its standard error (<a href="#tool2">tool 2</a>).</p>
 <div class="tbl"><table style="width:100%;">
 
 <thead>
 <tr class="header">
 <th>Data</th>
-<th>Years</th>
+<th>Months held</th>
 <th style="text-align: right;">Extra return a year, signal as in the book</th>
 <th style="text-align: right;">The same, with cash subtracted</th>
 </tr>
@@ -7380,33 +7380,33 @@ Years
 </tr>
 <tr class="even">
 <td>My test on the same kind of data, trading at once</td>
-<td class="nw">1872–2016</td>
+<td>Feb 1872–Dec 2016</td>
 <td class="nw" style="text-align: right;">+0.16%</td>
 <td class="nw" style="text-align: right;">–</td>
 </tr>
 <tr class="odd">
 <td>The same, trading one month later</td>
-<td class="nw">1872–2016</td>
+<td>Mar 1872–Dec 2016</td>
 <td class="nw" style="text-align: right;">0.00%</td>
 <td class="nw" style="text-align: right;">–</td>
 </tr>
 <tr class="even">
 <td>US stocks and 10-year Treasuries, month-end prices</td>
-<td class="nw">1963–2016</td>
+<td>Feb 1963–Dec 2016</td>
 <td class="nw" style="text-align: right;">+0.03%</td>
 <td style="text-align: right;">+0.18% ± 0.25%</td>
 </tr>
 <tr class="odd">
 <td>The same, since the book came out</td>
-<td class="nw">2017–2026</td>
+<td>Jan 2017–Oct 2026</td>
 <td class="nw" style="text-align: right;">+0.38%</td>
 <td style="text-align: right;">+0.70% ± 0.51%</td>
 </tr>
 <tr class="even">
 <td>US stocks against other developed markets</td>
-<td class="nw">1991–2026</td>
-<td class="nw" style="text-align: right;">+0.13%</td>
-<td style="text-align: right;">+0.19% ± 0.13%</td>
+<td>Jul 1991–Oct 2026</td>
+<td class="nw" style="text-align: right;">+0.17%</td>
+<td style="text-align: right;">+0.22% ± 0.13%</td>
 </tr>
 </tbody>
 </table></div>
@@ -7504,7 +7504,7 @@ US and other developed stocks
 1991–2026
 </td>
 <td>
-+0.19
++0.22
 </td>
 </tr>
 </tbody>
@@ -7512,7 +7512,7 @@ US and other developed stocks
 </div>
 </details>
 </figure>
-<p><strong>Is that more than luck?</strong> To be 95% sure, a gain has to be more than 1.645 standard errors above zero (<a href="#bellcurve">bell curve table</a>). The best of the three is <span class="nb"><math><mrow><mfrac><mn>0.19</mn><mn>0.13</mn></mfrac><mo>=</mo><mn>1.46</mn></mrow></math>,</span> so none of them is. Two of them do pass the easier 90% test of <a href="#t35">takeaway 35</a>, which asks for 1.28. So there may well be a real effect. But it's small, and I can't be sure of it.</p>
+<p><strong>Is that more than luck?</strong> To be 95% sure, a gain has to be more than 1.645 standard errors above zero (<a href="#bellcurve">bell curve table</a>). Of the three results in the last column, only the bottom one gets there, and only just: <span class="nb"><math><mrow><mfrac><mn>0.22</mn><mn>0.13</mn></mfrac><mo>=</mo><mn>1.69</mn></mrow></math>.</span> That's weak evidence, because three tests have three chances to be lucky. By luck alone, each one passes 5% of the time. So the chance that at least one of them does is up to <span class="nb"><math><mrow><mn>3</mn><mo>×</mo><mn>5</mn><mtext>%</mtext><mo>=</mo><mn>15</mn><mtext>%</mtext></mrow></math>.</span> The result for 2017–2026, with <span class="nb"><math><mrow><mfrac><mn>0.70</mn><mn>0.51</mn></mfrac><mo>=</mo><mn>1.37</mn></mrow></math>,</span> passes only the easier 90% test of <a href="#t35">takeaway 35</a>, which asks for 1.28. So there may well be a real effect. But it's small, and I can't be sure of it.</p>
 <p><strong>Why long-run data can fool you.</strong> The book's chart starts in 1871, which points to Robert Shiller's long history. Its monthly prices are <em>averages</em> of daily prices. That creates momentum on paper. Suppose a price climbs steadily from $100 to $110 during January, then stays at $110 all February.</p>
 <div class="tbl st"><table class="steps">
 
@@ -7542,8 +7542,8 @@ US and other developed stocks
 </tbody>
 </table></div>
 <p>By March the illusion is over. March's average is $110 and so was February's, so the data show a return of 0%. That is why the gain vanishes when I trade one month later. I only got close to the book's 1% by letting the signal include the month being traded, which is impossible in real life. I can't see the author's code, so I can't say why our results differ.</p>
-<p>Costs matter too. Followed monthly, the rule trades about 27% of the portfolio a year, against 3% for plain yearly rebalancing.</p>
-<p><strong>In this plan.</strong> The rule might add 0.0–0.7% of the portfolio a year, before tax. Now set the extra selling against it:</p>
+<p><strong>Costs matter too.</strong> From 1963 to 2026, the monthly tilt traded about 31% of the portfolio a year. Plain rebalancing traded 9% if done monthly and 3% if done yearly.</p>
+<p><strong>In this plan.</strong> The rule might add 0.0–0.7% of the portfolio a year, before tax. Now set the tax on the extra selling against it. Take the best case, 2017–2026. The tilt traded 37.09% of the portfolio a year, and plain monthly rebalancing 8.88%:</p>
 <div class="tbl st"><table class="steps">
 
 <thead>
@@ -7556,22 +7556,72 @@ US and other developed stocks
 <tbody>
 <tr class="odd">
 <td class="n">1</td>
-<td class="s"><math><mrow><mn>27</mn><mtext>%</mtext><mo>−</mo><mn>3</mn><mtext>%</mtext><mo>=</mo><mn>24</mn><mtext>%</mtext></mrow></math></td>
+<td class="s"><math><mn>37.09</mn><mtext>%</mtext><mo>−</mo><mn>8.88</mn><mtext>%</mtext></math> <math><mo form="infix" lspace="0">=</mo><mn>28.21</mn><mtext>%</mtext></math></td>
 <td class="w">The extra part of the portfolio sold each year</td>
 </tr>
 <tr class="even">
 <td class="n">2</td>
-<td class="s"><math><mrow><mn>24</mn><mtext>%</mtext><mo>×</mo><mn>80</mn><mtext>%</mtext><mo>=</mo><mn>19.2</mn><mtext>%</mtext></mrow></math></td>
+<td class="s"><math><mn>28.21</mn><mtext>%</mtext><mo>×</mo><mn>80</mn><mtext>%</mtext></math> <math><mo form="infix" lspace="0">=</mo><mn>22.57</mn><mtext>%</mtext></math></td>
 <td class="w">The part of it in the taxable account, which holds 80% of the money</td>
 </tr>
 <tr class="odd">
 <td class="n">3</td>
-<td class="s"><math><mn>19.2</mn><mtext>%</mtext><mo>×</mo><mn>10</mn><mtext>%</mtext><mo>×</mo><mn>22</mn><mtext>%</mtext></math> <math><mo form="infix" lspace="0">=</mo><mn>0.42</mn><mtext>%</mtext></math></td>
+<td class="s"><math><mn>22.57</mn><mtext>%</mtext><mo>×</mo><mn>10</mn><mtext>%</mtext><mo>×</mo><mn>22</mn><mtext>%</mtext></math> <math><mo form="infix" lspace="0">=</mo><mn>0.50</mn><mtext>%</mtext></math></td>
 <td class="w">The tax if only a tenth of what you sell is gain. I tax it like interest, because with monthly trading you'll often have held it for less than a year.</td>
 </tr>
 </tbody>
 </table></div>
-<p>So even if only a tenth of what you sell is gain, the tax takes more than half of the best result, and more than all of the others. The rule often sells what has fallen, so your tax could be lower. But the benefit could be nothing at all. That is why it isn't in the main plan.</p>
+<p>Here are all five tests, worked out in the same way. The first two use the book's signal, and the other three subtract cash. All figures are in percent of the portfolio a year:</p>
+<div class="tbl"><table>
+
+<thead>
+<tr class="header">
+<th>Test</th>
+<th style="text-align: right;">Gain</th>
+<th style="text-align: right;">Traded with the tilt</th>
+<th style="text-align: right;">Traded without it</th>
+<th style="text-align: right;">Extra tax</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>US stocks and bonds, 1872–2016, trading at once</td>
+<td class="nw" style="text-align: right;">+0.16%</td>
+<td class="nw" style="text-align: right;">17.66%</td>
+<td class="nw" style="text-align: right;">7.26%</td>
+<td class="nw" style="text-align: right;">0.18%</td>
+</tr>
+<tr class="even">
+<td>The same, trading one month later</td>
+<td class="nw" style="text-align: right;">0.00%</td>
+<td class="nw" style="text-align: right;">19.90%</td>
+<td class="nw" style="text-align: right;">7.26%</td>
+<td class="nw" style="text-align: right;">0.22%</td>
+</tr>
+<tr class="odd">
+<td>US stocks and Treasuries, 1963–2016</td>
+<td class="nw" style="text-align: right;">+0.18%</td>
+<td class="nw" style="text-align: right;">30.40%</td>
+<td class="nw" style="text-align: right;">8.69%</td>
+<td class="nw" style="text-align: right;">0.38%</td>
+</tr>
+<tr class="even">
+<td>The same, 2017–2026</td>
+<td class="nw" style="text-align: right;">+0.70%</td>
+<td class="nw" style="text-align: right;">37.09%</td>
+<td class="nw" style="text-align: right;">8.88%</td>
+<td class="nw" style="text-align: right;">0.50%</td>
+</tr>
+<tr class="odd">
+<td>US stocks against other developed markets, 1991–2026</td>
+<td class="nw" style="text-align: right;">+0.22%</td>
+<td class="nw" style="text-align: right;">22.58%</td>
+<td class="nw" style="text-align: right;">6.61%</td>
+<td class="nw" style="text-align: right;">0.28%</td>
+</tr>
+</tbody>
+</table></div>
+<p>So even if only a tenth of what you sell is gain, the tax takes about 70% of what the tilt earns in the best case, and more than all of it in the other four. The rule often sells what has fallen, so your tax could be lower. But the benefit could be nothing at all. That is why it isn't in the main plan.</p>
 <p><strong>Caveat.</strong> Many studies find momentum in <em>individual stocks</em> and across many markets, where it's stronger. My tests cover only the few broad classes you'd be choosing between.</p>
 <h3 class="take" id="t32">32. A yield tilt can help between similar assets, never between stocks and bonds</h3>
 <p class="do"><strong>What to do.</strong> Don't use yields to choose between stocks and bonds. If you like the idea, use it only to lean between stock regions or between bond funds, and only in the IRA.</p>
@@ -9130,8 +9180,8 @@ The six lines with US history
 </table></div>
 <p><strong>What the 0% rate doesn't cover.</strong> You must have held the shares for more than a year. Gold funds don't get this rate (<a href="#t42">takeaway 42</a>). Your state may still tax the gain. And the gain counts as income even at 0%. So it can make more of your Social Security taxable, raise your Medicare premiums two years later, or cut a subsidy for health insurance.</p>
 <p><strong>In this plan.</strong> Allow about two hours a year. That is my estimate. When I replayed the routine on real prices, no year needed more than 5 trades. <a href="#routine">Part 5</a> has the full routine with the plan's numbers.</p>
-<p><strong>Caveat.</strong> In step 6, mind the US "wash sale" rule. If you buy the same or a nearly identical fund within 30 days before or after the sale, <em>including through automatic reinvestment</em>, the tax loss is postponed. If you buy it <em>inside your IRA</em>, the loss on that many shares is gone for good (IRS Revenue Ruling 2008-5). Swap into a similar fund that tracks a different index.</p>
-<p>For the stock funds, check where the new index puts South Korea. FTSE, whose indexes VEA and VWO follow, counts it as a developed market. So VEA holds it (<a href="#t27">takeaway 27</a>) and VWO doesn't. MSCI still counts it as an emerging market. With an MSCI fund in place of VWO you'd hold South Korea twice. With one in place of VEA you'd hold none of it.</p>
+<p><strong>Caveat.</strong> In step 6, mind the US "wash sale" rule. It applies if you buy the same fund, or one that is "substantially identical", within 30 days before or after the sale, <em>including through automatic reinvestment</em>. The tax loss is then postponed: it's added to the cost of the new shares. If you buy <em>inside your IRA</em>, the loss on that many shares is gone for good (IRS Revenue Ruling 2008-5). A purchase by your spouse counts too. So decide what you'll sell at a loss before you buy anything in steps 3 and 5. The usual way out is to swap into a similar fund that tracks a different index. That's no guarantee, because the IRS looks at all the facts of a case (<a href="#sources">Publication 550</a>).</p>
+<p>For the stock funds, check where the new index puts South Korea. FTSE, whose indexes VEA and VWO follow, counts it as a developed market. So VEA holds it (<a href="#t27">takeaway 27</a>) and VWO doesn't. MSCI still counts it as an emerging market. With an MSCI fund in place of VWO you'd hold South Korea twice. With one in place of VEA you'd hold none of it. S&amp;P counts it as developed, like FTSE. So SPDW, which follows an S&amp;P index, is one fund to look at in place of VEA.</p>
 <h3 class="take" id="t44">44. If you already own investments, repair the worst fault first</h3>
 <p class="do"><strong>What to do.</strong> Skip this if your money is still in cash. If not, decide on the final portfolio first, then move towards it in the book's order of priority.</p>
 <blockquote>
@@ -9394,7 +9444,7 @@ The six lines with US history
 </tr>
 <tr class="odd">
 <td>Largest tilt</td>
-<td>1.48 times the normal weight</td>
+<td>1.48 times the normal weight, before rescaling</td>
 <td>No limit</td>
 </tr>
 <tr class="even">
@@ -9638,7 +9688,7 @@ Range from pure chance
 </tr>
 </tbody>
 </table></div>
-<p>So a momentum investor's weight for stocks swings between 52% and 39%. In my test the rule traded 27% of the portfolio a year, against 3% for plain yearly rebalancing.</p>
+<p>So a momentum investor's weight for stocks swings between 52% and 39%. In my test the rule traded 31% of the portfolio a year, against 3% for plain yearly rebalancing.</p>
 <h3 id="step-6.-the-honest-test-leaving-it-alone-did-earn-more">Step 6. The honest test: leaving it alone did earn more</h3>
 <p><strong>How the test works.</strong> It uses US stocks and 10-year Treasuries from February 1963 to October 2026, before costs and tax. Both start with equal risk weights. Here is the first year, for the portfolio that rebalances once a year:</p>
 <div class="tbl st"><table class="steps">
@@ -9721,7 +9771,7 @@ Range from pure chance
 </tr>
 </tbody>
 </table></div>
-<p><strong>The results:</strong></p>
+<p><strong>The results.</strong> The two momentum rows follow the rule of <a href="#t31">takeaway 31</a>, with cash subtracted from the signal:</p>
 <div class="tbl"><table class="wide">
 
 <thead>
@@ -9753,19 +9803,19 @@ Range from pure chance
 </tr>
 <tr class="odd">
 <td>Momentum tilt, monthly</td>
-<td class="nw" style="text-align: right;">7.5%</td>
-<td class="nw" style="text-align: right;">7.5%</td>
+<td class="nw" style="text-align: right;">7.7%</td>
+<td class="nw" style="text-align: right;">7.7%</td>
 <td class="nw" style="text-align: right;">−20%</td>
-<td class="nw" style="text-align: right;">45%</td>
-<td class="nw" style="text-align: right;">27%</td>
+<td class="nw" style="text-align: right;">46%</td>
+<td class="nw" style="text-align: right;">31%</td>
 </tr>
 <tr class="even">
 <td>Momentum tilt, once a year</td>
-<td class="nw" style="text-align: right;">7.6%</td>
-<td class="nw" style="text-align: right;">7.6%</td>
+<td class="nw" style="text-align: right;">7.8%</td>
+<td class="nw" style="text-align: right;">7.7%</td>
 <td class="nw" style="text-align: right;">−20%</td>
-<td class="nw" style="text-align: right;">31%</td>
-<td class="nw" style="text-align: right;">7%</td>
+<td class="nw" style="text-align: right;">33%</td>
+<td class="nw" style="text-align: right;">9%</td>
 </tr>
 <tr class="odd">
 <td><em>All stocks, for scale</em></td>
@@ -9777,6 +9827,7 @@ Range from pure chance
 </tr>
 </tbody>
 </table></div>
+<p><strong>The yearly tilt was lucky with its month.</strong> It resets every February, and gained 0.33 points a year over plain yearly rebalancing (7.76% against 7.43%). When I tried all twelve months, February and July came out best, and April worst with −0.10. The average is 0.20 points, with a standard error of 0.18 (<a href="#tool2">tool 2</a>). So this gain could be luck too.</p>
 <figure class="viz" data-chart="share">
 <figcaption>
 <span class="t">Left alone, a careful portfolio turned into a bold one</span><span class="s">Share of the portfolio in US stocks at the end of each February, and of October 2026. It was set to 29% at the start of February 1963.</span>
@@ -9830,7 +9881,7 @@ Feb 1963
 28%
 </td>
 <td>
-20%
+22%
 </td>
 <td>
 28%
@@ -9844,7 +9895,7 @@ Feb 1970
 39%
 </td>
 <td>
-25%
+28%
 </td>
 <td>
 28%
@@ -9858,7 +9909,7 @@ Feb 1977
 35%
 </td>
 <td>
-25%
+23%
 </td>
 <td>
 28%
@@ -9872,7 +9923,7 @@ Feb 1984
 47%
 </td>
 <td>
-28%
+37%
 </td>
 <td>
 28%
@@ -9886,7 +9937,7 @@ Feb 1991
 51%
 </td>
 <td>
-26%
+24%
 </td>
 <td>
 30%
@@ -9914,7 +9965,7 @@ Feb 2005
 61%
 </td>
 <td>
-27%
+28%
 </td>
 <td>
 29%
@@ -9942,7 +9993,7 @@ Feb 2019
 75%
 </td>
 <td>
-23%
+25%
 </td>
 <td>
 29%
@@ -9956,7 +10007,7 @@ Feb 2026
 88%
 </td>
 <td>
-28%
+30%
 </td>
 <td>
 28%
@@ -9970,7 +10021,7 @@ Oct 2026
 90%
 </td>
 <td>
-45%
+46%
 </td>
 <td>
 31%
@@ -12509,11 +12560,11 @@ All correlations between the 11 funds, five years of weekly returns
 <ol type="1">
 <li><strong>Add up both accounts.</strong> Work out each fund's share of the total.</li>
 <li><strong>Refill the reserve</strong> to one year of spending, and set aside the tax you owe, also on last year's gains. If the year's payouts fell short, sell a little of whatever is furthest above target, smallest gain first.</li>
-<li><strong>Put leftover cash</strong> into the taxable fund furthest below its target. If two are level, take the one with the larger target.</li>
+<li><strong>Put leftover cash</strong> into the taxable fund furthest below its target. If two are level, take the one with the larger target. If you're about to sell that fund at a loss (step 6), put the cash into its replacement instead (<a href="#t43">takeaway 43</a>).</li>
 <li><strong>List funds still outside their zone</strong> (±2.3 points).</li>
-<li><strong>Fix them inside the IRA if you can.</strong> Sales there aren't taxed, and the IRA can hold any of the 11 funds. Just don't buy VTEB there. It yields less than a Treasury (4.01% against 4.92%) because its interest is tax-free, and in an IRA that saves you nothing. If VTEB is too low, fix it in the taxable account. If you sell a fund at a loss in the taxable account, don't buy it in the IRA within 30 days before or after (<a href="#t43">takeaway 43</a>). Turn automatic reinvestment off in the IRA for any fund you hold in both accounts. Each June, use that cash to buy what is furthest below its target.</li>
+<li><strong>Fix them inside the IRA if you can.</strong> Sales there aren't taxed, and the IRA can hold any of the 11 funds. Just don't buy VTEB there. It yields less than a Treasury (4.01% against 4.92%) because its interest is tax-free, and in an IRA that saves you nothing. If VTEB is too low, fix it in the taxable account. If you sell a fund at a loss in the taxable account, don't buy it in either account from 30 days before the sale to 30 days after. The same goes for a "substantially identical" fund, and for your spouse's accounts (<a href="#t43">takeaway 43</a>). Turn automatic reinvestment off in the IRA for any fund you hold in both accounts. Each June, use that cash to buy what is furthest below its target.</li>
 <li><strong>In the taxable account,</strong> sell funds that show a loss or almost no gain. Leave funds with a large gain alone, unless stocks as a whole are more than 5 points above target (<a href="#t41">takeaway 41</a>).</li>
-<li><strong>Trade only to the edge of the zone,</strong> and skip anything under 0.1% of the portfolio, the smallest trade the book thinks worth making (<a href="#t39">takeaway 39</a>).</li>
+<li><strong>Trade only to the edge of the zone,</strong> and skip anything under 0.1% of the portfolio, or under $150 if that is more. That is the smallest trade the book thinks worth making (<a href="#t39">takeaway 39</a>).</li>
 <li><strong>Every few years, update the volatilities.</strong> Change the money targets only if they have clearly moved. Don't change the risk weights.</li>
 <li><strong>Once a year, check fees and fund size.</strong> Switch only if the saving beats the cost and the tax.</li>
 </ol>
@@ -12661,12 +12712,13 @@ All 15 trades of the replay
 </table></div>
 </details>
 <p><strong>A worked example.</strong> Suppose stocks fall 30%, bonds gain 3%, and gold and managed futures don't move. The portfolio falls by about 5%.</p>
-<div class="tbl"><table>
+<div class="tbl"><table style="width:100%;">
+
 <thead>
 <tr class="header">
 <th>Fund</th>
 <th style="text-align: right;">Before × change = after</th>
-<th style="text-align: right;">Share of the new total</th>
+<th style="text-align: right;">Share of the total, before the leftover cash</th>
 <th style="text-align: right;">Zone</th>
 <th></th>
 </tr>
@@ -12765,7 +12817,7 @@ All 15 trades of the replay
 </tr>
 </tbody>
 </table></div>
-<p>Only VEA has left its zone. How much do you buy?</p>
+<p>Only VEA has left its zone. How much do you buy? The year's leftover cash (<a href="#income">worked out above</a>) isn't in the table yet. It belongs to the portfolio too, so count it first. Everything is in percent of the portfolio before the fall. With tax at 22% and 15%:</p>
 <div class="tbl st"><table class="steps">
 
 <thead>
@@ -12778,46 +12830,49 @@ All 15 trades of the replay
 <tbody>
 <tr class="odd">
 <td class="n">1</td>
-<td class="s"><math><mfrac><mrow><mn>9.100</mn><mtext>%</mtext></mrow><mrow><mn>94.960</mn><mtext>%</mtext></mrow></mfrac></math> <math><mo form="infix" lspace="0">=</mo><mn>9.583</mn><mtext>%</mtext></math></td>
-<td class="w">VEA's share after the fall</td>
+<td class="s"><math><mn>94.960</mn><mtext>%</mtext><mo>+</mo><mn>0.439</mn><mtext>%</mtext></math> <math><mo form="infix" lspace="0">=</mo><mn>95.399</mn><mtext>%</mtext></math></td>
+<td class="w">The total, with the leftover cash</td>
 </tr>
 <tr class="even">
 <td class="n">2</td>
 <td class="s"><math><mn>13.000</mn><mtext>%</mtext><mo>−</mo><mn>2.273</mn><mtext>%</mtext></math> <math><mo form="infix" lspace="0">=</mo><mn>10.727</mn><mtext>%</mtext></math></td>
-<td class="w">The lower edge of its zone: target minus half the zone</td>
+<td class="w">The lower edge of VEA's zone: target minus half the zone</td>
 </tr>
 <tr class="odd">
 <td class="n">3</td>
-<td class="s"><math><mn>10.727</mn><mtext>%</mtext><mo>−</mo><mn>9.583</mn><mtext>%</mtext></math> <math><mo form="infix" lspace="0">=</mo><mn>1.144</mn><mtext>%</mtext></math></td>
-<td class="w">How far below the edge it is, as a share of the new total</td>
+<td class="s"><math><mn>10.727</mn><mtext>%</mtext><mo>×</mo><mn>95.399</mn><mtext>%</mtext></math> <math><mo form="infix" lspace="0">=</mo><mn>10.233</mn><mtext>%</mtext></math></td>
+<td class="w">What VEA has to be worth to reach that edge</td>
 </tr>
 <tr class="even">
 <td class="n">4</td>
-<td class="s"><math><mn>1.144</mn><mtext>%</mtext><mo>×</mo><mn>94.960</mn><mtext>%</mtext></math> <math><mo form="infix" lspace="0">=</mo><mn>1.086</mn><mtext>%</mtext></math></td>
-<td class="w">The same as a share of the portfolio before the fall. Buy this much to get back to the edge.</td>
+<td class="s"><math><mn>10.233</mn><mtext>%</mtext><mo>−</mo><mn>9.100</mn><mtext>%</mtext></math> <math><mo form="infix" lspace="0">=</mo><mn>1.133</mn><mtext>%</mtext></math></td>
+<td class="w">So buy this much VEA</td>
 </tr>
 </tbody>
 </table></div>
-<p>After a crash that will be on every front page, you make <strong>one purchase of about 1.1% of the portfolio</strong>. The year's leftover cash pays for part of it. The rest comes from the IRA, with no tax:</p>
+<p>With tax at 12% and 0%, the leftover cash is 0.693%, and you buy <math><mn>10.727</mn><mtext>%</mtext><mo>×</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>94.960</mn><mtext>%</mtext><mo>+</mo><mn>0.693</mn><mtext>%</mtext><mo form="postfix" stretchy="true">)</mo></mrow></math> <math><mo form="infix" lspace="0">−</mo><mn>9.100</mn><mtext>%</mtext></math> <span class="nb"><math><mo form="infix" lspace="0">=</mo><mn>1.161</mn><mtext>%</mtext></math>.</span></p>
+<p>After a crash that will be on every front page, that is <strong>one fund, for about 1.1% or 1.2% of the portfolio</strong>. It takes two orders. The leftover cash buys VEA in the taxable account. The IRA buys the rest, with no tax:</p>
 <div class="tbl"><table>
 <thead>
 <tr class="header">
 <th></th>
-<th style="text-align: right;">Purchase − leftover cash = still to find</th>
+<th style="text-align: right;">Purchase − leftover cash = the part for the IRA</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
 <td>Tax at 22% and 15%</td>
-<td style="text-align: right;">1.086% − 0.439% = 0.647%</td>
+<td style="text-align: right;">1.133% − 0.439% = 0.694%</td>
 </tr>
 <tr class="even">
 <td>Tax at 12% and 0%</td>
-<td style="text-align: right;">1.086% − 0.693% = 0.393%</td>
+<td style="text-align: right;">1.161% − 0.693% = 0.468%</td>
 </tr>
 </tbody>
 </table></div>
-<p>Sell that much VWOB inside the IRA and buy VEA there. VWOB is the IRA fund furthest above its target (12.58% against 11.6%). Normally VEA belongs in the taxable account, because in an IRA you lose the credit for the foreign tax it pays. On such a small amount that costs very little, and buying it there would mean selling something in the taxable account, perhaps at a gain. If you also sell VEA at a loss in the taxable account, buy VTI in the IRA instead of VEA.</p>
+<p>In the IRA, sell that much VWOB and buy VEA. VWOB is the IRA fund furthest above its target (about 12.5% with the cash counted, against 11.6%). Normally VEA belongs in the taxable account, because in an IRA you lose the credit for the foreign tax it pays. On such a small amount that costs very little, and buying it there would mean selling something in the taxable account, perhaps at a gain.</p>
+<p><strong>If you also want to use the loss on VEA,</strong> sell it in the taxable account and buy a similar fund that tracks a different index (<a href="#t43">takeaway 43</a>). Put the leftover cash and the IRA purchase into that fund too, and count it as VEA from then on.</p>
+<p><strong>In a small portfolio, one of the two orders can drop out.</strong> If the portfolio was worth less than about $35,000 before the fall, the smaller order is under the $150 minimum (<a href="#t39">takeaway 39</a>). Skip it, and then work out again how much VEA you still need before you place the other one.</p>
 <h2 id="ira">US rules the book can't tell you</h2>
 <p><em>(The book is British, and this part is mine.)</em></p>
 <ul>
@@ -13104,7 +13159,7 @@ All 15 trades of the replay
 <li>A loss is kept and set against later gains.</li>
 <li>The tax is paid at the end of the year.</li>
 </ul>
-<p>Gains on the other funds are left out. Bond prices rise little in the long run, DBMF is in the IRA, and gold is a small part of the portfolio.</p>
+<p>Gains on the other funds are left out, to keep the tests simple. Bond prices rise little in the long run, and gold and DBMF are a small part of the portfolio. (The plan holds DBMF in the IRA. Test 1 <a href="#middle">puts it outside</a>.) As a check, I ran test 1 again and taxed the gains on both at 22%. At 2% spending, the share of futures in which the plan's money lasts fell by about 0.2 points with today's yields and about 1.0 points with the book's returns.</p>
 <h2 id="mc">Test 1: 20,000 imagined futures</h2>
 <h3 id="the-assumptions">The assumptions</h3>
 <p>I used two sets of assumptions for compound returns above inflation:</p>
@@ -13906,7 +13961,7 @@ All 50 years of this future
 </tbody>
 </table></div>
 </details>
-<p class="trust"><strong>Taken on trust.</strong> The surprises in line 3 don't follow the bell curve but a relative of it with fatter tails, because real markets have more bad years than the bell curve allows (<a href="#t8">takeaway 8</a>). It is called Student's <em>t</em> distribution with 5 degrees of freedom, scaled so that its volatility is the one I assume. With it, a year that is three standard deviations below average has a chance of 0.59%, about once in 170 years. The bell curve says 0.13%, once in 740. (To check it in a spreadsheet, type <code>=T.DIST(-3*SQRT(5/3),5,TRUE)</code>. Without the <span class="nb"><math><msqrt><mrow><mn>5</mn><mo lspace="0" rspace="0">/</mo><mn>3</mn></mrow></msqrt></math>,</span> which is the volatility of the unscaled curve, you'd get 1.50%.)</p>
+<p class="trust"><strong>Taken on trust.</strong> The surprises in line 3 don't follow the bell curve but a relative of it with fatter tails, because real markets have more bad years than the bell curve allows (<a href="#t8">takeaway 8</a>). It is called Student's <em>t</em> distribution with 5 degrees of freedom, scaled so that its volatility is the one I assume. With it, a year that is three standard deviations below average has a chance of 0.59%, about once in 170 years. The bell curve says 0.13%, once in 740. (To check it in a spreadsheet, type <code>=T.DIST(-3*SQRT(5/3),5,TRUE)</code>. Without the <code>SQRT(5/3)</code>, which is the volatility of the unscaled curve, you'd get 1.50%.)</p>
 <h3 id="the-results">The results</h3>
 <p>This is the share of the 20,000 futures in which the money lasts:</p>
 <div class="tbl"><table>
@@ -15528,7 +15583,7 @@ All 50 years from 1937
 <p><strong>The book.</strong> Robert Carver, <em>Smart Portfolios: A practical guide to building and maintaining intelligent investment portfolios</em>, Harriman House, 2017.</p>
 <p><strong>Yields.</strong> <a href="https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&amp;field_tdr_date_value=2026" rel="noopener" target="_blank">Treasury yield curve</a> and <a href="https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_real_yield_curve&amp;field_tdr_date_value=2026" rel="noopener" target="_blank">inflation-protected yields</a>, US Treasury. <a href="https://live.euronext.com/en/financial-news/global-central-banks-enter-2027-different-hike-speeds" rel="noopener" target="_blank">ECB and Bank of Japan rates</a>, Euronext. <a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html" rel="noopener" target="_blank">Euro exchange rates since 1999</a>, European Central Bank (for the test of currency hedging).</p>
 <p><strong>Tax.</strong> <a href="https://www.irs.gov/pub/irs-drop/rp-26-35.pdf" rel="noopener" target="_blank">Revenue Procedure 2026-35</a> (the 2027 standard deduction and the limits of the 0% capital gains bracket) · <a href="https://www.irs.gov/publications/p550" rel="noopener" target="_blank">Publication 550</a> (reinvested dividends, wash sales) and <a href="https://www.irs.gov/pub/irs-drop/rr-08-05.pdf" rel="noopener" target="_blank">Revenue Ruling 2008-5</a> (wash sales and IRAs) · <a href="https://www.irs.gov/taxtopics/tc557" rel="noopener" target="_blank">Topic 557</a> and <a href="https://www.irs.gov/taxtopics/tc558" rel="noopener" target="_blank">Topic 558</a> (withdrawals before 59½) · <a href="https://www.irs.gov/retirement-plans/plan-participant-employee/rollovers-of-retirement-plan-and-ira-distributions" rel="noopener" target="_blank">Rollovers</a> · <a href="https://www.irs.gov/taxtopics/tc409" rel="noopener" target="_blank">Topic 409</a> (28% rate on collectibles) · <a href="https://www.irs.gov/taxtopics/tc559" rel="noopener" target="_blank">Topic 559</a> (the extra 3.8%) · <a href="https://www.irs.gov/publications/p514" rel="noopener" target="_blank">Publication 514</a> (foreign taxes paid by funds) and <a href="https://www.law.cornell.edu/uscode/text/26/853" rel="noopener" target="_blank">section 853 of the tax code</a> (only a fund with more than half its money abroad can pass the credit on) · <a href="https://www.irs.gov/publications/p915" rel="noopener" target="_blank">Publication 915</a> (which income makes Social Security taxable) · <a href="https://secure.ssa.gov/poms.nsf/lnx/0601101010" rel="noopener" target="_blank">Medicare premiums and income</a>, Social Security Administration · <a href="https://www.irs.gov/publications/p551" rel="noopener" target="_blank">Publication 551</a> (inherited shares) · <a href="https://www.irs.gov/retirement-plans/retirement-plan-and-ira-required-minimum-distributions-faqs" rel="noopener" target="_blank">Required withdrawals</a></p>
-<p><strong>Funds.</strong> Vanguard: <a href="https://advisors.vanguard.com/investments/bidaskspread" rel="noopener" target="_blank">spreads</a>, <a href="https://investor.vanguard.com/investment-products/etfs/profile/bndx" rel="noopener" target="_blank">BNDX</a>, <a href="https://investor.vanguard.com/investment-products/etfs/profile/vteb" rel="noopener" target="_blank">VTEB</a>, <a href="https://investor.vanguard.com/investment-products/etfs/profile/vwob" rel="noopener" target="_blank">VWOB</a>, <a href="https://investor.vanguard.com/investment-products/etfs/profile/vcit" rel="noopener" target="_blank">VCIT</a>, fact sheets for <a href="https://fund-docs.vanguard.com/F0936.pdf" rel="noopener" target="_blank">VEA</a>, <a href="https://fund-docs.vanguard.com/F3141.pdf" rel="noopener" target="_blank">VT</a>, <a href="https://fund-docs.vanguard.com/F0964.pdf" rel="noopener" target="_blank">VWO</a> and <a href="https://fund-docs.vanguard.com/F3061.pdf" rel="noopener" target="_blank">BNDW</a>, <a href="https://investor.vanguard.com/investor-resources-education/taxes/qdi-yearend-qualified-dividend-income" rel="noopener" target="_blank">qualified dividends</a> and <a href="https://investor.vanguard.com/content/dam/retail/us/en/pdfs/taxes/ftcws-012026.pdf" rel="noopener" target="_blank">foreign tax</a>, <a href="https://investor.vanguard.com/investor-resources-education/etfs/what-is-an-etf" rel="noopener" target="_blank">turning a mutual fund into its ETF</a> · BlackRock: <a href="https://www.blackrock.com/us/individual/products/259622/HEFA" rel="noopener" target="_blank">HEFA</a> (hedged foreign stocks) · State Street: <a href="https://www.ssga.com/us/en/intermediary/etfs/state-street-spdr-portfolio-high-yield-bond-etf-sphy" rel="noopener" target="_blank">SPHY</a>, <a href="https://www.ssga.com/us/en/intermediary/etfs/spdr-gold-minishares-trust-gldm" rel="noopener" target="_blank">GLDM</a>, <a href="https://www.ssga.com/library-content/products/fund-data/etfs/us/holdings-daily-us-en-spy.xlsx" rel="noopener" target="_blank">S&amp;P 500 holdings</a> · <a href="https://www.dbmf.com/" rel="noopener" target="_blank">DBMF</a> · mutual fund fees: Schwab's research pages, for example <a href="https://www.schwab.wallst.com/Prospect/Research/mutualfunds/summary.asp?symbol=vtsax" rel="noopener" target="_blank">the one on VTSAX</a> (Vanguard also has <a href="https://investor.vanguard.com/investment-products/mutual-funds/profile/vtsax" rel="noopener" target="_blank">a page on it</a>) · SCHP's fee, yield and duration: <a href="https://www.schwab.wallst.com/Prospect/Research/etfs/summary.asp?symbol=SCHP" rel="noopener" target="_blank">Schwab's research page on SCHP</a> · South Korea: developed for FTSE (VEA's fact sheet above), and still emerging in MSCI's review of <a href="https://www.koreatimes.co.kr/economy/20260624/seoul-to-continue-push-for-msci-developed-market-status-bid-after-remaining-in-emerging-category" rel="noopener" target="_blank">June 2026</a> · payouts of the past 12 months: the fund pages of stockanalysis.com on 16 December 2026, for example <a href="https://stockanalysis.com/etf/vti/" rel="noopener" target="_blank">VTI</a></p>
+<p><strong>Funds.</strong> Vanguard: <a href="https://advisors.vanguard.com/investments/bidaskspread" rel="noopener" target="_blank">spreads</a>, <a href="https://investor.vanguard.com/investment-products/etfs/profile/bndx" rel="noopener" target="_blank">BNDX</a>, <a href="https://investor.vanguard.com/investment-products/etfs/profile/vteb" rel="noopener" target="_blank">VTEB</a>, <a href="https://investor.vanguard.com/investment-products/etfs/profile/vwob" rel="noopener" target="_blank">VWOB</a>, <a href="https://investor.vanguard.com/investment-products/etfs/profile/vcit" rel="noopener" target="_blank">VCIT</a>, fact sheets for <a href="https://fund-docs.vanguard.com/F0936.pdf" rel="noopener" target="_blank">VEA</a>, <a href="https://fund-docs.vanguard.com/F3141.pdf" rel="noopener" target="_blank">VT</a>, <a href="https://fund-docs.vanguard.com/F0964.pdf" rel="noopener" target="_blank">VWO</a> and <a href="https://fund-docs.vanguard.com/F3061.pdf" rel="noopener" target="_blank">BNDW</a>, <a href="https://investor.vanguard.com/investor-resources-education/taxes/qdi-yearend-qualified-dividend-income" rel="noopener" target="_blank">qualified dividends</a> and <a href="https://investor.vanguard.com/content/dam/retail/us/en/pdfs/taxes/ftcws-012026.pdf" rel="noopener" target="_blank">foreign tax</a>, <a href="https://investor.vanguard.com/investor-resources-education/etfs/what-is-an-etf" rel="noopener" target="_blank">turning a mutual fund into its ETF</a> · BlackRock: <a href="https://www.blackrock.com/us/individual/products/259622/HEFA" rel="noopener" target="_blank">HEFA</a> (hedged foreign stocks) · State Street: <a href="https://www.ssga.com/us/en/intermediary/etfs/state-street-spdr-portfolio-high-yield-bond-etf-sphy" rel="noopener" target="_blank">SPHY</a>, <a href="https://www.ssga.com/us/en/intermediary/etfs/spdr-gold-minishares-trust-gldm" rel="noopener" target="_blank">GLDM</a>, <a href="https://www.ssga.com/us/en/intermediary/etfs/state-street-spdr-portfolio-developed-world-ex-us-etf-spdw" rel="noopener" target="_blank">SPDW</a> and its <a href="https://www.ssga.com/us/en/intermediary/library-content/products/fund-data/etfs/us/holdings-daily-us-en-spdw.xlsx" rel="noopener" target="_blank">holdings</a>, <a href="https://www.ssga.com/library-content/products/fund-data/etfs/us/holdings-daily-us-en-spy.xlsx" rel="noopener" target="_blank">S&amp;P 500 holdings</a> · <a href="https://www.dbmf.com/" rel="noopener" target="_blank">DBMF</a> · mutual fund fees: Schwab's research pages, for example <a href="https://www.schwab.wallst.com/Prospect/Research/mutualfunds/summary.asp?symbol=vtsax" rel="noopener" target="_blank">the one on VTSAX</a> (Vanguard also has <a href="https://investor.vanguard.com/investment-products/mutual-funds/profile/vtsax" rel="noopener" target="_blank">a page on it</a>) · SCHP's fee, yield and duration: <a href="https://www.schwab.wallst.com/Prospect/Research/etfs/summary.asp?symbol=SCHP" rel="noopener" target="_blank">Schwab's research page on SCHP</a> · South Korea: developed for FTSE (VEA's fact sheet above), and still emerging in MSCI's review of <a href="https://www.koreatimes.co.kr/economy/20260624/seoul-to-continue-push-for-msci-developed-market-status-bid-after-remaining-in-emerging-category" rel="noopener" target="_blank">June 2026</a> · payouts of the past 12 months: the fund pages of stockanalysis.com on 16 December 2026, for example <a href="https://stockanalysis.com/etf/vti/" rel="noopener" target="_blank">VTI</a></p>
 <p><strong>Brokers.</strong> <a href="https://www.schwab.com/mutual-funds/costs-fees" rel="noopener" target="_blank">Schwab's mutual fund charges</a> · <a href="https://www.fidelity.com/trading/commissions-margin" rel="noopener" target="_blank">Fidelity's charges</a> and its <a href="https://www.fidelity.com/bin-public/060_www_fidelity_com/documents/noindex/service-fee-eligible-ETFs.pdf" rel="noopener" target="_blank">list of ETFs with a purchase fee</a> · <a href="https://investor.vanguard.com/client-benefits/investment-fees/compare-fees" rel="noopener" target="_blank">Vanguard's comparison of broker charges</a> and its <a href="https://investor.vanguard.com/content/dam/retail/us/en/pdfs/dollar-based-trading-and-recurring-transactions-terms.pdf" rel="noopener" target="_blank">recurring-transaction terms</a></p>
 <p><strong>Mutual funds and ETFs.</strong> <a href="https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/mutual-fund-conversion-exchange-traded-fund" rel="noopener" target="_blank">Investor.gov on taxes</a> · <a href="https://www.govinfo.gov/content/pkg/FR-2026-03-20/pdf/2026-05473.pdf" rel="noopener" target="_blank">SEC order on ETF share classes, Federal Register</a> · <a href="https://public-inspection.federalregister.gov/2026-11997.pdf" rel="noopener" target="_blank">SEC order on the smallest price step</a> (one cent until November 2027 at least)</p>
 <p><strong>Long-run returns.</strong> <a href="https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html" rel="noopener" target="_blank">Ken French</a> · <a href="https://shillerdata.com/" rel="noopener" target="_blank">Robert Shiller</a> · <a href="https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histretSP.html" rel="noopener" target="_blank">Aswath Damodaran</a> · fund prices and the 10-year yield since 1962: Yahoo Finance</p>
@@ -15543,7 +15598,7 @@ All 50 years from 1937
 
 </main>
 </div>
-<script type="application/json" id="chart-data">{"cash":{"x":[0.0,0.1,0.2,0.3,0.4,0.5,0.6,0.7,0.8,0.9,1.0,1.1,1.2,1.3,1.4,1.5,1.6,1.7,1.8,1.9,2.0,2.1,2.2,2.3,2.4,2.5,2.6,2.7,2.8,2.9,3.0,3.1,3.2,3.3,3.4,3.5,3.6,3.7,3.8,3.9,4.0,4.1,4.2,4.3,4.4,4.5,4.6,4.7,4.8,4.9,5.0,5.1,5.2,5.3,5.4,5.5,5.6,5.7,5.8,5.9,6.0,6.1,6.2,6.3,6.4,6.5,6.6,6.7,6.8,6.9,7.0,7.1,7.2,7.3,7.4,7.5,7.6,7.7,7.8,7.9,8.0,8.1,8.2,8.27,8.3,8.4,8.5,8.6,8.68,8.7,8.8,8.9,9.0,9.1,9.2,9.3,9.4,9.5,9.6,9.7,9.8,9.9,10.0,10.1,10.2,10.3,10.4,10.5,10.6,10.7,10.8,10.9,11.0,11.1,11.2,11.3,11.4,11.5,11.6,11.7,11.8,11.9,12.0,12.1,12.2,12.3,12.4,12.5,12.6,12.7,12.8,12.9,13.0,13.1,13.2,13.3,13.4,13.5,13.6,13.7,13.8,13.9,14.0,14.1,14.2,14.3,14.4,14.5,14.6,14.7,14.8,14.9,15.0,15.1,15.2,15.3,15.4,15.5,15.6,15.7,15.8,15.9,16.0,16.1,16.2,16.3,16.4,16.5,16.6,16.7,16.8,16.9,17.0,17.1,17.2,17.3,17.4,17.5,17.6,17.7,17.8,17.9,18.0,18.1,18.2,18.3,18.4,18.5,18.6,18.7,18.8,18.9,19.0,19.1,19.2,19.3,19.4,19.5,19.6,19.7,19.8,19.9,20.0],"y":[[0.0,0.019,0.039,0.058,0.077,0.097,0.116,0.135,0.155,0.174,0.193,0.213,0.232,0.252,0.271,0.29,0.31,0.329,0.348,0.368,0.387,0.406,0.426,0.445,0.464,0.484,0.503,0.522,0.542,0.561,0.58,0.6,0.619,0.638,0.658,0.677,0.696,0.716,0.735,0.755,0.774,0.793,0.813,0.832,0.851,0.871,0.89,0.909,0.929,0.948,0.967,0.987,1.006,1.025,1.045,1.064,1.083,1.103,1.122,1.141,1.161,1.18,1.2,1.219,1.238,1.258,1.277,1.296,1.316,1.335,1.354,1.374,1.393,1.412,1.432,1.451,1.47,1.49,1.509,1.528,1.548,1.567,1.586,1.6],[0.0,0.031,0.062,0.093,0.124,0.155,0.186,0.217,0.248,0.279,0.31,0.341,0.372,0.403,0.434,0.465,0.495,0.526,0.557,0.588,0.619,0.65,0.681,0.712,0.743,0.774,0.805,0.836,0.867,0.898,0.929,0.96,0.991,1.022,1.053,1.084,1.115,1.146,1.177,1.208,1.239,1.27,1.301,1.332,1.363,1.394,1.425,1.455,1.486,1.517,1.548,1.579,1.61,1.641,1.672,1.703,1.734,1.765,1.796,1.827,1.858,1.889,1.92,1.951,1.982,2.013,2.044,2.075,2.106,2.137,2.168,2.199,2.23,2.261,2.292,2.323,2.354,2.385,2.415,2.446,2.477,2.508,2.539,2.561,2.57,2.601,2.632,2.663,2.688],[0.0,0.025,0.051,0.076,0.101,0.126,0.152,0.177,0.202,0.227,0.253,0.278,0.303,0.328,0.354,0.379,0.404,0.429,0.455,0.48,0.505,0.53,0.556,0.581,0.606,0.631,0.657,0.682,0.707,0.732,0.758,0.783,0.808,0.833,0.859,0.884,0.909,0.934,0.96,0.985,1.01,1.035,1.061,1.086,1.111,1.136,1.162,1.187,1.212,1.237,1.263,1.288,1.313,1.338,1.364,1.389,1.414,1.439,1.465,1.49,1.515,1.54,1.566,1.591,1.616,1.641,1.667,1.692,1.717,1.742,1.768,1.793,1.818,1.843,1.869,1.894,1.919,1.944,1.97,1.995,2.02,2.045,2.071,2.088,2.096,2.121,2.146,2.172,2.192,2.197,2.222,2.247,2.273,2.298,2.323,2.348,2.374,2.399,2.424,2.449,2.475,2.5,2.525,2.551,2.576,2.601,2.626,2.652,2.677,2.702,2.727,2.753,2.778,2.803,2.828,2.854,2.879,2.904,2.929,2.955,2.98,3.005,3.03,3.056,3.081,3.106,3.131,3.157,3.182,3.207,3.232,3.258,3.283,3.308,3.333,3.359,3.384,3.409,3.434,3.46,3.485,3.51,3.535,3.561,3.586,3.611,3.636,3.662,3.687,3.712,3.737,3.763,3.788,3.813,3.838,3.864,3.889,3.914,3.939,3.965,3.99,4.015,4.04,4.066,4.091,4.116,4.141,4.167,4.192,4.217,4.242,4.268,4.293,4.318,4.343,4.369,4.394,4.419,4.444,4.47,4.495,4.52,4.545,4.571,4.596,4.621,4.646,4.672,4.697,4.722,4.747,4.773,4.798,4.823,4.848,4.874,4.899,4.924,4.949,4.975,5.0]]},"bell":{"x":[-4.2,-4.1,-4.0,-3.9,-3.8,-3.7,-3.6,-3.5,-3.4,-3.3,-3.2,-3.1,-3.0,-2.9,-2.8,-2.7,-2.6,-2.5,-2.4,-2.3,-2.2,-2.1,-2.0,-1.9,-1.8,-1.7,-1.6,-1.5,-1.4,-1.3,-1.2,-1.1,-1.0,-0.9,-0.8,-0.7,-0.6,-0.5,-0.4,-0.3,-0.2,-0.1,0.0,0.1,0.2,0.3,0.4,0.5,0.6,0.7,0.8,0.9,1.0,1.1,1.2,1.3,1.4,1.5,1.6,1.7,1.8,1.9,2.0,2.1,2.2,2.3,2.4,2.5,2.6,2.7,2.8,2.9,3.0,3.1,3.2,3.3,3.4,3.5,3.6,3.7,3.8,3.9,4.0,4.1,4.2,4.3,4.4,4.5,4.6,4.7,4.8,4.9,5.0,5.1,5.2,5.3,5.4,5.5,5.6,5.7,5.8,5.9,6.0,6.1,6.2,6.3,6.4,6.5,6.6,6.7,6.8,6.9,7.0,7.1,7.2,7.3,7.4,7.5,7.6,7.7,7.8,7.9,8.0,8.1,8.2,8.3,8.4,8.5,8.6],"y":[0.0036,0.0043,0.005,0.006,0.007,0.0082,0.0097,0.0113,0.0131,0.0153,0.0177,0.0205,0.0236,0.0272,0.0311,0.0356,0.0406,0.0463,0.0525,0.0594,0.0671,0.0755,0.0848,0.0949,0.106,0.1181,0.1312,0.1454,0.1606,0.177,0.1946,0.2134,0.2333,0.2544,0.2767,0.3001,0.3247,0.3503,0.3769,0.4045,0.433,0.4623,0.4922,0.5226,0.5535,0.5847,0.6159,0.6471,0.6781,0.7087,0.7387,0.7679,0.7961,0.8232,0.849,0.8733,0.8958,0.9165,0.9352,0.9518,0.966,0.9779,0.9873,0.9942,0.9984,1.0,0.9989,0.9952,0.9889,0.98,0.9686,0.9548,0.9387,0.9204,0.9001,0.8779,0.854,0.8285,0.8017,0.7736,0.7446,0.7147,0.6842,0.6533,0.6222,0.5909,0.5597,0.5288,0.4982,0.4682,0.4388,0.4102,0.3824,0.3555,0.3297,0.3049,0.2813,0.2587,0.2374,0.2172,0.1983,0.1805,0.1638,0.1483,0.1339,0.1206,0.1084,0.0971,0.0867,0.0773,0.0687,0.0609,0.0538,0.0474,0.0417,0.0366,0.032,0.0279,0.0243,0.0211,0.0182,0.0157,0.0136,0.0116,0.01,0.0085,0.0072,0.0062,0.0052],"p":[0.04,0.05,0.06,0.07,0.08,0.1,0.12,0.14,0.16,0.19,0.23,0.26,0.31,0.36,0.42,0.49,0.57,0.66,0.76,0.87,1.0,1.15,1.32,1.5,1.71,1.94,2.19,2.48,2.79,3.14,3.52,3.94,4.4,4.9,5.45,6.04,6.68,7.37,8.12,8.93,9.79,10.71,11.69,12.73,13.84,15.01,16.24,17.54,18.9,20.33,21.82,23.37,24.98,26.64,28.36,30.13,31.95,33.81,35.72,37.66,39.63,41.63,43.65,45.69,47.74,49.79,51.85,53.9,55.94,57.97,59.97,61.95,63.9,65.81,67.68,69.51,71.29,73.02,74.7,76.32,77.88,79.38,80.82,82.19,83.5,84.75,85.93,87.05,88.11,89.1,90.03,90.91,91.72,92.48,93.18,93.84,94.44,94.99,95.5,95.97,96.4,96.79,97.14,97.46,97.75,98.01,98.25,98.46,98.65,98.82,98.97,99.1,99.22,99.32,99.41,99.49,99.57,99.63,99.68,99.73,99.77,99.8,99.83,99.86,99.88,99.9,99.92,99.93,99.94]},"split":{"rows":[{"n":"Risk weight","v":[45,45,10]},{"n":"Share of the money","v":[24,69,7]}],"parts":[{"n":"Stocks","k":"s1"},{"n":"Bonds","k":"s2"},{"n":"Alternatives","k":"s3"}]},"hill":{"x":[0,2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42,44,46,48,50,52,54,56,58,60,62,64,66,68,70,72,74,76,78,80,82,84,86,88,90,92,94,96,98,100],"g":[1.258,1.337,1.415,1.49,1.564,1.636,1.706,1.775,1.842,1.906,1.97,2.031,2.091,2.148,2.205,2.259,2.311,2.362,2.411,2.458,2.504,2.547,2.589,2.629,2.667,2.704,2.739,2.772,2.803,2.832,2.86,2.886,2.91,2.932,2.953,2.972,2.989,3.004,3.017,3.029,3.039,3.047,3.053,3.058,3.06,3.061,3.061,3.058,3.054,3.048,3.04],"v":[8.27,8.134,8.018,7.923,7.849,7.797,7.768,7.761,7.778,7.817,7.879,7.962,8.067,8.192,8.336,8.499,8.679,8.876,9.088,9.314,9.554,9.806,10.069,10.342,10.626,10.918,11.218,11.526,11.841,12.163,12.49,12.823,13.161,13.504,13.851,14.202,14.557,14.915,15.276,15.641,16.008,16.378,16.75,17.125,17.502,17.88,18.261,18.643,19.027,19.413,19.8],"i":[16,30,40]},"cost":{"x":[0,5,10,15,20,25,30,35,40,45,50],"a":[100.0,99.56,99.1,98.66,98.22,97.78,97.34,96.9,96.46,96.02,95.6],"b":[100.0,97.52,95.12,92.76,90.46,88.22,86.04,83.9,81.84,79.8,77.84],"c":[100.0,95.1,90.44,86.0,81.8,77.78,73.98,70.34,66.9,63.62,60.5]},"mom":[{"n":"The book's own test","y":"1871–2016","v":1.0,"k":"mute","l":"+1.0"},{"n":"Same kind of data, trading at once","y":"1872–2016","v":0.16,"k":"s1","l":"+0.16"},{"n":"The same, trading a month later","y":"1872–2016","v":0,"k":"s1","l":"0.00"},{"n":"US stocks and Treasuries","y":"1963–2016","v":0.18,"k":"s1","l":"+0.18"},{"n":"The same, since the book","y":"2017–2026","v":0.7,"k":"s1","l":"+0.70"},{"n":"US and other developed stocks","y":"1991–2026","v":0.19,"k":"s1","l":"+0.19"}],"share":{"years":[1963.083,1964.083,1965.083,1966.083,1967.083,1968.083,1969.083,1970.083,1971.083,1972.083,1973.083,1974.083,1975.083,1976.083,1977.083,1978.083,1979.083,1980.083,1981.083,1982.083,1983.083,1984.083,1985.083,1986.083,1987.083,1988.083,1989.083,1990.083,1991.083,1992.083,1993.083,1994.083,1995.083,1996.083,1997.083,1998.083,1999.083,2000.083,2001.083,2002.083,2003.083,2004.083,2005.083,2006.083,2007.083,2008.083,2009.083,2010.083,2011.083,2012.083,2013.083,2014.083,2015.083,2016.083,2017.083,2018.083,2019.083,2020.083,2021.083,2022.083,2023.083,2024.083,2025.083,2026.083,2026.75],"rebal":[28.18,28.92,28.7,28.84,29.05,27.82,27.45,28.4,28.9,29.02,27.69,28.49,29.54,28.53,28.19,28.39,28.13,30.21,29.55,27.21,28.39,27.97,29.64,28.67,29.43,29.34,28.49,28.88,29.95,28.67,28.0,28.77,28.71,29.65,28.49,30.12,28.7,28.66,26.06,27.78,27.68,28.54,29.29,28.54,27.73,27.73,26.73,29.17,29.28,29.77,28.62,29.44,30.4,28.18,29.09,28.05,29.39,26.17,29.84,28.18,28.7,30.09,27.52,27.88,30.86],"drift":[28.18,32.05,34.55,37.13,35.47,37.82,41.07,38.78,38.01,39.75,39.9,35.77,31.67,36.19,35.38,33.63,37.19,46.08,49.38,44.74,45.03,46.81,48.43,46.84,49.31,47.5,50.18,50.53,50.67,52.14,50.67,51.94,53.38,57.25,61.29,65.23,66.67,71.71,64.32,61.01,51.68,60.07,61.48,63.17,64.67,60.81,45.31,56.68,60.81,58.28,60.72,67.4,68.42,65.56,71.56,75.21,75.31,73.51,79.75,81.63,82.5,85.79,87.25,88.27,89.68],"mom":[20.36,34.47,31.14,34.89,20.96,40.51,34.41,25.33,28.3,28.23,29.29,15.64,16.1,28.53,25.43,21.12,33.7,47.36,34.66,20.01,28.39,28.16,29.18,28.67,29.43,24.93,31.07,27.38,25.92,28.67,26.25,27.91,39.67,29.65,37.7,30.12,28.7,49.78,17.77,13.49,13.43,33.13,27.34,33.71,31.61,19.76,12.88,43.51,30.6,24.35,37.26,44.84,28.79,27.44,42.53,36.66,23.33,26.17,31.49,46.89,34.3,38.56,36.85,27.88,45.47]},"lag":[{"n":"1 month","s":"1m","f":"1 month ahead","v":0.019,"l":"+0.02","lo":-0.0672,"hi":0.0552},{"n":"3 months","s":"3m","f":"3 months ahead","v":-0.012,"l":"−0.01","lo":-0.1102,"hi":0.0901},{"n":"6 months","s":"6m","f":"6 months ahead","v":-0.028,"l":"−0.03","lo":-0.1478,"hi":0.1212},{"n":"1 year","s":"1y","f":"1 year ahead","v":-0.046,"l":"−0.05","lo":-0.1871,"hi":0.1453},{"n":"2 years","s":"2y","f":"2 years ahead","v":-0.143,"l":"−0.14","lo":-0.2173,"hi":0.1542},{"n":"3 years","s":"3y","f":"3 years ahead","v":-0.106,"l":"−0.11","lo":-0.2345,"hi":0.1529},{"n":"5 years","s":"5y","f":"5 years ahead","v":-0.152,"l":"−0.15","lo":-0.2539,"hi":0.1467}],"fan":[{"t":"Today's yields","lo":[95.6,89.086,86.524,84.657,82.785,81.349,80.152,78.825,77.616,76.604,75.393,74.268,73.38,72.622,71.542,70.645,69.814,68.88,67.871,66.991,66.36,65.353,64.322,63.53,62.598,61.613,60.419,59.641,58.444,57.442,56.292,55.493,54.636,53.526,52.64,51.604,50.546,49.37,48.394,47.233,46.088,44.908,43.727,42.51,41.41,39.946,38.538,37.28,36.061,34.572,33.456],"mid":[95.6,96.122,96.766,97.319,97.876,98.481,99.073,99.808,100.425,100.985,101.794,102.47,103.061,103.613,104.464,105.211,105.781,106.572,106.986,108.09,108.778,109.551,110.614,111.406,112.452,113.427,114.275,115.061,116.345,117.301,118.329,119.519,120.809,121.788,122.841,123.852,125.188,126.119,127.571,128.784,129.956,131.703,133.206,134.121,135.869,137.6,139.044,140.191,142.054,143.389,145.307],"hi":[95.6,104.001,108.757,112.606,116.1,119.585,122.891,126.341,129.968,133.175,136.679,139.966,143.531,146.823,150.55,155.063,159.531,163.154,166.977,170.977,176.035,180.394,185.092,189.718,195.122,199.216,204.103,210.156,215.396,220.873,226.052,232.766,237.996,246.057,252.53,257.652,265.147,272.873,279.751,287.961,295.544,303.818,314.484,322.332,332.017,341.274,350.263,360.981,371.567,381.602,392.989]},{"t":"The book's returns","lo":[95.6,88.014,84.436,81.577,78.744,76.376,74.214,71.967,69.876,67.93,65.844,63.851,62.062,60.384,58.442,56.641,54.974,53.176,51.278,49.582,48.032,46.195,44.355,42.652,40.99,39.101,37.201,35.415,33.604,31.797,29.839,28.173,26.366,24.559,22.791,20.944,19.079,17.177,15.361,13.486,11.503,9.566,7.721,5.687,3.697,1.693,0.0,0.0,0.0,0.0,0.0],"mid":[95.6,94.976,94.444,93.788,93.122,92.494,91.809,91.252,90.533,89.732,89.154,88.418,87.601,86.7,86.038,85.264,84.353,83.541,82.379,81.772,80.809,79.883,79.192,78.111,77.414,76.415,75.441,74.305,73.38,72.55,71.474,70.599,69.486,68.391,67.411,66.27,65.019,63.702,62.676,61.504,60.254,59.146,57.873,56.715,55.281,54.088,52.741,51.26,49.886,48.651,47.048],"hi":[95.6,102.748,106.146,108.536,110.49,112.336,113.936,115.529,117.286,118.562,119.968,121.13,122.44,123.335,124.765,126.646,128.098,129.069,130.037,131.047,132.861,134.063,135.388,136.222,137.989,138.677,139.565,141.201,142.319,143.369,143.975,145.941,146.506,148.726,149.728,150.355,152.058,153.551,154.184,155.997,157.271,158.042,160.327,161.947,164.007,165.204,166.415,167.927,169.486,170.781,172.673]}]}</script>
+<script type="application/json" id="chart-data">{"cash":{"x":[0.0,0.1,0.2,0.3,0.4,0.5,0.6,0.7,0.8,0.9,1.0,1.1,1.2,1.3,1.4,1.5,1.6,1.7,1.8,1.9,2.0,2.1,2.2,2.3,2.4,2.5,2.6,2.7,2.8,2.9,3.0,3.1,3.2,3.3,3.4,3.5,3.6,3.7,3.8,3.9,4.0,4.1,4.2,4.3,4.4,4.5,4.6,4.7,4.8,4.9,5.0,5.1,5.2,5.3,5.4,5.5,5.6,5.7,5.8,5.9,6.0,6.1,6.2,6.3,6.4,6.5,6.6,6.7,6.8,6.9,7.0,7.1,7.2,7.3,7.4,7.5,7.6,7.7,7.8,7.9,8.0,8.1,8.2,8.27,8.3,8.4,8.5,8.6,8.68,8.7,8.8,8.9,9.0,9.1,9.2,9.3,9.4,9.5,9.6,9.7,9.8,9.9,10.0,10.1,10.2,10.3,10.4,10.5,10.6,10.7,10.8,10.9,11.0,11.1,11.2,11.3,11.4,11.5,11.6,11.7,11.8,11.9,12.0,12.1,12.2,12.3,12.4,12.5,12.6,12.7,12.8,12.9,13.0,13.1,13.2,13.3,13.4,13.5,13.6,13.7,13.8,13.9,14.0,14.1,14.2,14.3,14.4,14.5,14.6,14.7,14.8,14.9,15.0,15.1,15.2,15.3,15.4,15.5,15.6,15.7,15.8,15.9,16.0,16.1,16.2,16.3,16.4,16.5,16.6,16.7,16.8,16.9,17.0,17.1,17.2,17.3,17.4,17.5,17.6,17.7,17.8,17.9,18.0,18.1,18.2,18.3,18.4,18.5,18.6,18.7,18.8,18.9,19.0,19.1,19.2,19.3,19.4,19.5,19.6,19.7,19.8,19.9,20.0],"y":[[0.0,0.019,0.039,0.058,0.077,0.097,0.116,0.135,0.155,0.174,0.193,0.213,0.232,0.252,0.271,0.29,0.31,0.329,0.348,0.368,0.387,0.406,0.426,0.445,0.464,0.484,0.503,0.522,0.542,0.561,0.58,0.6,0.619,0.638,0.658,0.677,0.696,0.716,0.735,0.755,0.774,0.793,0.813,0.832,0.851,0.871,0.89,0.909,0.929,0.948,0.967,0.987,1.006,1.025,1.045,1.064,1.083,1.103,1.122,1.141,1.161,1.18,1.2,1.219,1.238,1.258,1.277,1.296,1.316,1.335,1.354,1.374,1.393,1.412,1.432,1.451,1.47,1.49,1.509,1.528,1.548,1.567,1.586,1.6],[0.0,0.031,0.062,0.093,0.124,0.155,0.186,0.217,0.248,0.279,0.31,0.341,0.372,0.403,0.434,0.465,0.495,0.526,0.557,0.588,0.619,0.65,0.681,0.712,0.743,0.774,0.805,0.836,0.867,0.898,0.929,0.96,0.991,1.022,1.053,1.084,1.115,1.146,1.177,1.208,1.239,1.27,1.301,1.332,1.363,1.394,1.425,1.455,1.486,1.517,1.548,1.579,1.61,1.641,1.672,1.703,1.734,1.765,1.796,1.827,1.858,1.889,1.92,1.951,1.982,2.013,2.044,2.075,2.106,2.137,2.168,2.199,2.23,2.261,2.292,2.323,2.354,2.385,2.415,2.446,2.477,2.508,2.539,2.561,2.57,2.601,2.632,2.663,2.688],[0.0,0.025,0.051,0.076,0.101,0.126,0.152,0.177,0.202,0.227,0.253,0.278,0.303,0.328,0.354,0.379,0.404,0.429,0.455,0.48,0.505,0.53,0.556,0.581,0.606,0.631,0.657,0.682,0.707,0.732,0.758,0.783,0.808,0.833,0.859,0.884,0.909,0.934,0.96,0.985,1.01,1.035,1.061,1.086,1.111,1.136,1.162,1.187,1.212,1.237,1.263,1.288,1.313,1.338,1.364,1.389,1.414,1.439,1.465,1.49,1.515,1.54,1.566,1.591,1.616,1.641,1.667,1.692,1.717,1.742,1.768,1.793,1.818,1.843,1.869,1.894,1.919,1.944,1.97,1.995,2.02,2.045,2.071,2.088,2.096,2.121,2.146,2.172,2.192,2.197,2.222,2.247,2.273,2.298,2.323,2.348,2.374,2.399,2.424,2.449,2.475,2.5,2.525,2.551,2.576,2.601,2.626,2.652,2.677,2.702,2.727,2.753,2.778,2.803,2.828,2.854,2.879,2.904,2.929,2.955,2.98,3.005,3.03,3.056,3.081,3.106,3.131,3.157,3.182,3.207,3.232,3.258,3.283,3.308,3.333,3.359,3.384,3.409,3.434,3.46,3.485,3.51,3.535,3.561,3.586,3.611,3.636,3.662,3.687,3.712,3.737,3.763,3.788,3.813,3.838,3.864,3.889,3.914,3.939,3.965,3.99,4.015,4.04,4.066,4.091,4.116,4.141,4.167,4.192,4.217,4.242,4.268,4.293,4.318,4.343,4.369,4.394,4.419,4.444,4.47,4.495,4.52,4.545,4.571,4.596,4.621,4.646,4.672,4.697,4.722,4.747,4.773,4.798,4.823,4.848,4.874,4.899,4.924,4.949,4.975,5.0]]},"bell":{"x":[-4.2,-4.1,-4.0,-3.9,-3.8,-3.7,-3.6,-3.5,-3.4,-3.3,-3.2,-3.1,-3.0,-2.9,-2.8,-2.7,-2.6,-2.5,-2.4,-2.3,-2.2,-2.1,-2.0,-1.9,-1.8,-1.7,-1.6,-1.5,-1.4,-1.3,-1.2,-1.1,-1.0,-0.9,-0.8,-0.7,-0.6,-0.5,-0.4,-0.3,-0.2,-0.1,0.0,0.1,0.2,0.3,0.4,0.5,0.6,0.7,0.8,0.9,1.0,1.1,1.2,1.3,1.4,1.5,1.6,1.7,1.8,1.9,2.0,2.1,2.2,2.3,2.4,2.5,2.6,2.7,2.8,2.9,3.0,3.1,3.2,3.3,3.4,3.5,3.6,3.7,3.8,3.9,4.0,4.1,4.2,4.3,4.4,4.5,4.6,4.7,4.8,4.9,5.0,5.1,5.2,5.3,5.4,5.5,5.6,5.7,5.8,5.9,6.0,6.1,6.2,6.3,6.4,6.5,6.6,6.7,6.8,6.9,7.0,7.1,7.2,7.3,7.4,7.5,7.6,7.7,7.8,7.9,8.0,8.1,8.2,8.3,8.4,8.5,8.6],"y":[0.0036,0.0043,0.005,0.006,0.007,0.0082,0.0097,0.0113,0.0131,0.0153,0.0177,0.0205,0.0236,0.0272,0.0311,0.0356,0.0406,0.0463,0.0525,0.0594,0.0671,0.0755,0.0848,0.0949,0.106,0.1181,0.1312,0.1454,0.1606,0.177,0.1946,0.2134,0.2333,0.2544,0.2767,0.3001,0.3247,0.3503,0.3769,0.4045,0.433,0.4623,0.4922,0.5226,0.5535,0.5847,0.6159,0.6471,0.6781,0.7087,0.7387,0.7679,0.7961,0.8232,0.849,0.8733,0.8958,0.9165,0.9352,0.9518,0.966,0.9779,0.9873,0.9942,0.9984,1.0,0.9989,0.9952,0.9889,0.98,0.9686,0.9548,0.9387,0.9204,0.9001,0.8779,0.854,0.8285,0.8017,0.7736,0.7446,0.7147,0.6842,0.6533,0.6222,0.5909,0.5597,0.5288,0.4982,0.4682,0.4388,0.4102,0.3824,0.3555,0.3297,0.3049,0.2813,0.2587,0.2374,0.2172,0.1983,0.1805,0.1638,0.1483,0.1339,0.1206,0.1084,0.0971,0.0867,0.0773,0.0687,0.0609,0.0538,0.0474,0.0417,0.0366,0.032,0.0279,0.0243,0.0211,0.0182,0.0157,0.0136,0.0116,0.01,0.0085,0.0072,0.0062,0.0052],"p":[0.04,0.05,0.06,0.07,0.08,0.1,0.12,0.14,0.16,0.19,0.23,0.26,0.31,0.36,0.42,0.49,0.57,0.66,0.76,0.87,1.0,1.15,1.32,1.5,1.71,1.94,2.19,2.48,2.79,3.14,3.52,3.94,4.4,4.9,5.45,6.04,6.68,7.37,8.12,8.93,9.79,10.71,11.69,12.73,13.84,15.01,16.24,17.54,18.9,20.33,21.82,23.37,24.98,26.64,28.36,30.13,31.95,33.81,35.72,37.66,39.63,41.63,43.65,45.69,47.74,49.79,51.85,53.9,55.94,57.97,59.97,61.95,63.9,65.81,67.68,69.51,71.29,73.02,74.7,76.32,77.88,79.38,80.82,82.19,83.5,84.75,85.93,87.05,88.11,89.1,90.03,90.91,91.72,92.48,93.18,93.84,94.44,94.99,95.5,95.97,96.4,96.79,97.14,97.46,97.75,98.01,98.25,98.46,98.65,98.82,98.97,99.1,99.22,99.32,99.41,99.49,99.57,99.63,99.68,99.73,99.77,99.8,99.83,99.86,99.88,99.9,99.92,99.93,99.94]},"split":{"rows":[{"n":"Risk weight","v":[45,45,10]},{"n":"Share of the money","v":[24,69,7]}],"parts":[{"n":"Stocks","k":"s1"},{"n":"Bonds","k":"s2"},{"n":"Alternatives","k":"s3"}]},"hill":{"x":[0,2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42,44,46,48,50,52,54,56,58,60,62,64,66,68,70,72,74,76,78,80,82,84,86,88,90,92,94,96,98,100],"g":[1.258,1.337,1.415,1.49,1.564,1.636,1.706,1.775,1.842,1.906,1.97,2.031,2.091,2.148,2.205,2.259,2.311,2.362,2.411,2.458,2.504,2.547,2.589,2.629,2.667,2.704,2.739,2.772,2.803,2.832,2.86,2.886,2.91,2.932,2.953,2.972,2.989,3.004,3.017,3.029,3.039,3.047,3.053,3.058,3.06,3.061,3.061,3.058,3.054,3.048,3.04],"v":[8.27,8.134,8.018,7.923,7.849,7.797,7.768,7.761,7.778,7.817,7.879,7.962,8.067,8.192,8.336,8.499,8.679,8.876,9.088,9.314,9.554,9.806,10.069,10.342,10.626,10.918,11.218,11.526,11.841,12.163,12.49,12.823,13.161,13.504,13.851,14.202,14.557,14.915,15.276,15.641,16.008,16.378,16.75,17.125,17.502,17.88,18.261,18.643,19.027,19.413,19.8],"i":[16,30,40]},"cost":{"x":[0,5,10,15,20,25,30,35,40,45,50],"a":[100.0,99.56,99.1,98.66,98.22,97.78,97.34,96.9,96.46,96.02,95.6],"b":[100.0,97.52,95.12,92.76,90.46,88.22,86.04,83.9,81.84,79.8,77.84],"c":[100.0,95.1,90.44,86.0,81.8,77.78,73.98,70.34,66.9,63.62,60.5]},"mom":[{"n":"The book's own test","y":"1871–2016","v":1.0,"k":"mute","l":"+1.0"},{"n":"Same kind of data, trading at once","y":"1872–2016","v":0.16,"k":"s1","l":"+0.16"},{"n":"The same, trading a month later","y":"1872–2016","v":0,"k":"s1","l":"0.00"},{"n":"US stocks and Treasuries","y":"1963–2016","v":0.18,"k":"s1","l":"+0.18"},{"n":"The same, since the book","y":"2017–2026","v":0.7,"k":"s1","l":"+0.70"},{"n":"US and other developed stocks","y":"1991–2026","v":0.22,"k":"s1","l":"+0.22"}],"share":{"years":[1963.083,1964.083,1965.083,1966.083,1967.083,1968.083,1969.083,1970.083,1971.083,1972.083,1973.083,1974.083,1975.083,1976.083,1977.083,1978.083,1979.083,1980.083,1981.083,1982.083,1983.083,1984.083,1985.083,1986.083,1987.083,1988.083,1989.083,1990.083,1991.083,1992.083,1993.083,1994.083,1995.083,1996.083,1997.083,1998.083,1999.083,2000.083,2001.083,2002.083,2003.083,2004.083,2005.083,2006.083,2007.083,2008.083,2009.083,2010.083,2011.083,2012.083,2013.083,2014.083,2015.083,2016.083,2017.083,2018.083,2019.083,2020.083,2021.083,2022.083,2023.083,2024.083,2025.083,2026.083,2026.75],"rebal":[28.18,28.92,28.7,28.84,29.05,27.82,27.45,28.4,28.9,29.02,27.69,28.49,29.54,28.53,28.19,28.39,28.13,30.21,29.55,27.21,28.39,27.97,29.64,28.67,29.43,29.34,28.49,28.88,29.95,28.67,28.0,28.77,28.71,29.65,28.49,30.12,28.7,28.66,26.06,27.78,27.68,28.54,29.29,28.54,27.73,27.73,26.73,29.17,29.28,29.77,28.62,29.44,30.4,28.18,29.09,28.05,29.39,26.17,29.84,28.18,28.7,30.09,27.52,27.88,30.86],"drift":[28.18,32.05,34.55,37.13,35.47,37.82,41.07,38.78,38.01,39.75,39.9,35.77,31.67,36.19,35.38,33.63,37.19,46.08,49.38,44.74,45.03,46.81,48.43,46.84,49.31,47.5,50.18,50.53,50.67,52.14,50.67,51.94,53.38,57.25,61.29,65.23,66.67,71.71,64.32,61.01,51.68,60.07,61.48,63.17,64.67,60.81,45.31,56.68,60.81,58.28,60.72,67.4,68.42,65.56,71.56,75.21,75.31,73.51,79.75,81.63,82.5,85.79,87.25,88.27,89.68],"mom":[21.64,39.37,35.94,39.91,23.05,45.97,43.53,28.4,25.51,31.68,32.91,23.81,25.94,36.28,23.38,23.98,47.4,51.38,47.44,27.21,28.39,37.27,24.62,28.67,29.43,29.65,41.16,25.49,24.12,28.67,24.89,26.67,37.06,29.65,49.02,30.12,28.7,47.27,14.8,15.89,13.43,34.43,28.15,37.6,37.08,17.62,12.88,43.7,30.76,24.33,37.33,44.84,28.79,27.45,43.01,37.69,24.66,26.17,31.78,46.91,32.47,49.22,48.12,29.91,46.16]},"lag":[{"n":"1 month","s":"1m","f":"1 month ahead","v":0.019,"l":"+0.02","lo":-0.0672,"hi":0.0552},{"n":"3 months","s":"3m","f":"3 months ahead","v":-0.012,"l":"−0.01","lo":-0.1102,"hi":0.0901},{"n":"6 months","s":"6m","f":"6 months ahead","v":-0.028,"l":"−0.03","lo":-0.1478,"hi":0.1212},{"n":"1 year","s":"1y","f":"1 year ahead","v":-0.046,"l":"−0.05","lo":-0.1871,"hi":0.1453},{"n":"2 years","s":"2y","f":"2 years ahead","v":-0.143,"l":"−0.14","lo":-0.2173,"hi":0.1542},{"n":"3 years","s":"3y","f":"3 years ahead","v":-0.106,"l":"−0.11","lo":-0.2345,"hi":0.1529},{"n":"5 years","s":"5y","f":"5 years ahead","v":-0.152,"l":"−0.15","lo":-0.2539,"hi":0.1467}],"fan":[{"t":"Today's yields","lo":[95.6,89.086,86.524,84.657,82.785,81.349,80.152,78.825,77.616,76.604,75.393,74.268,73.38,72.622,71.542,70.645,69.814,68.88,67.871,66.991,66.36,65.353,64.322,63.53,62.598,61.613,60.419,59.641,58.444,57.442,56.292,55.493,54.636,53.526,52.64,51.604,50.546,49.37,48.394,47.233,46.088,44.908,43.727,42.51,41.41,39.946,38.538,37.28,36.061,34.572,33.456],"mid":[95.6,96.122,96.766,97.319,97.876,98.481,99.073,99.808,100.425,100.985,101.794,102.47,103.061,103.613,104.464,105.211,105.781,106.572,106.986,108.09,108.778,109.551,110.614,111.406,112.452,113.427,114.275,115.061,116.345,117.301,118.329,119.519,120.809,121.788,122.841,123.852,125.188,126.119,127.571,128.784,129.956,131.703,133.206,134.121,135.869,137.6,139.044,140.191,142.054,143.389,145.307],"hi":[95.6,104.001,108.757,112.606,116.1,119.585,122.891,126.341,129.968,133.175,136.679,139.966,143.531,146.823,150.55,155.063,159.531,163.154,166.977,170.977,176.035,180.394,185.092,189.718,195.122,199.216,204.103,210.156,215.396,220.873,226.052,232.766,237.996,246.057,252.53,257.652,265.147,272.873,279.751,287.961,295.544,303.818,314.484,322.332,332.017,341.274,350.263,360.981,371.567,381.602,392.989]},{"t":"The book's returns","lo":[95.6,88.014,84.436,81.577,78.744,76.376,74.214,71.967,69.876,67.93,65.844,63.851,62.062,60.384,58.442,56.641,54.974,53.176,51.278,49.582,48.032,46.195,44.355,42.652,40.99,39.101,37.201,35.415,33.604,31.797,29.839,28.173,26.366,24.559,22.791,20.944,19.079,17.177,15.361,13.486,11.503,9.566,7.721,5.687,3.697,1.693,0.0,0.0,0.0,0.0,0.0],"mid":[95.6,94.976,94.444,93.788,93.122,92.494,91.809,91.252,90.533,89.732,89.154,88.418,87.601,86.7,86.038,85.264,84.353,83.541,82.379,81.772,80.809,79.883,79.192,78.111,77.414,76.415,75.441,74.305,73.38,72.55,71.474,70.599,69.486,68.391,67.411,66.27,65.019,63.702,62.676,61.504,60.254,59.146,57.873,56.715,55.281,54.088,52.741,51.26,49.886,48.651,47.048],"hi":[95.6,102.748,106.146,108.536,110.49,112.336,113.936,115.529,117.286,118.562,119.968,121.13,122.44,123.335,124.765,126.646,128.098,129.069,130.037,131.047,132.861,134.063,135.388,136.222,137.989,138.677,139.565,141.201,142.319,143.369,143.975,145.941,146.506,148.726,149.728,150.355,152.058,153.551,154.184,155.997,157.271,158.042,160.327,161.947,164.007,165.204,166.415,167.927,169.486,170.781,172.673]}]}</script>
 <script>
 (function(){
 'use strict';
@@ -15554,11 +15609,11 @@ function v(k){return 'var(--'+k+')';}
 var mc=document.createElement('canvas').getContext('2d');
 function tw(s,px,w){mc.font=(w||400)+' '+(px||12.5)+'px '+getComputedStyle(document.body).fontFamily;return mc.measureText(s).width;}
 
-/* one tooltip per figure; values first, names second. Screen readers don't hear it: only say() is read out, and only for key presses */
+/* one tooltip per plot; values first, names second. Screen readers don't hear it: only say() is read out, and only for key presses */
 var live=h('div','sr');live.setAttribute('role','status');document.body.appendChild(live);
 function say(head,rows){live.textContent=head+': '+rows.map(function(r){return r.v+' '+r.n;}).join(', ');}
-var shut=[];document.addEventListener('keydown',function(e){if(e.key==='Escape')shut.forEach(function(f){f();});});
-function tip(fig){var t=fig.querySelector('.tip');if(!t){t=h('div','tip');t.setAttribute('aria-hidden','true');fig.appendChild(t);}
+var shut=[];function closeAll(){shut.forEach(function(f){f();});}document.addEventListener('keydown',function(e){if(e.key==='Escape')closeAll();});document.addEventListener('pointerdown',closeAll,true);function leave(off){return function(e){if(e.pointerType!=='touch')off();};}      /* a finger that lifts off leaves the values on the screen; the next tap closes them */
+function tip(fig,box){var a=box||fig,t=a.querySelector('.tip');if(!t){t=h('div','tip');t.setAttribute('aria-hidden','true');a.appendChild(t);}
   return {show:function(px,py,head,rows){t.textContent='';if(head)t.appendChild(h('div','h',head));
       rows.forEach(function(r){var d=h('div','r');if(r.c){var i=h('i');i.style.background=v(r.c);d.appendChild(i);}d.appendChild(h('b','',r.v));d.appendChild(h('span','',r.n));t.appendChild(d);});
       t.classList.add('on');var W=fig.clientWidth,tW=t.offsetWidth,x=px+14;if(x+tW>W)x=px-tW-14;if(x<0)x=Math.max(0,W-tW);t.style.left=x+'px';t.style.top=Math.max(0,py-t.offsetHeight/2)+'px';},
@@ -15585,13 +15640,13 @@ function lines(fig,box,c){
     var L=small?q.s:q.t,sm=small&&q.sa;L.forEach(function(t,k){s.appendChild(el('text',{x:cx+(sm?q.sx:q.dx||0),y:cy+(sm?q.sy:q.dy)+k*16,'text-anchor':sm||q.a||'middle',class:k?'n':'v'},t));});});
   var cr=el('line',{y1:mt,y2:mt+ph,stroke:v('ink2'),'stroke-width':1,opacity:0}),dots=c.series.map(function(q){var d=el('circle',{r:4.5,fill:v(q.k),stroke:v('bg'),'stroke-width':2,opacity:0});s.appendChild(d);return d;});s.insertBefore(cr,s.firstChild);
   var hit=el('rect',{x:ml-6,y:0,width:pw+12,height:mt+ph,fill:'transparent'});s.appendChild(hit);
-  var T=tip(fig),last=Math.max.apply(null,c.series.map(function(q){return q.y.length;}))-1,cur=last;
+  var T=tip(fig,box),last=Math.max.apply(null,c.series.map(function(q){return q.y.length;}))-1,cur=last;
   function at(i,key){cur=Math.max(0,Math.min(last,i));var x=X(c.x[cur]);cr.setAttribute('x1',x);cr.setAttribute('x2',x);cr.setAttribute('opacity',.55);
     c.series.forEach(function(q,j){if(cur>=q.y.length){dots[j].setAttribute('opacity',0);return;}dots[j].setAttribute('cx',x);dots[j].setAttribute('cy',Y(q.y[cur]));dots[j].setAttribute('opacity',1);});
     var o=pos(fig,s,x,mt+ph*.35),r=c.rows(cur);T.show(o[0],o[1],c.tipx(c.x[cur],cur),r);if(key)say(c.tipx(c.x[cur],cur),r);}
   function off(){cr.setAttribute('opacity',0);dots.forEach(function(d){d.setAttribute('opacity',0);});T.hide();}
   function mv(e){var b=s.getBoundingClientRect(),x=(e.clientX-b.left)*W/b.width,k=0,m=1e9;c.x.forEach(function(q,i){var d=Math.abs(X(q)-x);if(d<m){m=d;k=i;}});at(k);}
-  hit.addEventListener('pointermove',mv);hit.addEventListener('pointerdown',mv);hit.addEventListener('pointerleave',off);s.addEventListener('blur',off);s.addEventListener('focus',function(){if(s.matches(':focus-visible'))at(cur,1);});shut.push(off);
+  hit.addEventListener('pointermove',mv);hit.addEventListener('pointerdown',mv);hit.addEventListener('pointerleave',leave(off));hit.addEventListener('pointercancel',off);s.addEventListener('blur',off);s.addEventListener('focus',function(){if(s.matches(':focus-visible'))at(cur,1);});shut.push(off);
   s.addEventListener('keydown',function(e){var d={ArrowLeft:-1,ArrowRight:1}[e.key];if(d){e.preventDefault();at(cur+d,1);}});
 }
 function round4(x,y,w,hh,r,side){ /* rectangle with the data end rounded, square at the baseline */
@@ -15599,7 +15654,7 @@ function round4(x,y,w,hh,r,side){ /* rectangle with the data end rounded, square
   if(side==='up')return 'M'+x+' '+(y+hh)+'v'+(-(hh-r))+'a'+r+' '+r+' 0 0 1 '+r+' '+(-r)+'h'+(w-2*r)+'a'+r+' '+r+' 0 0 1 '+r+' '+r+'v'+(hh-r)+'z';
   return 'M'+x+' '+y+'v'+(hh-r)+'a'+r+' '+r+' 0 0 0 '+r+' '+r+'h'+(w-2*r)+'a'+r+' '+r+' 0 0 0 '+r+' '+(-r)+'v'+(-(hh-r))+'z';}
 function hover(fig,s,g,mark,x,y,head,rows){var T=tip(fig);function on(){mark.setAttribute('opacity',.82);var o=pos(fig,s,x,y);T.show(o[0],o[1],head,rows);}function off(){mark.setAttribute('opacity',1);T.hide();}
-  g.addEventListener('pointermove',on);g.addEventListener('pointerdown',on);g.addEventListener('pointerleave',off);g.addEventListener('focus',on);g.addEventListener('blur',off);shut.push(off);}
+  g.addEventListener('pointermove',on);g.addEventListener('pointerdown',on);g.addEventListener('pointerleave',leave(off));g.addEventListener('pointercancel',off);g.addEventListener('focus',on);g.addEventListener('blur',off);shut.push(off);}
 
 /* horizontal bars: rows [{n, y, v, k}] */
 function hbars(fig,box,c){
@@ -15650,7 +15705,7 @@ var charts={
    tipx:function(x){return 'After '+x+' years';},rows:function(i){return [{v:c.a[i].toFixed(1)+'%',n:'0.09% (this plan)',c:'s1'},{v:c.b[i].toFixed(1)+'%',n:'0.50%',c:'mute'},{v:c.c[i].toFixed(1)+'%',n:'1.00%',c:'mute'}];}});},
  mom:function(f,b){hbars(f,b[0],{rows:D.mom,max:1.05,label:'The book reports about 1.0 point a year from momentum. My five tests found between 0.0 and 0.7.'});},
  share:function(f,b){var names=['Left alone','Momentum tilt, monthly','Rebalanced once a year'],k=['s2','s3','s1'],ys=[S.drift,S.mom,S.rebal];lines(f,b[0],{x:S.years,series:ys.map(function(y,i){return {n:names[i],k:k[i],y:y};}),xd:[S.years[0],S.years[N-1]],yd:[0,100],xt:[1970,1980,1990,2000,2010,2020],xtS:[1970,1990,2010],yt:[0,25,50,75,100],xf:yr,yf:pct,
-   end:['90%','45%','31%'],h:300,label:'Left alone, the stock share rises from 28% in 1963 to 90% in 2026. Rebalanced once a year, it stays between '+Math.round(Math.min.apply(null,S.rebal))+'% and '+Math.round(Math.max.apply(null,S.rebal))+'%.',
+   end:ys.map(function(y){return Math.round(y[N-1])+'%';}),h:300,label:'Left alone, the stock share rises from '+Math.round(S.drift[0])+'% in 1963 to '+Math.round(S.drift[N-1])+'% in 2026. Rebalanced once a year, it stays between '+Math.round(Math.min.apply(null,S.rebal))+'% and '+Math.round(Math.max.apply(null,S.rebal))+'%.',
    tipx:function(x){var y=Math.floor(x+.001);return months[Math.round((x-y)*12)]+' '+y;},rows:function(i){return ys.map(function(y,j){return {v:y[i].toFixed(0)+'%',n:names[j],c:k[j]};});}});},
  lag:function(f,b){columns(f,b[0],{cols:D.lag,yd:[-.3,.2],yt:[-.3,-.2,-.1,0,.1,.2],yf:function(t){return (t>0?'+':t<0?'−':'')+Math.abs(t).toFixed(1);},label:'Correlation is +0.02 one month ahead, then slightly negative, reaching −0.15 five years ahead. Every value lies inside the range that random shuffles of the months produce.'});},
  fan:function(f,b){b.forEach(function(box,j){var c=D.fan[j],x=c.lo.map(function(_,i){return i;});lines(f,box,{h:250,x:x,series:[{n:'Middle',k:'s1',y:c.mid}],band:{lo:c.lo,hi:c.hi,k:'s1',end:[m1(c.lo[50]),m1(c.hi[50])]},xd:[0,50],yd:[0,500],xt:[0,10,20,30,40,50],yt:[0,100,200,300,400,500],xf:yr,yf:money,xl:'Years',end:[m1(c.mid[50])],
