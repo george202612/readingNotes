@@ -9078,7 +9078,7 @@ The six lines with US history
 <p>The plan saves <math><mn>0.6240</mn><mtext>%</mtext><mo>−</mo><mn>0.4990</mn><mtext>%</mtext></math> <math><mo form="infix" lspace="0">=</mo><mn>0.1250</mn><mtext>%</mtext></math> of the portfolio a year, $12.50 for each $10,000. (The totals were added up before rounding, so the last digit can differ from the sum of the rows.) The real bill can be lower, because the first part of everyone's income is taxed at 0%, 10% and 12%.</p>
 <p>DBMF goes in ahead of VCIT and SCHP, although last year it cost slightly less in tax. It fits the room left in the IRA exactly, and its payouts can jump (9.6% in 2021). With a bigger IRA, VCIT and SCHP would go in next. If your state taxes interest at more than about 2%, BNDX goes in before SCHP.</p>
 <p>Foreign stock funds have one more reason to stay in the taxable account. There you can claim a credit for the foreign taxes they pay, within limits (IRS Publication 514). In an IRA you'd lose it.</p>
-<p><strong>Caveats.</strong> An ordinary IRA is only tax-<em>deferred</em>: you'll pay income tax when you withdraw. With a Roth you've paid the tax already. What you put in yourself generally comes out tax-free at any time. The growth is tax-free only in a <em>qualified</em> withdrawal: usually from age 59½, and at least five years after your first Roth contribution (IRS Publication 590-B). Below I assume qualified withdrawals.</p>
+<p><strong>Caveats.</strong> An ordinary IRA is only tax-<em>deferred</em>: you'll pay income tax when you withdraw. With a Roth you've paid the tax already. Your regular contributions come out tax-free at any time. The growth is tax-free only in a <em>qualified</em> withdrawal (IRS Publication 590-B). Usually that means two things: you're at least 59½, and five tax years have passed. The five years start on January 1 of the first year <em>for</em> which you paid into any Roth IRA, or in which you converted money to one, if that was earlier. Say you first contribute in April 2026, for 2025. Then they run from January 1, 2025, and the growth can come out tax-free from January 1, 2030. (Taking out converted money before 59½ has a separate five-year rule.) Below I assume qualified withdrawals.</p>
 <p><strong>Is a Roth the better place for fast growth?</strong> Start with the same money before tax, $100. Withdrawals from the ordinary IRA are taxed at 22%, and an investment doubles:</p>
 <div class="tbl"><table>
 <thead>
@@ -13038,7 +13038,7 @@ All 15 trades of the replay
 <ul>
 <li><strong>A 401(k) may not offer the three funds I put there.</strong> Most have a short menu. Once you've left that employer you can usually move the money to an IRA without tax. Ask for a <em>direct rollover</em>, and check the next point first.</li>
 <li><strong>Before 59½,</strong> withdrawals usually cost 10% extra on top of income tax. Two exceptions matter here, and both have strict conditions. They are the next two points.</li>
-<li><strong>Exception 1: payments spread over your life expectancy.</strong> The IRS calls them "substantially equal periodic payments". You must work out the amount with one of its three methods. Equal withdrawals of your own choosing don't count. From a 401(k), the payments can start only after you've left that employer. Then you mustn't change them, or take anything extra from that account, until you're 59½ or until five years after the first payment, whichever comes later. If you start at 57, that means until 62. If you break the rule, you generally owe the 10% on the earlier payments as well, plus interest (<a href="#sources">IRS questions and answers</a>). Get advice before you start.</li>
+<li><strong>Exception 1: payments spread over your life expectancy.</strong> The IRS calls them "substantially equal periodic payments". It automatically accepts three methods of working out the amount. Two of them give a fixed payment. The third works out a new payment every year, from the balance of the account and your life expectancy. With that one, repeating last year's amount would break the rule. (Other methods can qualify, but equal withdrawals of your own choosing usually don't.) From a 401(k), the payments can start only after you've left that employer. Then you must follow your method, and take nothing extra from that account, until you're 59½ or until five years after the first payment, whichever comes later. If you start at 57, that means until 62. One change is allowed: in a later year you may switch once from a fixed payment to the yearly calculation. The end date stays the same. If you break the rule, you generally owe the 10% on the earlier payments as well, plus interest (<a href="#sources">IRS questions and answers</a>). Get advice before you start.</li>
 <li><strong>Exception 2: you left your job at 55 or later.</strong> What counts is the calendar year. If you leave in March and turn 55 in November of the same year, you qualify. The exception covers only the 401(k) of the employer you left. A rollover to an IRA gives it up.</li>
 <li><strong>From age 73</strong> (75 if you were born in 1960 or later), you must withdraw a minimum each year from a traditional IRA. Move the money to the taxable account and buy whatever is below target there.</li>
 <li><strong>A traditional IRA isn't all yours.</strong> At a 22% tax rate, each $100 in it is worth $78 to you. The test in <a href="#fifty">Part 6</a> counts it that way. A Roth IRA is all yours, if the withdrawal is qualified (<a href="#t42">takeaway 42</a>).</li>
@@ -13146,6 +13146,35 @@ All 15 trades of the replay
 </tbody>
 </table></div>
 <p>So 2% spending needs almost no growth to last 50.</p>
+<p><strong>The split changes a little too.</strong> The money split in the table above is a share of the account balances, as on your statements. That's how the plan sets its targets. But the tests below follow only the money that is yours, which is 95.6% of the balances. So each holding has to be converted. For the maximum Sharpe ratio portfolio:</p>
+<div class="tbl st"><table class="steps">
+
+<thead>
+<tr class="header">
+<th>#</th>
+<th>Step</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td class="n">1</td>
+<td class="s"><math><mfrac><mrow><mn>24.106</mn><mtext>%</mtext></mrow><mn>0.956</mn></mfrac></math> <math><mo form="infix" lspace="0">=</mo><mn>25.22</mn><mtext>%</mtext></math></td>
+<td class="w">Stocks. All of them are outside the IRA, so all of them are yours. As a share of the smaller total they count for more.</td>
+</tr>
+<tr class="even">
+<td class="n">2</td>
+<td class="s"><math><mrow><mfrac><mrow><mn>6.647</mn><mtext>%</mtext></mrow><mn>0.956</mn></mfrac><mo>=</mo><mn>6.95</mn><mtext>%</mtext></mrow></math></td>
+<td class="w">Alternatives. The tests put them outside the IRA too.</td>
+</tr>
+<tr class="odd">
+<td class="n">3</td>
+<td class="s"><math><mfrac><mrow><mn>69.247</mn><mtext>%</mtext><mo>−</mo><mn>22</mn><mtext>%</mtext><mo>×</mo><mn>20</mn><mtext>%</mtext></mrow><mn>0.956</mn></mfrac></math> <math><mo form="infix" lspace="0">=</mo><mn>67.83</mn><mtext>%</mtext></math></td>
+<td class="w">Bonds. The IRA is 20% of the balances and holds only bonds here. 22% of it belongs to the IRS.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Both tests use shares converted in this way. They also assume that the IRA stays at 20% of the balances every year.</p>
 <p><strong>How much growth exactly?</strong> Let <math><mi>r</mi></math> be the compound return above inflation, after fees and tax. You take out <math><mi>S</mi></math> at the start of each year for 50 years. Write <math><mi>v</mi></math> for <span class="nb"><math><mfrac><mn>1</mn><mrow><mn>1</mn><mo>+</mo><mi>r</mi></mrow></mfrac></math>,</span> what a dollar due in one year is worth today.</p>
 <div class="tbl st"><table class="steps">
 
@@ -13293,21 +13322,21 @@ All 15 trades of the replay
 <td class="nw" style="text-align: right;">2.7%</td>
 <td class="nw" style="text-align: right;">1.5%</td>
 <td class="nw" style="text-align: right;">2.7%</td>
-<td class="nw" style="text-align: right;">0.8%</td>
+<td class="nw" style="text-align: right;">0.9%</td>
 </tr>
 <tr class="even">
 <td>Compromise</td>
-<td class="nw" style="text-align: right;">2.9%</td>
+<td class="nw" style="text-align: right;">3.0%</td>
 <td class="nw" style="text-align: right;">1.8%</td>
-<td class="nw" style="text-align: right;">3.5%</td>
-<td class="nw" style="text-align: right;">2.1%</td>
+<td class="nw" style="text-align: right;">3.6%</td>
+<td class="nw" style="text-align: right;">2.2%</td>
 </tr>
 <tr class="odd">
 <td>Maximum geometric mean</td>
 <td class="nw" style="text-align: right;">3.3%</td>
-<td class="nw" style="text-align: right;">2.3%</td>
-<td class="nw" style="text-align: right;">4.9%</td>
-<td class="nw" style="text-align: right;">3.3%</td>
+<td class="nw" style="text-align: right;">2.4%</td>
+<td class="nw" style="text-align: right;">5.1%</td>
+<td class="nw" style="text-align: right;">3.4%</td>
 </tr>
 </tbody>
 </table></div>
@@ -13507,7 +13536,7 @@ All 15 trades of the replay
 <tr class="even">
 <td class="n">4</td>
 <td class="s"><math><mrow><msup><mi>e</mi><mn>0.0952</mn></msup><mo>−</mo><mn>1</mn><mo>=</mo><mn>10.0</mn><mtext>%</mtext></mrow></math></td>
-<td class="w">Undo the log: the return on bonds in year 1, after inflation</td>
+<td class="w">Undo the log: the return on bonds in year 1, after inflation (9.98% before the logs were rounded)</td>
 </tr>
 </tbody>
 </table></div>
@@ -13524,17 +13553,17 @@ All 15 trades of the replay
 <tbody>
 <tr class="odd">
 <td class="n">1</td>
-<td class="s">Stocks 38.3%, bonds 10.0%, alternatives 2.0%</td>
+<td class="s">Stocks 38.35%, bonds 9.98%, alternatives 2.05%</td>
 <td class="w">The returns drawn for year 1, after inflation</td>
 </tr>
 <tr class="even">
 <td class="n">2</td>
-<td class="s"><math><mn>0.241</mn><mo>×</mo><mn>38.3</mn><mo>+</mo><mn>0.692</mn><mo>×</mo><mn>10.0</mn></math> <math><mo form="infix" lspace="0">+</mo><mn>0.066</mn><mo>×</mo><mn>2.0</mn></math> <math><mo form="infix" lspace="0">=</mo><mn>16.28</mn></math></td>
+<td class="s"><math><mn>0.2522</mn><mo>×</mo><mn>38.35</mn><mo>+</mo><mn>0.6783</mn><mo>×</mo><mn>9.98</mn></math> <math><mo form="infix" lspace="0">+</mo><mn>0.0695</mn><mo>×</mo><mn>2.05</mn></math> <math><mo form="infix" lspace="0">=</mo><mn>16.58</mn></math></td>
 <td class="w">The return of the mix, in percent (tool 3, line 2)</td>
 </tr>
 <tr class="odd">
 <td class="n">3</td>
-<td class="s"><math><mn>16.28</mn><mo>−</mo><mn>0.60</mn></math> <math><mo form="infix" lspace="0">=</mo><mn>15.68</mn></math></td>
+<td class="s"><math><mn>16.58</mn><mo>−</mo><mn>0.60</mn></math> <math><mo form="infix" lspace="0">=</mo><mn>15.98</mn></math></td>
 <td class="w">Subtract fees and the yearly tax on dividends and interest, 0.60% together. Nothing has been sold yet, so there is no tax on gains.</td>
 </tr>
 <tr class="even">
@@ -13544,7 +13573,7 @@ All 15 trades of the replay
 </tr>
 <tr class="odd">
 <td class="n">5</td>
-<td class="s"><math><mn>93.6</mn><mtext>%</mtext><mo>×</mo><mn>1.1568</mn></math> <math><mo form="infix" lspace="0">=</mo><mn>108.3</mn><mtext>%</mtext></math></td>
+<td class="s"><math><mn>93.6</mn><mtext>%</mtext><mo>×</mo><mn>1.1598</mn></math> <math><mo form="infix" lspace="0">=</mo><mn>108.6</mn><mtext>%</mtext></math></td>
 <td class="w">What is left at the end of year 1, as a share of the starting portfolio, after inflation</td>
 </tr>
 </tbody>
@@ -13577,524 +13606,524 @@ All 50 years of this future
 <td class="nw" style="text-align: right;">+38.3%</td>
 <td class="nw" style="text-align: right;">+10.0%</td>
 <td class="nw" style="text-align: right;">+2.0%</td>
-<td class="nw" style="text-align: right;">+15.69%</td>
+<td class="nw" style="text-align: right;">+15.98%</td>
 <td class="nw" style="text-align: right;">0.00%</td>
-<td class="nw" style="text-align: right;">108.3%</td>
+<td class="nw" style="text-align: right;">108.6%</td>
 </tr>
 <tr class="even">
 <td class="nw">2</td>
-<td class="nw" style="text-align: right;">108.3%</td>
-<td class="nw" style="text-align: right;">106.3%</td>
+<td class="nw" style="text-align: right;">108.6%</td>
+<td class="nw" style="text-align: right;">106.6%</td>
 <td class="nw" style="text-align: right;">+3.3%</td>
 <td class="nw" style="text-align: right;">−1.1%</td>
 <td class="nw" style="text-align: right;">−4.7%</td>
-<td class="nw" style="text-align: right;">−0.86%</td>
-<td class="nw" style="text-align: right;">0.21%</td>
-<td class="nw" style="text-align: right;">105.2%</td>
+<td class="nw" style="text-align: right;">−0.82%</td>
+<td class="nw" style="text-align: right;">0.22%</td>
+<td class="nw" style="text-align: right;">105.5%</td>
 </tr>
 <tr class="odd">
 <td class="nw">3</td>
-<td class="nw" style="text-align: right;">105.2%</td>
-<td class="nw" style="text-align: right;">103.2%</td>
+<td class="nw" style="text-align: right;">105.5%</td>
+<td class="nw" style="text-align: right;">103.5%</td>
 <td class="nw" style="text-align: right;">−20.9%</td>
 <td class="nw" style="text-align: right;">+8.1%</td>
 <td class="nw" style="text-align: right;">+2.8%</td>
-<td class="nw" style="text-align: right;">+0.17%</td>
+<td class="nw" style="text-align: right;">−0.16%</td>
 <td class="nw" style="text-align: right;">0.05%</td>
-<td class="nw" style="text-align: right;">103.3%</td>
+<td class="nw" style="text-align: right;">103.2%</td>
 </tr>
 <tr class="even">
 <td class="nw">4</td>
-<td class="nw" style="text-align: right;">103.3%</td>
-<td class="nw" style="text-align: right;">101.3%</td>
+<td class="nw" style="text-align: right;">103.2%</td>
+<td class="nw" style="text-align: right;">101.2%</td>
 <td class="nw" style="text-align: right;">−7.7%</td>
 <td class="nw" style="text-align: right;">+1.6%</td>
 <td class="nw" style="text-align: right;">+3.8%</td>
-<td class="nw" style="text-align: right;">−1.12%</td>
+<td class="nw" style="text-align: right;">−1.21%</td>
 <td class="nw" style="text-align: right;">0.00%</td>
-<td class="nw" style="text-align: right;">100.2%</td>
+<td class="nw" style="text-align: right;">100.0%</td>
 </tr>
 <tr class="odd">
 <td class="nw">5</td>
-<td class="nw" style="text-align: right;">100.2%</td>
-<td class="nw" style="text-align: right;">98.2%</td>
+<td class="nw" style="text-align: right;">100.0%</td>
+<td class="nw" style="text-align: right;">98.0%</td>
 <td class="nw" style="text-align: right;">−0.3%</td>
 <td class="nw" style="text-align: right;">+8.6%</td>
 <td class="nw" style="text-align: right;">+16.1%</td>
-<td class="nw" style="text-align: right;">+6.34%</td>
+<td class="nw" style="text-align: right;">+6.27%</td>
 <td class="nw" style="text-align: right;">0.00%</td>
-<td class="nw" style="text-align: right;">104.4%</td>
+<td class="nw" style="text-align: right;">104.2%</td>
 </tr>
 <tr class="even">
 <td class="nw">6</td>
-<td class="nw" style="text-align: right;">104.4%</td>
-<td class="nw" style="text-align: right;">102.4%</td>
+<td class="nw" style="text-align: right;">104.2%</td>
+<td class="nw" style="text-align: right;">102.2%</td>
 <td class="nw" style="text-align: right;">+13.5%</td>
 <td class="nw" style="text-align: right;">+4.7%</td>
 <td class="nw" style="text-align: right;">+4.0%</td>
-<td class="nw" style="text-align: right;">+6.17%</td>
+<td class="nw" style="text-align: right;">+6.26%</td>
 <td class="nw" style="text-align: right;">0.00%</td>
-<td class="nw" style="text-align: right;">108.7%</td>
+<td class="nw" style="text-align: right;">108.6%</td>
 </tr>
 <tr class="odd">
 <td class="nw">7</td>
-<td class="nw" style="text-align: right;">108.7%</td>
-<td class="nw" style="text-align: right;">106.7%</td>
+<td class="nw" style="text-align: right;">108.6%</td>
+<td class="nw" style="text-align: right;">106.6%</td>
 <td class="nw" style="text-align: right;">+12.2%</td>
 <td class="nw" style="text-align: right;">−4.9%</td>
 <td class="nw" style="text-align: right;">−7.7%</td>
-<td class="nw" style="text-align: right;">−1.57%</td>
+<td class="nw" style="text-align: right;">−1.39%</td>
 <td class="nw" style="text-align: right;">0.03%</td>
-<td class="nw" style="text-align: right;">105.0%</td>
+<td class="nw" style="text-align: right;">105.1%</td>
 </tr>
 <tr class="even">
 <td class="nw">8</td>
-<td class="nw" style="text-align: right;">105.0%</td>
-<td class="nw" style="text-align: right;">103.0%</td>
+<td class="nw" style="text-align: right;">105.1%</td>
+<td class="nw" style="text-align: right;">103.1%</td>
 <td class="nw" style="text-align: right;">−13.2%</td>
 <td class="nw" style="text-align: right;">+3.6%</td>
 <td class="nw" style="text-align: right;">−18.7%</td>
-<td class="nw" style="text-align: right;">−2.52%</td>
-<td class="nw" style="text-align: right;">0.11%</td>
-<td class="nw" style="text-align: right;">100.3%</td>
+<td class="nw" style="text-align: right;">−2.78%</td>
+<td class="nw" style="text-align: right;">0.12%</td>
+<td class="nw" style="text-align: right;">100.1%</td>
 </tr>
 <tr class="odd">
 <td class="nw">9</td>
-<td class="nw" style="text-align: right;">100.3%</td>
-<td class="nw" style="text-align: right;">98.3%</td>
+<td class="nw" style="text-align: right;">100.1%</td>
+<td class="nw" style="text-align: right;">98.1%</td>
 <td class="nw" style="text-align: right;">+16.9%</td>
 <td class="nw" style="text-align: right;">+8.0%</td>
 <td class="nw" style="text-align: right;">−9.9%</td>
-<td class="nw" style="text-align: right;">+8.35%</td>
+<td class="nw" style="text-align: right;">+8.39%</td>
 <td class="nw" style="text-align: right;">0.00%</td>
-<td class="nw" style="text-align: right;">106.5%</td>
+<td class="nw" style="text-align: right;">106.3%</td>
 </tr>
 <tr class="even">
 <td class="nw">10</td>
-<td class="nw" style="text-align: right;">106.5%</td>
-<td class="nw" style="text-align: right;">104.5%</td>
+<td class="nw" style="text-align: right;">106.3%</td>
+<td class="nw" style="text-align: right;">104.3%</td>
 <td class="nw" style="text-align: right;">+35.7%</td>
 <td class="nw" style="text-align: right;">+5.6%</td>
 <td class="nw" style="text-align: right;">−3.0%</td>
-<td class="nw" style="text-align: right;">+11.70%</td>
-<td class="nw" style="text-align: right;">0.06%</td>
-<td class="nw" style="text-align: right;">116.7%</td>
+<td class="nw" style="text-align: right;">+12.00%</td>
+<td class="nw" style="text-align: right;">0.07%</td>
+<td class="nw" style="text-align: right;">116.8%</td>
 </tr>
 <tr class="odd">
 <td class="nw">11</td>
-<td class="nw" style="text-align: right;">116.7%</td>
-<td class="nw" style="text-align: right;">114.7%</td>
+<td class="nw" style="text-align: right;">116.8%</td>
+<td class="nw" style="text-align: right;">114.8%</td>
 <td class="nw" style="text-align: right;">+9.8%</td>
 <td class="nw" style="text-align: right;">+20.5%</td>
 <td class="nw" style="text-align: right;">+7.1%</td>
-<td class="nw" style="text-align: right;">+16.40%</td>
-<td class="nw" style="text-align: right;">0.38%</td>
-<td class="nw" style="text-align: right;">133.1%</td>
+<td class="nw" style="text-align: right;">+16.24%</td>
+<td class="nw" style="text-align: right;">0.39%</td>
+<td class="nw" style="text-align: right;">133.0%</td>
 </tr>
 <tr class="even">
 <td class="nw">12</td>
-<td class="nw" style="text-align: right;">133.1%</td>
-<td class="nw" style="text-align: right;">131.1%</td>
+<td class="nw" style="text-align: right;">133.0%</td>
+<td class="nw" style="text-align: right;">131.0%</td>
 <td class="nw" style="text-align: right;">−19.0%</td>
 <td class="nw" style="text-align: right;">+9.5%</td>
 <td class="nw" style="text-align: right;">+13.0%</td>
-<td class="nw" style="text-align: right;">+2.27%</td>
+<td class="nw" style="text-align: right;">+1.97%</td>
 <td class="nw" style="text-align: right;">0.00%</td>
-<td class="nw" style="text-align: right;">134.1%</td>
+<td class="nw" style="text-align: right;">133.6%</td>
 </tr>
 <tr class="odd">
 <td class="nw">13</td>
-<td class="nw" style="text-align: right;">134.1%</td>
-<td class="nw" style="text-align: right;">132.1%</td>
+<td class="nw" style="text-align: right;">133.6%</td>
+<td class="nw" style="text-align: right;">131.6%</td>
 <td class="nw" style="text-align: right;">+15.9%</td>
 <td class="nw" style="text-align: right;">+4.4%</td>
 <td class="nw" style="text-align: right;">−3.6%</td>
-<td class="nw" style="text-align: right;">+6.02%</td>
+<td class="nw" style="text-align: right;">+6.12%</td>
 <td class="nw" style="text-align: right;">0.00%</td>
-<td class="nw" style="text-align: right;">140.0%</td>
+<td class="nw" style="text-align: right;">139.6%</td>
 </tr>
 <tr class="even">
 <td class="nw">14</td>
-<td class="nw" style="text-align: right;">140.0%</td>
-<td class="nw" style="text-align: right;">138.0%</td>
+<td class="nw" style="text-align: right;">139.6%</td>
+<td class="nw" style="text-align: right;">137.6%</td>
 <td class="nw" style="text-align: right;">−10.5%</td>
 <td class="nw" style="text-align: right;">−3.1%</td>
 <td class="nw" style="text-align: right;">+2.4%</td>
-<td class="nw" style="text-align: right;">−5.12%</td>
-<td class="nw" style="text-align: right;">0.15%</td>
-<td class="nw" style="text-align: right;">130.8%</td>
+<td class="nw" style="text-align: right;">−5.19%</td>
+<td class="nw" style="text-align: right;">0.16%</td>
+<td class="nw" style="text-align: right;">130.3%</td>
 </tr>
 <tr class="odd">
 <td class="nw">15</td>
-<td class="nw" style="text-align: right;">130.8%</td>
-<td class="nw" style="text-align: right;">128.8%</td>
+<td class="nw" style="text-align: right;">130.3%</td>
+<td class="nw" style="text-align: right;">128.3%</td>
 <td class="nw" style="text-align: right;">+7.8%</td>
 <td class="nw" style="text-align: right;">+9.9%</td>
 <td class="nw" style="text-align: right;">+0.9%</td>
-<td class="nw" style="text-align: right;">+8.21%</td>
+<td class="nw" style="text-align: right;">+8.16%</td>
 <td class="nw" style="text-align: right;">0.00%</td>
-<td class="nw" style="text-align: right;">139.4%</td>
+<td class="nw" style="text-align: right;">138.8%</td>
 </tr>
 <tr class="even">
 <td class="nw">16</td>
-<td class="nw" style="text-align: right;">139.4%</td>
-<td class="nw" style="text-align: right;">137.4%</td>
+<td class="nw" style="text-align: right;">138.8%</td>
+<td class="nw" style="text-align: right;">136.8%</td>
 <td class="nw" style="text-align: right;">+3.8%</td>
 <td class="nw" style="text-align: right;">+2.6%</td>
 <td class="nw" style="text-align: right;">+1.9%</td>
-<td class="nw" style="text-align: right;">+2.24%</td>
+<td class="nw" style="text-align: right;">+2.25%</td>
 <td class="nw" style="text-align: right;">0.00%</td>
-<td class="nw" style="text-align: right;">140.5%</td>
+<td class="nw" style="text-align: right;">139.9%</td>
 </tr>
 <tr class="odd">
 <td class="nw">17</td>
-<td class="nw" style="text-align: right;">140.5%</td>
-<td class="nw" style="text-align: right;">138.5%</td>
+<td class="nw" style="text-align: right;">139.9%</td>
+<td class="nw" style="text-align: right;">137.9%</td>
 <td class="nw" style="text-align: right;">−4.2%</td>
 <td class="nw" style="text-align: right;">+1.3%</td>
 <td class="nw" style="text-align: right;">+8.6%</td>
-<td class="nw" style="text-align: right;">−0.14%</td>
+<td class="nw" style="text-align: right;">−0.18%</td>
 <td class="nw" style="text-align: right;">0.01%</td>
-<td class="nw" style="text-align: right;">138.2%</td>
+<td class="nw" style="text-align: right;">137.6%</td>
 </tr>
 <tr class="even">
 <td class="nw">18</td>
-<td class="nw" style="text-align: right;">138.2%</td>
-<td class="nw" style="text-align: right;">136.2%</td>
+<td class="nw" style="text-align: right;">137.6%</td>
+<td class="nw" style="text-align: right;">135.6%</td>
 <td class="nw" style="text-align: right;">−17.3%</td>
 <td class="nw" style="text-align: right;">−3.4%</td>
 <td class="nw" style="text-align: right;">+1.4%</td>
-<td class="nw" style="text-align: right;">−7.01%</td>
+<td class="nw" style="text-align: right;">−7.15%</td>
 <td class="nw" style="text-align: right;">0.00%</td>
-<td class="nw" style="text-align: right;">126.7%</td>
+<td class="nw" style="text-align: right;">125.9%</td>
 </tr>
 <tr class="odd">
 <td class="nw">19</td>
-<td class="nw" style="text-align: right;">126.7%</td>
-<td class="nw" style="text-align: right;">124.7%</td>
+<td class="nw" style="text-align: right;">125.9%</td>
+<td class="nw" style="text-align: right;">123.9%</td>
 <td class="nw" style="text-align: right;">+25.4%</td>
 <td class="nw" style="text-align: right;">−13.6%</td>
 <td class="nw" style="text-align: right;">+9.6%</td>
-<td class="nw" style="text-align: right;">−3.27%</td>
+<td class="nw" style="text-align: right;">−2.76%</td>
 <td class="nw" style="text-align: right;">0.00%</td>
-<td class="nw" style="text-align: right;">120.6%</td>
+<td class="nw" style="text-align: right;">120.5%</td>
 </tr>
 <tr class="even">
 <td class="nw">20</td>
-<td class="nw" style="text-align: right;">120.6%</td>
-<td class="nw" style="text-align: right;">118.6%</td>
+<td class="nw" style="text-align: right;">120.5%</td>
+<td class="nw" style="text-align: right;">118.5%</td>
 <td class="nw" style="text-align: right;">+21.3%</td>
 <td class="nw" style="text-align: right;">−8.0%</td>
 <td class="nw" style="text-align: right;">+0.2%</td>
-<td class="nw" style="text-align: right;">−1.02%</td>
-<td class="nw" style="text-align: right;">0.37%</td>
-<td class="nw" style="text-align: right;">117.0%</td>
+<td class="nw" style="text-align: right;">−0.67%</td>
+<td class="nw" style="text-align: right;">0.38%</td>
+<td class="nw" style="text-align: right;">117.3%</td>
 </tr>
 <tr class="odd">
 <td class="nw">21</td>
-<td class="nw" style="text-align: right;">117.0%</td>
-<td class="nw" style="text-align: right;">115.0%</td>
+<td class="nw" style="text-align: right;">117.3%</td>
+<td class="nw" style="text-align: right;">115.3%</td>
 <td class="nw" style="text-align: right;">−10.6%</td>
 <td class="nw" style="text-align: right;">−0.8%</td>
 <td class="nw" style="text-align: right;">−8.0%</td>
-<td class="nw" style="text-align: right;">−4.23%</td>
-<td class="nw" style="text-align: right;">0.39%</td>
-<td class="nw" style="text-align: right;">109.8%</td>
+<td class="nw" style="text-align: right;">−4.36%</td>
+<td class="nw" style="text-align: right;">0.40%</td>
+<td class="nw" style="text-align: right;">109.9%</td>
 </tr>
 <tr class="even">
 <td class="nw">22</td>
-<td class="nw" style="text-align: right;">109.8%</td>
-<td class="nw" style="text-align: right;">107.8%</td>
+<td class="nw" style="text-align: right;">109.9%</td>
+<td class="nw" style="text-align: right;">107.9%</td>
 <td class="nw" style="text-align: right;">+34.7%</td>
 <td class="nw" style="text-align: right;">+5.9%</td>
 <td class="nw" style="text-align: right;">−6.4%</td>
-<td class="nw" style="text-align: right;">+11.43%</td>
+<td class="nw" style="text-align: right;">+11.71%</td>
 <td class="nw" style="text-align: right;">0.00%</td>
-<td class="nw" style="text-align: right;">120.1%</td>
+<td class="nw" style="text-align: right;">120.5%</td>
 </tr>
 <tr class="odd">
 <td class="nw">23</td>
-<td class="nw" style="text-align: right;">120.1%</td>
-<td class="nw" style="text-align: right;">118.1%</td>
+<td class="nw" style="text-align: right;">120.5%</td>
+<td class="nw" style="text-align: right;">118.5%</td>
 <td class="nw" style="text-align: right;">−2.8%</td>
 <td class="nw" style="text-align: right;">+8.1%</td>
 <td class="nw" style="text-align: right;">−11.1%</td>
-<td class="nw" style="text-align: right;">+3.60%</td>
-<td class="nw" style="text-align: right;">0.44%</td>
-<td class="nw" style="text-align: right;">121.9%</td>
+<td class="nw" style="text-align: right;">+3.42%</td>
+<td class="nw" style="text-align: right;">0.46%</td>
+<td class="nw" style="text-align: right;">122.1%</td>
 </tr>
 <tr class="even">
 <td class="nw">24</td>
-<td class="nw" style="text-align: right;">121.9%</td>
-<td class="nw" style="text-align: right;">119.9%</td>
+<td class="nw" style="text-align: right;">122.1%</td>
+<td class="nw" style="text-align: right;">120.1%</td>
 <td class="nw" style="text-align: right;">+1.8%</td>
 <td class="nw" style="text-align: right;">+5.1%</td>
 <td class="nw" style="text-align: right;">−0.3%</td>
-<td class="nw" style="text-align: right;">+3.38%</td>
+<td class="nw" style="text-align: right;">+3.33%</td>
 <td class="nw" style="text-align: right;">0.00%</td>
-<td class="nw" style="text-align: right;">124.0%</td>
+<td class="nw" style="text-align: right;">124.1%</td>
 </tr>
 <tr class="odd">
 <td class="nw">25</td>
-<td class="nw" style="text-align: right;">124.0%</td>
-<td class="nw" style="text-align: right;">122.0%</td>
+<td class="nw" style="text-align: right;">124.1%</td>
+<td class="nw" style="text-align: right;">122.1%</td>
 <td class="nw" style="text-align: right;">−5.8%</td>
 <td class="nw" style="text-align: right;">−22.3%</td>
 <td class="nw" style="text-align: right;">−13.2%</td>
-<td class="nw" style="text-align: right;">−18.29%</td>
+<td class="nw" style="text-align: right;">−18.08%</td>
 <td class="nw" style="text-align: right;">0.00%</td>
-<td class="nw" style="text-align: right;">99.7%</td>
+<td class="nw" style="text-align: right;">100.1%</td>
 </tr>
 <tr class="even">
 <td class="nw">26</td>
-<td class="nw" style="text-align: right;">99.7%</td>
-<td class="nw" style="text-align: right;">97.7%</td>
+<td class="nw" style="text-align: right;">100.1%</td>
+<td class="nw" style="text-align: right;">98.1%</td>
 <td class="nw" style="text-align: right;">+0.4%</td>
 <td class="nw" style="text-align: right;">+3.0%</td>
 <td class="nw" style="text-align: right;">+14.7%</td>
 <td class="nw" style="text-align: right;">+2.52%</td>
 <td class="nw" style="text-align: right;">0.22%</td>
-<td class="nw" style="text-align: right;">99.9%</td>
+<td class="nw" style="text-align: right;">100.3%</td>
 </tr>
 <tr class="odd">
 <td class="nw">27</td>
-<td class="nw" style="text-align: right;">99.9%</td>
-<td class="nw" style="text-align: right;">97.9%</td>
+<td class="nw" style="text-align: right;">100.3%</td>
+<td class="nw" style="text-align: right;">98.3%</td>
 <td class="nw" style="text-align: right;">+11.3%</td>
 <td class="nw" style="text-align: right;">+7.1%</td>
 <td class="nw" style="text-align: right;">+4.1%</td>
-<td class="nw" style="text-align: right;">+7.30%</td>
+<td class="nw" style="text-align: right;">+7.34%</td>
 <td class="nw" style="text-align: right;">0.00%</td>
-<td class="nw" style="text-align: right;">105.0%</td>
+<td class="nw" style="text-align: right;">105.5%</td>
 </tr>
 <tr class="even">
 <td class="nw">28</td>
-<td class="nw" style="text-align: right;">105.0%</td>
-<td class="nw" style="text-align: right;">103.0%</td>
+<td class="nw" style="text-align: right;">105.5%</td>
+<td class="nw" style="text-align: right;">103.5%</td>
 <td class="nw" style="text-align: right;">+1.3%</td>
 <td class="nw" style="text-align: right;">−5.4%</td>
 <td class="nw" style="text-align: right;">+15.3%</td>
-<td class="nw" style="text-align: right;">−3.02%</td>
+<td class="nw" style="text-align: right;">−2.89%</td>
 <td class="nw" style="text-align: right;">0.06%</td>
-<td class="nw" style="text-align: right;">99.9%</td>
+<td class="nw" style="text-align: right;">100.5%</td>
 </tr>
 <tr class="odd">
 <td class="nw">29</td>
-<td class="nw" style="text-align: right;">99.9%</td>
-<td class="nw" style="text-align: right;">97.9%</td>
+<td class="nw" style="text-align: right;">100.5%</td>
+<td class="nw" style="text-align: right;">98.5%</td>
 <td class="nw" style="text-align: right;">−4.3%</td>
 <td class="nw" style="text-align: right;">+0.7%</td>
 <td class="nw" style="text-align: right;">−5.6%</td>
-<td class="nw" style="text-align: right;">−1.56%</td>
+<td class="nw" style="text-align: right;">−1.63%</td>
 <td class="nw" style="text-align: right;">0.07%</td>
-<td class="nw" style="text-align: right;">96.3%</td>
+<td class="nw" style="text-align: right;">96.8%</td>
 </tr>
 <tr class="even">
 <td class="nw">30</td>
-<td class="nw" style="text-align: right;">96.3%</td>
-<td class="nw" style="text-align: right;">94.3%</td>
+<td class="nw" style="text-align: right;">96.8%</td>
+<td class="nw" style="text-align: right;">94.8%</td>
 <td class="nw" style="text-align: right;">+41.4%</td>
 <td class="nw" style="text-align: right;">+10.0%</td>
 <td class="nw" style="text-align: right;">+3.9%</td>
-<td class="nw" style="text-align: right;">+16.58%</td>
+<td class="nw" style="text-align: right;">+16.91%</td>
 <td class="nw" style="text-align: right;">0.00%</td>
-<td class="nw" style="text-align: right;">109.9%</td>
+<td class="nw" style="text-align: right;">110.8%</td>
 </tr>
 <tr class="odd">
 <td class="nw">31</td>
-<td class="nw" style="text-align: right;">109.9%</td>
-<td class="nw" style="text-align: right;">107.9%</td>
+<td class="nw" style="text-align: right;">110.8%</td>
+<td class="nw" style="text-align: right;">108.8%</td>
 <td class="nw" style="text-align: right;">−15.0%</td>
 <td class="nw" style="text-align: right;">+2.7%</td>
 <td class="nw" style="text-align: right;">−5.3%</td>
-<td class="nw" style="text-align: right;">−2.67%</td>
-<td class="nw" style="text-align: right;">0.50%</td>
-<td class="nw" style="text-align: right;">104.5%</td>
+<td class="nw" style="text-align: right;">−2.89%</td>
+<td class="nw" style="text-align: right;">0.52%</td>
+<td class="nw" style="text-align: right;">105.2%</td>
 </tr>
 <tr class="even">
 <td class="nw">32</td>
-<td class="nw" style="text-align: right;">104.5%</td>
-<td class="nw" style="text-align: right;">102.5%</td>
+<td class="nw" style="text-align: right;">105.2%</td>
+<td class="nw" style="text-align: right;">103.2%</td>
 <td class="nw" style="text-align: right;">−21.0%</td>
 <td class="nw" style="text-align: right;">+1.3%</td>
 <td class="nw" style="text-align: right;">+0.7%</td>
-<td class="nw" style="text-align: right;">−4.73%</td>
+<td class="nw" style="text-align: right;">−4.98%</td>
 <td class="nw" style="text-align: right;">0.00%</td>
-<td class="nw" style="text-align: right;">97.7%</td>
+<td class="nw" style="text-align: right;">98.0%</td>
 </tr>
 <tr class="odd">
 <td class="nw">33</td>
-<td class="nw" style="text-align: right;">97.7%</td>
-<td class="nw" style="text-align: right;">95.7%</td>
+<td class="nw" style="text-align: right;">98.0%</td>
+<td class="nw" style="text-align: right;">96.0%</td>
 <td class="nw" style="text-align: right;">−9.5%</td>
 <td class="nw" style="text-align: right;">+6.3%</td>
 <td class="nw" style="text-align: right;">−3.0%</td>
-<td class="nw" style="text-align: right;">+1.29%</td>
+<td class="nw" style="text-align: right;">+1.08%</td>
 <td class="nw" style="text-align: right;">0.00%</td>
-<td class="nw" style="text-align: right;">96.9%</td>
+<td class="nw" style="text-align: right;">97.1%</td>
 </tr>
 <tr class="even">
 <td class="nw">34</td>
-<td class="nw" style="text-align: right;">96.9%</td>
-<td class="nw" style="text-align: right;">94.9%</td>
+<td class="nw" style="text-align: right;">97.1%</td>
+<td class="nw" style="text-align: right;">95.1%</td>
 <td class="nw" style="text-align: right;">+6.6%</td>
 <td class="nw" style="text-align: right;">+6.4%</td>
 <td class="nw" style="text-align: right;">−15.7%</td>
-<td class="nw" style="text-align: right;">+4.38%</td>
+<td class="nw" style="text-align: right;">+4.31%</td>
 <td class="nw" style="text-align: right;">0.00%</td>
-<td class="nw" style="text-align: right;">99.1%</td>
+<td class="nw" style="text-align: right;">99.2%</td>
 </tr>
 <tr class="odd">
 <td class="nw">35</td>
-<td class="nw" style="text-align: right;">99.1%</td>
-<td class="nw" style="text-align: right;">97.1%</td>
+<td class="nw" style="text-align: right;">99.2%</td>
+<td class="nw" style="text-align: right;">97.2%</td>
 <td class="nw" style="text-align: right;">−14.1%</td>
 <td class="nw" style="text-align: right;">+5.4%</td>
 <td class="nw" style="text-align: right;">−8.6%</td>
-<td class="nw" style="text-align: right;">−0.86%</td>
+<td class="nw" style="text-align: right;">−1.12%</td>
 <td class="nw" style="text-align: right;">0.02%</td>
-<td class="nw" style="text-align: right;">96.2%</td>
+<td class="nw" style="text-align: right;">96.1%</td>
 </tr>
 <tr class="even">
 <td class="nw">36</td>
-<td class="nw" style="text-align: right;">96.2%</td>
-<td class="nw" style="text-align: right;">94.2%</td>
+<td class="nw" style="text-align: right;">96.1%</td>
+<td class="nw" style="text-align: right;">94.1%</td>
 <td class="nw" style="text-align: right;">−8.4%</td>
 <td class="nw" style="text-align: right;">+19.8%</td>
 <td class="nw" style="text-align: right;">−7.1%</td>
-<td class="nw" style="text-align: right;">+10.64%</td>
+<td class="nw" style="text-align: right;">+10.25%</td>
 <td class="nw" style="text-align: right;">0.00%</td>
-<td class="nw" style="text-align: right;">104.2%</td>
+<td class="nw" style="text-align: right;">103.7%</td>
 </tr>
 <tr class="odd">
 <td class="nw">37</td>
-<td class="nw" style="text-align: right;">104.2%</td>
-<td class="nw" style="text-align: right;">102.2%</td>
+<td class="nw" style="text-align: right;">103.7%</td>
+<td class="nw" style="text-align: right;">101.7%</td>
 <td class="nw" style="text-align: right;">−23.4%</td>
 <td class="nw" style="text-align: right;">−1.6%</td>
 <td class="nw" style="text-align: right;">+16.5%</td>
-<td class="nw" style="text-align: right;">−6.23%</td>
+<td class="nw" style="text-align: right;">−6.41%</td>
 <td class="nw" style="text-align: right;">0.00%</td>
-<td class="nw" style="text-align: right;">95.9%</td>
+<td class="nw" style="text-align: right;">95.2%</td>
 </tr>
 <tr class="even">
 <td class="nw">38</td>
-<td class="nw" style="text-align: right;">95.9%</td>
-<td class="nw" style="text-align: right;">93.9%</td>
+<td class="nw" style="text-align: right;">95.2%</td>
+<td class="nw" style="text-align: right;">93.2%</td>
 <td class="nw" style="text-align: right;">+11.2%</td>
 <td class="nw" style="text-align: right;">−3.9%</td>
 <td class="nw" style="text-align: right;">−17.9%</td>
-<td class="nw" style="text-align: right;">−1.81%</td>
+<td class="nw" style="text-align: right;">−1.69%</td>
 <td class="nw" style="text-align: right;">0.00%</td>
-<td class="nw" style="text-align: right;">92.2%</td>
+<td class="nw" style="text-align: right;">91.6%</td>
 </tr>
 <tr class="odd">
 <td class="nw">39</td>
-<td class="nw" style="text-align: right;">92.2%</td>
-<td class="nw" style="text-align: right;">90.2%</td>
+<td class="nw" style="text-align: right;">91.6%</td>
+<td class="nw" style="text-align: right;">89.6%</td>
 <td class="nw" style="text-align: right;">−1.0%</td>
 <td class="nw" style="text-align: right;">+3.9%</td>
 <td class="nw" style="text-align: right;">+6.1%</td>
-<td class="nw" style="text-align: right;">+2.27%</td>
+<td class="nw" style="text-align: right;">+2.22%</td>
 <td class="nw" style="text-align: right;">0.00%</td>
-<td class="nw" style="text-align: right;">92.2%</td>
+<td class="nw" style="text-align: right;">91.6%</td>
 </tr>
 <tr class="even">
 <td class="nw">40</td>
-<td class="nw" style="text-align: right;">92.2%</td>
-<td class="nw" style="text-align: right;">90.2%</td>
+<td class="nw" style="text-align: right;">91.6%</td>
+<td class="nw" style="text-align: right;">89.6%</td>
 <td class="nw" style="text-align: right;">−1.3%</td>
 <td class="nw" style="text-align: right;">−0.7%</td>
 <td class="nw" style="text-align: right;">+6.3%</td>
-<td class="nw" style="text-align: right;">−0.95%</td>
+<td class="nw" style="text-align: right;">−0.94%</td>
 <td class="nw" style="text-align: right;">0.00%</td>
-<td class="nw" style="text-align: right;">89.4%</td>
+<td class="nw" style="text-align: right;">88.8%</td>
 </tr>
 <tr class="odd">
 <td class="nw">41</td>
-<td class="nw" style="text-align: right;">89.4%</td>
-<td class="nw" style="text-align: right;">87.4%</td>
+<td class="nw" style="text-align: right;">88.8%</td>
+<td class="nw" style="text-align: right;">86.8%</td>
 <td class="nw" style="text-align: right;">+15.2%</td>
 <td class="nw" style="text-align: right;">+12.1%</td>
 <td class="nw" style="text-align: right;">−0.6%</td>
-<td class="nw" style="text-align: right;">+11.43%</td>
+<td class="nw" style="text-align: right;">+11.42%</td>
 <td class="nw" style="text-align: right;">0.00%</td>
-<td class="nw" style="text-align: right;">97.3%</td>
+<td class="nw" style="text-align: right;">96.7%</td>
 </tr>
 <tr class="even">
 <td class="nw">42</td>
-<td class="nw" style="text-align: right;">97.3%</td>
-<td class="nw" style="text-align: right;">95.3%</td>
+<td class="nw" style="text-align: right;">96.7%</td>
+<td class="nw" style="text-align: right;">94.7%</td>
 <td class="nw" style="text-align: right;">+16.7%</td>
 <td class="nw" style="text-align: right;">−2.2%</td>
 <td class="nw" style="text-align: right;">+8.2%</td>
-<td class="nw" style="text-align: right;">+2.47%</td>
+<td class="nw" style="text-align: right;">+2.71%</td>
 <td class="nw" style="text-align: right;">0.00%</td>
-<td class="nw" style="text-align: right;">97.7%</td>
+<td class="nw" style="text-align: right;">97.2%</td>
 </tr>
 <tr class="odd">
 <td class="nw">43</td>
-<td class="nw" style="text-align: right;">97.7%</td>
-<td class="nw" style="text-align: right;">95.7%</td>
+<td class="nw" style="text-align: right;">97.2%</td>
+<td class="nw" style="text-align: right;">95.2%</td>
 <td class="nw" style="text-align: right;">+3.5%</td>
 <td class="nw" style="text-align: right;">+0.6%</td>
 <td class="nw" style="text-align: right;">−4.0%</td>
-<td class="nw" style="text-align: right;">+0.41%</td>
+<td class="nw" style="text-align: right;">+0.43%</td>
 <td class="nw" style="text-align: right;">0.01%</td>
-<td class="nw" style="text-align: right;">96.1%</td>
+<td class="nw" style="text-align: right;">95.6%</td>
 </tr>
 <tr class="even">
 <td class="nw">44</td>
-<td class="nw" style="text-align: right;">96.1%</td>
-<td class="nw" style="text-align: right;">94.1%</td>
+<td class="nw" style="text-align: right;">95.6%</td>
+<td class="nw" style="text-align: right;">93.6%</td>
 <td class="nw" style="text-align: right;">+14.1%</td>
 <td class="nw" style="text-align: right;">+5.3%</td>
 <td class="nw" style="text-align: right;">+6.0%</td>
-<td class="nw" style="text-align: right;">+6.91%</td>
+<td class="nw" style="text-align: right;">+7.01%</td>
 <td class="nw" style="text-align: right;">0.02%</td>
-<td class="nw" style="text-align: right;">100.6%</td>
+<td class="nw" style="text-align: right;">100.2%</td>
 </tr>
 <tr class="odd">
 <td class="nw">45</td>
-<td class="nw" style="text-align: right;">100.6%</td>
-<td class="nw" style="text-align: right;">98.6%</td>
+<td class="nw" style="text-align: right;">100.2%</td>
+<td class="nw" style="text-align: right;">98.2%</td>
 <td class="nw" style="text-align: right;">+1.1%</td>
 <td class="nw" style="text-align: right;">−0.9%</td>
 <td class="nw" style="text-align: right;">−9.3%</td>
 <td class="nw" style="text-align: right;">−1.57%</td>
-<td class="nw" style="text-align: right;">0.06%</td>
-<td class="nw" style="text-align: right;">97.0%</td>
+<td class="nw" style="text-align: right;">0.07%</td>
+<td class="nw" style="text-align: right;">96.6%</td>
 </tr>
 <tr class="even">
 <td class="nw">46</td>
-<td class="nw" style="text-align: right;">97.0%</td>
-<td class="nw" style="text-align: right;">95.0%</td>
+<td class="nw" style="text-align: right;">96.6%</td>
+<td class="nw" style="text-align: right;">94.6%</td>
 <td class="nw" style="text-align: right;">+29.0%</td>
 <td class="nw" style="text-align: right;">−0.6%</td>
 <td class="nw" style="text-align: right;">−33.4%</td>
-<td class="nw" style="text-align: right;">+3.72%</td>
-<td class="nw" style="text-align: right;">0.02%</td>
-<td class="nw" style="text-align: right;">98.5%</td>
+<td class="nw" style="text-align: right;">+3.95%</td>
+<td class="nw" style="text-align: right;">0.03%</td>
+<td class="nw" style="text-align: right;">98.3%</td>
 </tr>
 <tr class="odd">
 <td class="nw">47</td>
-<td class="nw" style="text-align: right;">98.5%</td>
-<td class="nw" style="text-align: right;">96.5%</td>
+<td class="nw" style="text-align: right;">98.3%</td>
+<td class="nw" style="text-align: right;">96.3%</td>
 <td class="nw" style="text-align: right;">−9.8%</td>
 <td class="nw" style="text-align: right;">−9.8%</td>
 <td class="nw" style="text-align: right;">+20.6%</td>
-<td class="nw" style="text-align: right;">−8.36%</td>
-<td class="nw" style="text-align: right;">0.37%</td>
-<td class="nw" style="text-align: right;">88.0%</td>
+<td class="nw" style="text-align: right;">−8.27%</td>
+<td class="nw" style="text-align: right;">0.39%</td>
+<td class="nw" style="text-align: right;">87.9%</td>
 </tr>
 <tr class="even">
 <td class="nw">48</td>
-<td class="nw" style="text-align: right;">88.0%</td>
-<td class="nw" style="text-align: right;">86.0%</td>
+<td class="nw" style="text-align: right;">87.9%</td>
+<td class="nw" style="text-align: right;">85.9%</td>
 <td class="nw" style="text-align: right;">+17.0%</td>
 <td class="nw" style="text-align: right;">+10.0%</td>
 <td class="nw" style="text-align: right;">−2.8%</td>
-<td class="nw" style="text-align: right;">+10.23%</td>
+<td class="nw" style="text-align: right;">+10.27%</td>
 <td class="nw" style="text-align: right;">0.00%</td>
 <td class="nw" style="text-align: right;">94.8%</td>
 </tr>
@@ -14105,20 +14134,20 @@ All 50 years of this future
 <td class="nw" style="text-align: right;">−1.7%</td>
 <td class="nw" style="text-align: right;">−1.7%</td>
 <td class="nw" style="text-align: right;">+10.1%</td>
-<td class="nw" style="text-align: right;">−1.47%</td>
+<td class="nw" style="text-align: right;">−1.44%</td>
 <td class="nw" style="text-align: right;">0.10%</td>
-<td class="nw" style="text-align: right;">91.4%</td>
+<td class="nw" style="text-align: right;">91.3%</td>
 </tr>
 <tr class="even">
 <td class="nw">50</td>
-<td class="nw" style="text-align: right;">91.4%</td>
-<td class="nw" style="text-align: right;">89.4%</td>
+<td class="nw" style="text-align: right;">91.3%</td>
+<td class="nw" style="text-align: right;">89.3%</td>
 <td class="nw" style="text-align: right;">+38.4%</td>
 <td class="nw" style="text-align: right;">+5.1%</td>
 <td class="nw" style="text-align: right;">+12.3%</td>
-<td class="nw" style="text-align: right;">+12.98%</td>
+<td class="nw" style="text-align: right;">+13.38%</td>
 <td class="nw" style="text-align: right;">0.00%</td>
-<td class="nw" style="text-align: right;">101.0%</td>
+<td class="nw" style="text-align: right;">101.3%</td>
 </tr>
 </tbody>
 </table></div>
@@ -14147,8 +14176,8 @@ All 50 years of this future
 </tr>
 <tr class="odd">
 <td>Maximum geometric mean</td>
-<td class="nw" style="text-align: right;">82%</td>
-<td class="nw" style="text-align: right;">91%</td>
+<td class="nw" style="text-align: right;">81%</td>
+<td class="nw" style="text-align: right;">90%</td>
 </tr>
 </tbody>
 </table></div>
@@ -14164,18 +14193,18 @@ All 50 years of this future
 <tbody>
 <tr class="odd">
 <td><strong>Maximum Sharpe ratio</strong></td>
-<td class="nw" style="text-align: right;">145%</td>
+<td class="nw" style="text-align: right;">147%</td>
 <td class="nw" style="text-align: right;">33%</td>
 </tr>
 <tr class="even">
 <td>Compromise</td>
-<td class="nw" style="text-align: right;">170%</td>
-<td class="nw" style="text-align: right;">28%</td>
+<td class="nw" style="text-align: right;">172%</td>
+<td class="nw" style="text-align: right;">27%</td>
 </tr>
 <tr class="odd">
 <td>Maximum geometric mean</td>
-<td class="nw" style="text-align: right;">212%</td>
-<td class="nw" style="text-align: right;">3%</td>
+<td class="nw" style="text-align: right;">215%</td>
+<td class="nw" style="text-align: right;">0%</td>
 </tr>
 </tbody>
 </table></div>
@@ -14279,7 +14308,7 @@ good
 89%
 </td>
 <td>
-120%
+121%
 </td>
 </tr>
 <tr>
@@ -14293,7 +14322,7 @@ good
 109%
 </td>
 <td>
-176%
+177%
 </td>
 <td>
 48%
@@ -14302,7 +14331,7 @@ good
 81%
 </td>
 <td>
-133%
+134%
 </td>
 </tr>
 <tr>
@@ -14313,19 +14342,19 @@ good
 56%
 </td>
 <td>
-118%
+119%
 </td>
 <td>
-226%
+229%
 </td>
 <td>
 30%
 </td>
 <td>
-71%
+72%
 </td>
 <td>
-144%
+147%
 </td>
 </tr>
 <tr>
@@ -14336,19 +14365,19 @@ good
 46%
 </td>
 <td>
-130%
+131%
 </td>
 <td>
-296%
+300%
 </td>
 <td>
 12%
 </td>
 <td>
-60%
+61%
 </td>
 <td>
-157%
+161%
 </td>
 </tr>
 <tr>
@@ -14359,19 +14388,19 @@ good
 33%
 </td>
 <td>
-145%
+147%
 </td>
 <td>
-393%
+401%
 </td>
 <td>
 0%
 </td>
 <td>
-47%
+49%
 </td>
 <td>
-173%
+178%
 </td>
 </tr>
 </tbody>
@@ -14382,7 +14411,7 @@ good
 <p><strong>How to read it.</strong></p>
 <ul>
 <li><strong>The maximum Sharpe ratio mix is the best of the three</strong> using today's yields, and about level with the middle one using the book's gloomier numbers. When you need little return, low risk wins.</li>
-<li><strong>The bolder portfolios leave more behind in the middle case,</strong> but at today's yields they also run out more often. They last in 96% and 91% of futures, against 98% for this plan's mix.</li>
+<li><strong>The bolder portfolios leave more behind in the middle case,</strong> but at today's yields they also run out more often. They last in 96% and 90% of futures, against 98% for this plan's mix.</li>
 </ul>
 <h3 id="middle">Checking the middle by hand</h3>
 <p>You don't have to trust the computer for the middle outcome. With today's yields, the portfolio compounds at:</p>
@@ -14398,32 +14427,32 @@ good
 <tbody>
 <tr class="odd">
 <td class="n">1</td>
-<td class="s"><math><mn>0.241</mn><mo>×</mo><mn>3.8</mn><mo>+</mo><mn>0.692</mn><mo>×</mo><mn>2.9</mn></math> <math><mo form="infix" lspace="0">+</mo><mn>0.066</mn><mo>×</mo><mn>2.0</mn></math> <math><mo form="infix" lspace="0">=</mo><mn>3.05</mn></math></td>
-<td class="w">The weighted average of the three compound returns, in percent. The weights are the shares of the money.</td>
+<td class="s"><math><mn>0.252</mn><mo>×</mo><mn>3.8</mn><mo>+</mo><mn>0.678</mn><mo>×</mo><mn>2.9</mn></math> <math><mo form="infix" lspace="0">+</mo><mn>0.070</mn><mo>×</mo><mn>2.0</mn></math> <math><mo form="infix" lspace="0">=</mo><mn>3.06</mn></math></td>
+<td class="w">The weighted average of the three compound returns, in percent. The weights are the shares of the money that is yours (<a href="#byhand">above</a>).</td>
 </tr>
 <tr class="even">
 <td class="n">2</td>
-<td class="s"><math><mn>0.241</mn><mo>×</mo><msup><mn>17</mn><mn>2</mn></msup><mo>+</mo><mn>0.692</mn><mo>×</mo><msup><mn>6</mn><mn>2</mn></msup></math> <math><mo form="infix" lspace="0">+</mo><mn>0.066</mn><mo>×</mo><msup><mn>12</mn><mn>2</mn></msup></math> <math><mo form="infix" lspace="0">=</mo><mn>104.1</mn></math></td>
+<td class="s"><math><mn>0.252</mn><mo>×</mo><msup><mn>17</mn><mn>2</mn></msup><mo>+</mo><mn>0.678</mn><mo>×</mo><msup><mn>6</mn><mn>2</mn></msup></math> <math><mo form="infix" lspace="0">+</mo><mn>0.070</mn><mo>×</mo><msup><mn>12</mn><mn>2</mn></msup></math> <math><mo form="infix" lspace="0">=</mo><mn>107.3</mn></math></td>
 <td class="w">The weighted average of the three variances, with volatilities of 17%, 6% and 12%</td>
 </tr>
 <tr class="odd">
 <td class="n">3</td>
-<td class="s"><math><msup><mrow><mo form="prefix" stretchy="true">(</mo><mn>0.241</mn><mo>×</mo><mn>17</mn><mo form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup><mo>+</mo><msup><mrow><mo form="prefix" stretchy="true">(</mo><mn>0.692</mn><mo>×</mo><mn>6</mn><mo form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup></math> <math><mo form="infix" lspace="0">+</mo><msup><mrow><mo form="prefix" stretchy="true">(</mo><mn>0.066</mn><mo>×</mo><mn>12</mn><mo form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup></math> <math><mo form="infix" lspace="0">+</mo><mn>2</mn><mo>×</mo><mn>0.2</mn></math> <math><mo form="infix" lspace="0">×</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>0.241</mn><mo>×</mo><mn>17</mn><mo form="postfix" stretchy="true">)</mo></mrow><mrow><mo form="prefix" stretchy="true">(</mo><mn>0.692</mn><mo>×</mo><mn>6</mn><mo form="postfix" stretchy="true">)</mo></mrow></math> <math><mo form="infix" lspace="0">=</mo><mn>41.5</mn></math></td>
+<td class="s"><math><msup><mrow><mo form="prefix" stretchy="true">(</mo><mn>0.252</mn><mo>×</mo><mn>17</mn><mo form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup><mo>+</mo><msup><mrow><mo form="prefix" stretchy="true">(</mo><mn>0.678</mn><mo>×</mo><mn>6</mn><mo form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup></math> <math><mo form="infix" lspace="0">+</mo><msup><mrow><mo form="prefix" stretchy="true">(</mo><mn>0.070</mn><mo>×</mo><mn>12</mn><mo form="postfix" stretchy="true">)</mo></mrow><mn>2</mn></msup></math> <math><mo form="infix" lspace="0">+</mo><mn>2</mn><mo>×</mo><mn>0.2</mn></math> <math><mo form="infix" lspace="0">×</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>0.252</mn><mo>×</mo><mn>17</mn><mo form="postfix" stretchy="true">)</mo></mrow><mrow><mo form="prefix" stretchy="true">(</mo><mn>0.678</mn><mo>×</mo><mn>6</mn><mo form="postfix" stretchy="true">)</mo></mrow></math> <math><mo form="infix" lspace="0">=</mo><mn>42.6</mn></math></td>
 <td class="w">The variance of the mix (tool 3). I assume a correlation of 0.2 between stocks and bonds and 0 for the rest.</td>
 </tr>
 <tr class="even">
 <td class="n">4</td>
-<td class="s"><math><mfrac displaystyle="false"><mn>1</mn><mn>2</mn></mfrac><mo>×</mo><mfrac><mrow><mn>104.1</mn><mo>−</mo><mn>41.5</mn></mrow><mn>100</mn></mfrac></math> <math><mo form="infix" lspace="0">=</mo><mn>0.31</mn></math></td>
+<td class="s"><math><mfrac displaystyle="false"><mn>1</mn><mn>2</mn></mfrac><mo>×</mo><mfrac><mrow><mn>107.3</mn><mo>−</mo><mn>42.6</mn></mrow><mn>100</mn></mfrac></math> <math><mo form="infix" lspace="0">=</mo><mn>0.32</mn></math></td>
 <td class="w">The bonus from mixing and rebalancing, in percent. <a href="#q1">Question 1, step 7</a> proves this formula. Dividing by 100 turns squared percentages back into percent.</td>
 </tr>
 <tr class="odd">
 <td class="n">5</td>
-<td class="s"><math><mn>1.11</mn><mo>×</mo><mn>0.47</mn><mo>×</mo><mn>0.15</mn></math> <math><mo form="infix" lspace="0">=</mo><mn>0.08</mn></math></td>
-<td class="w">The tax on gains, in percent of the portfolio a year. In the average future and year, the computer sells 1.11% of the portfolio in stocks to get back to target, and 47% of that is taxed as gain.</td>
+<td class="s"><math><mn>1.14</mn><mo>×</mo><mn>0.47</mn><mo>×</mo><mn>0.15</mn></math> <math><mo form="infix" lspace="0">=</mo><mn>0.08</mn></math></td>
+<td class="w">The tax on gains, in percent of the portfolio a year. In the average future and year, the computer sells 1.14% of the portfolio in stocks to get back to target, and 47% of that is taxed as gain.</td>
 </tr>
 <tr class="even">
 <td class="n">6</td>
-<td class="s"><math><mn>3.05</mn><mo>+</mo><mn>0.31</mn><mo>−</mo><mn>0.09</mn><mo>−</mo><mn>0.52</mn><mo>−</mo><mn>0.08</mn></math> <math><mo form="infix" lspace="0">=</mo><mn>2.67</mn></math></td>
+<td class="s"><math><mn>3.06</mn><mo>+</mo><mn>0.32</mn><mo>−</mo><mn>0.09</mn><mo>−</mo><mn>0.52</mn><mo>−</mo><mn>0.08</mn></math> <math><mo form="infix" lspace="0">=</mo><mn>2.69</mn></math></td>
 <td class="w">Subtract the funds' fees (0.09), the yearly tax on dividends and interest (0.52), and the tax on gains (0.08)</td>
 </tr>
 </tbody>
@@ -14530,13 +14559,13 @@ good
 </tr>
 <tr class="even">
 <td class="n">4</td>
-<td class="s"><math><mn>0.241</mn><mo>×</mo><mn>3.0</mn><mo>+</mo><mn>0.692</mn><mo>×</mo><mn>1.3</mn></math> <math><mo form="infix" lspace="0">+</mo><mn>0.066</mn><mo>×</mo><mn>1.3</mn></math> <math><mo form="infix" lspace="0">=</mo><mn>1.71</mn></math></td>
+<td class="s"><math><mn>0.252</mn><mo>×</mo><mn>3.0</mn><mo>+</mo><mn>0.678</mn><mo>×</mo><mn>1.3</mn></math> <math><mo form="infix" lspace="0">+</mo><mn>0.070</mn><mo>×</mo><mn>1.3</mn></math> <math><mo form="infix" lspace="0">=</mo><mn>1.73</mn></math></td>
 <td class="w">The weighted average of the book's three compound returns</td>
 </tr>
 <tr class="odd">
 <td class="n">5</td>
-<td class="s"><math><mn>1.71</mn><mo>+</mo><mn>0.31</mn><mo>−</mo><mn>0.09</mn><mo>−</mo><mn>0.39</mn><mo>−</mo><mn>0.07</mn></math> <math><mo form="infix" lspace="0">=</mo><mn>1.47</mn></math></td>
-<td class="w">Add the same bonus as before. Subtract the fees, the yearly tax and the tax on gains, which is a little less here than the 0.08 above. The <a href="#byhand">table at the start</a> rounds the result to 1.5%.</td>
+<td class="s"><math><mn>1.73</mn><mo>+</mo><mn>0.32</mn><mo>−</mo><mn>0.09</mn><mo>−</mo><mn>0.39</mn><mo>−</mo><mn>0.08</mn></math> <math><mo form="infix" lspace="0">=</mo><mn>1.49</mn></math></td>
+<td class="w">Add the same bonus as before. Subtract the fees, the yearly tax and the tax on gains, which is about 0.08 again. The <a href="#byhand">table at the start</a> rounds the result to 1.5%.</td>
 </tr>
 </tbody>
 </table></div>
@@ -14569,8 +14598,8 @@ good
 </tr>
 <tr class="even">
 <td class="n">4</td>
-<td class="s"><math><msqrt><mfrac><mrow><mn>0.976</mn><mo>×</mo><mn>0.024</mn></mrow><mrow><mn>20,000</mn></mrow></mfrac></msqrt></math> <math><mo form="infix" lspace="0">=</mo><mn>0.1</mn><mtext>%</mtext></math></td>
-<td class="w">The standard error of an average of 20,000 separate results (<a href="#tool2">tool 2</a>), for <math><mrow><mi>p</mi><mo>=</mo><mn>97.6</mn><mtext>%</mtext></mrow></math></td>
+<td class="s"><math><msqrt><mfrac><mrow><mn>0.975</mn><mo>×</mo><mn>0.025</mn></mrow><mrow><mn>20,000</mn></mrow></mfrac></msqrt></math> <math><mo form="infix" lspace="0">=</mo><mn>0.1</mn><mtext>%</mtext></math></td>
+<td class="w">The standard error of an average of 20,000 separate results (<a href="#tool2">tool 2</a>), for <math><mrow><mi>p</mi><mo>=</mo><mn>97.5</mn><mtext>%</mtext></mrow></math></td>
 </tr>
 </tbody>
 </table></div>
@@ -14613,6 +14642,35 @@ good
 </tr>
 </tbody>
 </table></div>
+<p><strong>From balances to your own money.</strong> The last column is again a share of the account balances. Converted as <a href="#byhand">above</a>, the maximum Sharpe ratio portfolio becomes:</p>
+<div class="tbl st"><table class="steps">
+
+<thead>
+<tr class="header">
+<th>#</th>
+<th>Step</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td class="n">1</td>
+<td class="s"><math><mrow><mfrac><mrow><mn>29</mn><mtext>%</mtext></mrow><mn>0.956</mn></mfrac><mo>=</mo><mn>30.33</mn><mtext>%</mtext></mrow></math></td>
+<td class="w">Stocks, all in the taxable account</td>
+</tr>
+<tr class="even">
+<td class="n">2</td>
+<td class="s"><math><mfrac><mrow><mn>100</mn><mtext>%</mtext><mo>−</mo><mn>29</mn><mtext>%</mtext><mo>−</mo><mn>20</mn><mtext>%</mtext></mrow><mn>0.956</mn></mfrac></math> <math><mo form="infix" lspace="0">=</mo><mn>53.35</mn><mtext>%</mtext></math></td>
+<td class="w">Bonds in the taxable account. Their interest is taxed every year.</td>
+</tr>
+<tr class="odd">
+<td class="n">3</td>
+<td class="s"><math><mfrac><mrow><mn>20</mn><mtext>%</mtext><mo>×</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>1</mn><mo>−</mo><mn>0.22</mn><mo form="postfix" stretchy="true">)</mo></mrow></mrow><mn>0.956</mn></mfrac></math> <math><mo form="infix" lspace="0">=</mo><mn>16.32</mn><mtext>%</mtext></math></td>
+<td class="w">Bonds in the IRA, after the tax you still owe on them. Their interest is not taxed each year.</td>
+</tr>
+</tbody>
+</table></div>
+<p>In the same way, stocks become 50.2% of the compromise portfolio and 81.6% of the boldest one.</p>
 <p><strong>One year by hand,</strong> for someone who started taking money out in January 1937:</p>
 <div class="tbl st"><table class="steps">
 
@@ -14631,22 +14689,22 @@ good
 </tr>
 <tr class="even">
 <td class="n">2</td>
-<td class="s"><math><mn>0.29</mn><mo>×</mo><mrow><mo form="prefix" stretchy="true">(</mo><mo>−</mo><mn>35.34</mn><mo form="postfix" stretchy="true">)</mo></mrow><mo>+</mo><mn>0.71</mn><mo>×</mo><mn>1.38</mn></math> <math><mo form="infix" lspace="0">=</mo><mo>−</mo><mn>9.27</mn></math></td>
+<td class="s"><math><mn>0.3033</mn><mo>×</mo><mrow><mo form="prefix" stretchy="true">(</mo><mo>−</mo><mn>35.34</mn><mo form="postfix" stretchy="true">)</mo></mrow></math> <math><mo form="infix" lspace="0">+</mo><mn>0.6967</mn><mo>×</mo><mn>1.38</mn></math> <math><mo form="infix" lspace="0">=</mo><mo>−</mo><mn>9.76</mn></math></td>
 <td class="w">In 1937 US stocks returned −35.34% and 10-year Treasuries 1.38%. The mix returned this, in percent.</td>
 </tr>
 <tr class="odd">
 <td class="n">3</td>
-<td class="s"><math><mn>0.29</mn><mo>×</mo><mn>4.15</mn><mo>×</mo><mn>0.15</mn></math> <math><mo form="infix" lspace="0">+</mo><mn>0.51</mn><mo>×</mo><mn>2.68</mn><mo>×</mo><mn>0.20</mn></math> <math><mo form="infix" lspace="0">=</mo><mn>0.45</mn></math></td>
-<td class="w">Tax on dividends and interest: 15% on the 4.15% dividend yield, and 20% on the 2.68% bond yield. The plan's IRA funds, 20% of the money, count as bonds and pay no tax here, so only 0.71 − 0.20 = 0.51 of the money is taxed as bonds.</td>
+<td class="s"><math><mn>0.3033</mn><mo>×</mo><mn>4.15</mn><mo>×</mo><mn>0.15</mn></math> <math><mo form="infix" lspace="0">+</mo><mn>0.5335</mn><mo>×</mo><mn>2.68</mn><mo>×</mo><mn>0.20</mn></math> <math><mo form="infix" lspace="0">=</mo><mn>0.47</mn></math></td>
+<td class="w">Tax on dividends and interest: 15% on the 4.15% dividend yield, and 20% on the 2.68% bond yield. The bonds in the IRA pay no tax here.</td>
 </tr>
 <tr class="even">
 <td class="n">4</td>
-<td class="s"><math><mo>−</mo><mn>9.27</mn><mo>−</mo><mn>0.45</mn><mo>−</mo><mn>0.09</mn></math> <math><mo form="infix" lspace="0">=</mo><mo>−</mo><mn>9.81</mn></math></td>
+<td class="s"><math><mo>−</mo><mn>9.76</mn><mo>−</mo><mn>0.47</mn><mo>−</mo><mn>0.09</mn></math> <math><mo form="infix" lspace="0">=</mo><mo>−</mo><mn>10.32</mn></math></td>
 <td class="w">Subtract tax and fees. All stocks were bought this January, so there is no gain to tax yet.</td>
 </tr>
 <tr class="odd">
 <td class="n">5</td>
-<td class="s"><math><mn>93.6</mn><mtext>%</mtext><mo>×</mo><mfrac><mn>0.9019</mn><mn>1.0286</mn></mfrac></math> <math><mo form="infix" lspace="0">=</mo><mn>82.1</mn><mtext>%</mtext></math></td>
+<td class="s"><math><mn>93.6</mn><mtext>%</mtext><mo>×</mo><mfrac><mn>0.8968</mn><mn>1.0286</mn></mfrac></math> <math><mo form="infix" lspace="0">=</mo><mn>81.6</mn><mtext>%</mtext></math></td>
 <td class="w">Apply the return, then divide by 1 plus inflation (2.86%), so that everything keeps its January 1937 buying power</td>
 </tr>
 </tbody>
@@ -14664,27 +14722,27 @@ good
 <tbody>
 <tr class="odd">
 <td class="n">1</td>
-<td class="s"><math><mn>15.83</mn><mtext>%</mtext><mo>×</mo><mfrac><mrow><mn>1</mn><mo>+</mo><mn>0.5256</mn><mo>−</mo><mn>0.0572</mn></mrow><mn>0.9926</mn></mfrac></math> <math><mo form="infix" lspace="0">=</mo><mn>23.42</mn><mtext>%</mtext></math></td>
-<td class="w">What the stocks are worth in January 1955. A year earlier you held 15.83% in stocks, 29% of the portfolio. In 1954 they returned 52.56%. 5.72 points of that were dividends, which were paid out in cash. Inflation was −0.74%.</td>
+<td class="s"><math><mn>16.71</mn><mtext>%</mtext><mo>×</mo><mfrac><mrow><mn>1</mn><mo>+</mo><mn>0.5256</mn><mo>−</mo><mn>0.0572</mn></mrow><mn>0.9926</mn></mfrac></math> <math><mo form="infix" lspace="0">=</mo><mn>24.72</mn><mtext>%</mtext></math></td>
+<td class="w">What the stocks are worth in January 1955. A year earlier you held 16.71% in stocks, 30.33% of the portfolio. In 1954 they returned 52.56%. 5.72 points of that were dividends, which were paid out in cash. Inflation was −0.74%.</td>
 </tr>
 <tr class="even">
 <td class="n">2</td>
-<td class="s"><math><mn>0.29</mn><mo>×</mo><mn>62.33</mn><mtext>%</mtext></math> <math><mo form="infix" lspace="0">=</mo><mn>18.08</mn><mtext>%</mtext></math></td>
-<td class="w">Their target: 29% of what the portfolio is worth after spending</td>
+<td class="s"><math><mn>0.3033</mn><mo>×</mo><mn>63.29</mn><mtext>%</mtext></math> <math><mo form="infix" lspace="0">=</mo><mn>19.20</mn><mtext>%</mtext></math></td>
+<td class="w">Their target: 30.33% of what the portfolio is worth after spending</td>
 </tr>
 <tr class="odd">
 <td class="n">3</td>
-<td class="s"><math><mn>23.42</mn><mtext>%</mtext><mo>−</mo><mn>18.08</mn><mtext>%</mtext></math> <math><mo form="infix" lspace="0">=</mo><mn>5.34</mn><mtext>%</mtext></math></td>
+<td class="s"><math><mn>24.72</mn><mtext>%</mtext><mo>−</mo><mn>19.20</mn><mtext>%</mtext></math> <math><mo form="infix" lspace="0">=</mo><mn>5.52</mn><mtext>%</mtext></math></td>
 <td class="w">Sell the difference, and buy bonds with it</td>
 </tr>
 <tr class="even">
 <td class="n">4</td>
-<td class="s"><math><mn>1</mn><mo>−</mo><mfrac><mrow><mn>9.21</mn><mtext>%</mtext></mrow><mrow><mn>23.42</mn><mtext>%</mtext></mrow></mfrac></math> <math><mo form="infix" lspace="0">=</mo><mn>60.7</mn><mtext>%</mtext></math></td>
-<td class="w">The part of each dollar sold that is gain. The computer keeps count of what the stocks cost on average, here 9.21% after inflation. That is far less than they are worth, because prices have risen since 1937.</td>
+<td class="s"><math><mn>1</mn><mo>−</mo><mfrac><mrow><mn>9.75</mn><mtext>%</mtext></mrow><mrow><mn>24.72</mn><mtext>%</mtext></mrow></mfrac></math> <math><mo form="infix" lspace="0">=</mo><mn>60.6</mn><mtext>%</mtext></math></td>
+<td class="w">The part of each dollar sold that is gain. The computer keeps count of what the stocks cost on average, here 9.75% after inflation. That is far less than they are worth, because prices have risen since 1937.</td>
 </tr>
 <tr class="odd">
 <td class="n">5</td>
-<td class="s"><math><mn>5.34</mn><mtext>%</mtext><mo>×</mo><mn>60.7</mn><mtext>%</mtext><mo>×</mo><mn>15</mn><mtext>%</mtext></math> <math><mo form="infix" lspace="0">=</mo><mn>0.49</mn><mtext>%</mtext></math></td>
+<td class="s"><math><mn>5.52</mn><mtext>%</mtext><mo>×</mo><mn>60.6</mn><mtext>%</mtext><mo>×</mo><mn>15</mn><mtext>%</mtext></math> <math><mo form="infix" lspace="0">=</mo><mn>0.50</mn><mtext>%</mtext></math></td>
 <td class="w">The tax. It is paid at the end of the year, so the table below shows it after the 0.37% inflation of 1955.</td>
 </tr>
 </tbody>
@@ -14715,118 +14773,118 @@ All 50 years from 1937
 <td class="nw" style="text-align: right;">95.6%</td>
 <td class="nw" style="text-align: right;">−35.3%</td>
 <td class="nw" style="text-align: right;">+1.4%</td>
-<td class="nw" style="text-align: right;">0.45%</td>
-<td class="nw" style="text-align: right;">−9.81%</td>
+<td class="nw" style="text-align: right;">0.47%</td>
+<td class="nw" style="text-align: right;">−10.32%</td>
 <td class="nw" style="text-align: right;">+2.9%</td>
 <td class="nw" style="text-align: right;">0.00%</td>
-<td class="nw" style="text-align: right;">82.1%</td>
+<td class="nw" style="text-align: right;">81.6%</td>
 </tr>
 <tr class="even">
 <td class="nw">1938</td>
-<td class="nw" style="text-align: right;">82.1%</td>
+<td class="nw" style="text-align: right;">81.6%</td>
 <td class="nw" style="text-align: right;">+29.3%</td>
 <td class="nw" style="text-align: right;">+4.2%</td>
-<td class="nw" style="text-align: right;">0.57%</td>
-<td class="nw" style="text-align: right;">+10.83%</td>
+<td class="nw" style="text-align: right;">0.59%</td>
+<td class="nw" style="text-align: right;">+11.14%</td>
 <td class="nw" style="text-align: right;">−2.8%</td>
 <td class="nw" style="text-align: right;">0.00%</td>
-<td class="nw" style="text-align: right;">91.3%</td>
+<td class="nw" style="text-align: right;">91.0%</td>
 </tr>
 <tr class="odd">
 <td class="nw">1939</td>
-<td class="nw" style="text-align: right;">91.3%</td>
+<td class="nw" style="text-align: right;">91.0%</td>
 <td class="nw" style="text-align: right;">−1.1%</td>
 <td class="nw" style="text-align: right;">+4.4%</td>
-<td class="nw" style="text-align: right;">0.42%</td>
-<td class="nw" style="text-align: right;">+2.31%</td>
+<td class="nw" style="text-align: right;">0.44%</td>
+<td class="nw" style="text-align: right;">+2.21%</td>
 <td class="nw" style="text-align: right;">+0.0%</td>
 <td class="nw" style="text-align: right;">0.00%</td>
-<td class="nw" style="text-align: right;">91.3%</td>
+<td class="nw" style="text-align: right;">91.0%</td>
 </tr>
 <tr class="even">
 <td class="nw">1940</td>
-<td class="nw" style="text-align: right;">91.3%</td>
+<td class="nw" style="text-align: right;">91.0%</td>
 <td class="nw" style="text-align: right;">−10.7%</td>
 <td class="nw" style="text-align: right;">+5.4%</td>
-<td class="nw" style="text-align: right;">0.45%</td>
-<td class="nw" style="text-align: right;">+0.20%</td>
+<td class="nw" style="text-align: right;">0.47%</td>
+<td class="nw" style="text-align: right;">−0.03%</td>
 <td class="nw" style="text-align: right;">+0.7%</td>
 <td class="nw" style="text-align: right;">0.00%</td>
-<td class="nw" style="text-align: right;">88.9%</td>
+<td class="nw" style="text-align: right;">88.3%</td>
 </tr>
 <tr class="odd">
 <td class="nw">1941</td>
-<td class="nw" style="text-align: right;">88.9%</td>
+<td class="nw" style="text-align: right;">88.3%</td>
 <td class="nw" style="text-align: right;">−12.8%</td>
 <td class="nw" style="text-align: right;">−2.0%</td>
-<td class="nw" style="text-align: right;">0.48%</td>
-<td class="nw" style="text-align: right;">−5.71%</td>
+<td class="nw" style="text-align: right;">0.50%</td>
+<td class="nw" style="text-align: right;">−5.87%</td>
 <td class="nw" style="text-align: right;">+9.9%</td>
 <td class="nw" style="text-align: right;">0.00%</td>
-<td class="nw" style="text-align: right;">74.5%</td>
+<td class="nw" style="text-align: right;">73.9%</td>
 </tr>
 <tr class="even">
 <td class="nw">1942</td>
-<td class="nw" style="text-align: right;">74.5%</td>
+<td class="nw" style="text-align: right;">73.9%</td>
 <td class="nw" style="text-align: right;">+19.2%</td>
 <td class="nw" style="text-align: right;">+2.3%</td>
-<td class="nw" style="text-align: right;">0.59%</td>
-<td class="nw" style="text-align: right;">+6.51%</td>
+<td class="nw" style="text-align: right;">0.62%</td>
+<td class="nw" style="text-align: right;">+6.70%</td>
 <td class="nw" style="text-align: right;">+9.0%</td>
 <td class="nw" style="text-align: right;">0.00%</td>
-<td class="nw" style="text-align: right;">70.8%</td>
+<td class="nw" style="text-align: right;">70.4%</td>
 </tr>
 <tr class="odd">
 <td class="nw">1943</td>
-<td class="nw" style="text-align: right;">70.8%</td>
+<td class="nw" style="text-align: right;">70.4%</td>
 <td class="nw" style="text-align: right;">+25.1%</td>
 <td class="nw" style="text-align: right;">+2.5%</td>
-<td class="nw" style="text-align: right;">0.51%</td>
-<td class="nw" style="text-align: right;">+8.44%</td>
+<td class="nw" style="text-align: right;">0.53%</td>
+<td class="nw" style="text-align: right;">+8.72%</td>
 <td class="nw" style="text-align: right;">+3.0%</td>
 <td class="nw" style="text-align: right;">0.00%</td>
-<td class="nw" style="text-align: right;">72.5%</td>
+<td class="nw" style="text-align: right;">72.2%</td>
 </tr>
 <tr class="even">
 <td class="nw">1944</td>
-<td class="nw" style="text-align: right;">72.5%</td>
+<td class="nw" style="text-align: right;">72.2%</td>
 <td class="nw" style="text-align: right;">+19.0%</td>
 <td class="nw" style="text-align: right;">+2.6%</td>
-<td class="nw" style="text-align: right;">0.48%</td>
-<td class="nw" style="text-align: right;">+6.78%</td>
+<td class="nw" style="text-align: right;">0.50%</td>
+<td class="nw" style="text-align: right;">+6.98%</td>
 <td class="nw" style="text-align: right;">+2.3%</td>
 <td class="nw" style="text-align: right;">0.00%</td>
-<td class="nw" style="text-align: right;">73.6%</td>
+<td class="nw" style="text-align: right;">73.4%</td>
 </tr>
 <tr class="odd">
 <td class="nw">1945</td>
-<td class="nw" style="text-align: right;">73.6%</td>
+<td class="nw" style="text-align: right;">73.4%</td>
 <td class="nw" style="text-align: right;">+35.8%</td>
 <td class="nw" style="text-align: right;">+3.8%</td>
-<td class="nw" style="text-align: right;">0.45%</td>
-<td class="nw" style="text-align: right;">+12.55%</td>
+<td class="nw" style="text-align: right;">0.47%</td>
+<td class="nw" style="text-align: right;">+12.96%</td>
 <td class="nw" style="text-align: right;">+2.2%</td>
 <td class="nw" style="text-align: right;">0.00%</td>
-<td class="nw" style="text-align: right;">78.8%</td>
+<td class="nw" style="text-align: right;">78.9%</td>
 </tr>
 <tr class="even">
 <td class="nw">1946</td>
-<td class="nw" style="text-align: right;">78.8%</td>
+<td class="nw" style="text-align: right;">78.9%</td>
 <td class="nw" style="text-align: right;">−8.4%</td>
 <td class="nw" style="text-align: right;">+3.1%</td>
-<td class="nw" style="text-align: right;">0.38%</td>
-<td class="nw" style="text-align: right;">−0.70%</td>
+<td class="nw" style="text-align: right;">0.40%</td>
+<td class="nw" style="text-align: right;">−0.87%</td>
 <td class="nw" style="text-align: right;">+18.1%</td>
 <td class="nw" style="text-align: right;">0.00%</td>
-<td class="nw" style="text-align: right;">64.6%</td>
+<td class="nw" style="text-align: right;">64.5%</td>
 </tr>
 <tr class="odd">
 <td class="nw">1947</td>
-<td class="nw" style="text-align: right;">64.6%</td>
+<td class="nw" style="text-align: right;">64.5%</td>
 <td class="nw" style="text-align: right;">+5.2%</td>
 <td class="nw" style="text-align: right;">+0.9%</td>
-<td class="nw" style="text-align: right;">0.43%</td>
-<td class="nw" style="text-align: right;">+1.64%</td>
+<td class="nw" style="text-align: right;">0.45%</td>
+<td class="nw" style="text-align: right;">+1.67%</td>
 <td class="nw" style="text-align: right;">+8.8%</td>
 <td class="nw" style="text-align: right;">0.00%</td>
 <td class="nw" style="text-align: right;">58.4%</td>
@@ -14836,8 +14894,8 @@ All 50 years from 1937
 <td class="nw" style="text-align: right;">58.4%</td>
 <td class="nw" style="text-align: right;">+5.7%</td>
 <td class="nw" style="text-align: right;">+2.0%</td>
-<td class="nw" style="text-align: right;">0.50%</td>
-<td class="nw" style="text-align: right;">+2.45%</td>
+<td class="nw" style="text-align: right;">0.52%</td>
+<td class="nw" style="text-align: right;">+2.48%</td>
 <td class="nw" style="text-align: right;">+3.0%</td>
 <td class="nw" style="text-align: right;">0.00%</td>
 <td class="nw" style="text-align: right;">56.1%</td>
@@ -14847,423 +14905,423 @@ All 50 years from 1937
 <td class="nw" style="text-align: right;">56.1%</td>
 <td class="nw" style="text-align: right;">+18.3%</td>
 <td class="nw" style="text-align: right;">+4.7%</td>
-<td class="nw" style="text-align: right;">0.50%</td>
-<td class="nw" style="text-align: right;">+8.03%</td>
+<td class="nw" style="text-align: right;">0.53%</td>
+<td class="nw" style="text-align: right;">+8.18%</td>
 <td class="nw" style="text-align: right;">−2.1%</td>
 <td class="nw" style="text-align: right;">0.00%</td>
-<td class="nw" style="text-align: right;">59.7%</td>
+<td class="nw" style="text-align: right;">59.8%</td>
 </tr>
 <tr class="even">
 <td class="nw">1950</td>
-<td class="nw" style="text-align: right;">59.7%</td>
+<td class="nw" style="text-align: right;">59.8%</td>
 <td class="nw" style="text-align: right;">+30.8%</td>
 <td class="nw" style="text-align: right;">+0.4%</td>
-<td class="nw" style="text-align: right;">0.53%</td>
-<td class="nw" style="text-align: right;">+8.62%</td>
+<td class="nw" style="text-align: right;">0.56%</td>
+<td class="nw" style="text-align: right;">+9.00%</td>
 <td class="nw" style="text-align: right;">+5.9%</td>
 <td class="nw" style="text-align: right;">0.00%</td>
-<td class="nw" style="text-align: right;">59.2%</td>
+<td class="nw" style="text-align: right;">59.5%</td>
 </tr>
 <tr class="odd">
 <td class="nw">1951</td>
-<td class="nw" style="text-align: right;">59.2%</td>
+<td class="nw" style="text-align: right;">59.5%</td>
 <td class="nw" style="text-align: right;">+23.7%</td>
 <td class="nw" style="text-align: right;">−0.3%</td>
-<td class="nw" style="text-align: right;">0.57%</td>
-<td class="nw" style="text-align: right;">+6.00%</td>
+<td class="nw" style="text-align: right;">0.59%</td>
+<td class="nw" style="text-align: right;">+6.29%</td>
 <td class="nw" style="text-align: right;">+6.0%</td>
 <td class="nw" style="text-align: right;">0.04%</td>
-<td class="nw" style="text-align: right;">57.1%</td>
+<td class="nw" style="text-align: right;">57.6%</td>
 </tr>
 <tr class="even">
 <td class="nw">1952</td>
-<td class="nw" style="text-align: right;">57.1%</td>
+<td class="nw" style="text-align: right;">57.6%</td>
 <td class="nw" style="text-align: right;">+18.2%</td>
 <td class="nw" style="text-align: right;">+2.3%</td>
-<td class="nw" style="text-align: right;">0.53%</td>
-<td class="nw" style="text-align: right;">+6.26%</td>
+<td class="nw" style="text-align: right;">0.55%</td>
+<td class="nw" style="text-align: right;">+6.44%</td>
 <td class="nw" style="text-align: right;">+0.8%</td>
 <td class="nw" style="text-align: right;">0.14%</td>
-<td class="nw" style="text-align: right;">58.0%</td>
+<td class="nw" style="text-align: right;">58.6%</td>
 </tr>
 <tr class="odd">
 <td class="nw">1953</td>
-<td class="nw" style="text-align: right;">58.0%</td>
+<td class="nw" style="text-align: right;">58.6%</td>
 <td class="nw" style="text-align: right;">−1.2%</td>
 <td class="nw" style="text-align: right;">+4.1%</td>
-<td class="nw" style="text-align: right;">0.52%</td>
-<td class="nw" style="text-align: right;">+1.98%</td>
+<td class="nw" style="text-align: right;">0.55%</td>
+<td class="nw" style="text-align: right;">+1.88%</td>
 <td class="nw" style="text-align: right;">+0.7%</td>
-<td class="nw" style="text-align: right;">0.11%</td>
-<td class="nw" style="text-align: right;">56.6%</td>
+<td class="nw" style="text-align: right;">0.12%</td>
+<td class="nw" style="text-align: right;">57.1%</td>
 </tr>
 <tr class="even">
 <td class="nw">1954</td>
-<td class="nw" style="text-align: right;">56.6%</td>
+<td class="nw" style="text-align: right;">57.1%</td>
 <td class="nw" style="text-align: right;">+52.6%</td>
 <td class="nw" style="text-align: right;">+3.3%</td>
-<td class="nw" style="text-align: right;">0.50%</td>
-<td class="nw" style="text-align: right;">+16.99%</td>
+<td class="nw" style="text-align: right;">0.52%</td>
+<td class="nw" style="text-align: right;">+17.62%</td>
 <td class="nw" style="text-align: right;">−0.7%</td>
 <td class="nw" style="text-align: right;">0.00%</td>
-<td class="nw" style="text-align: right;">64.3%</td>
+<td class="nw" style="text-align: right;">65.3%</td>
 </tr>
 <tr class="odd">
 <td class="nw">1955</td>
-<td class="nw" style="text-align: right;">64.3%</td>
+<td class="nw" style="text-align: right;">65.3%</td>
 <td class="nw" style="text-align: right;">+32.6%</td>
 <td class="nw" style="text-align: right;">−1.3%</td>
-<td class="nw" style="text-align: right;">0.46%</td>
-<td class="nw" style="text-align: right;">+7.96%</td>
-<td class="nw" style="text-align: right;">+0.4%</td>
 <td class="nw" style="text-align: right;">0.48%</td>
-<td class="nw" style="text-align: right;">66.6%</td>
+<td class="nw" style="text-align: right;">+8.39%</td>
+<td class="nw" style="text-align: right;">+0.4%</td>
+<td class="nw" style="text-align: right;">0.50%</td>
+<td class="nw" style="text-align: right;">67.8%</td>
 </tr>
 <tr class="even">
 <td class="nw">1956</td>
-<td class="nw" style="text-align: right;">66.6%</td>
+<td class="nw" style="text-align: right;">67.8%</td>
 <td class="nw" style="text-align: right;">+7.4%</td>
 <td class="nw" style="text-align: right;">−2.3%</td>
-<td class="nw" style="text-align: right;">0.46%</td>
-<td class="nw" style="text-align: right;">+0.01%</td>
+<td class="nw" style="text-align: right;">0.48%</td>
+<td class="nw" style="text-align: right;">+0.11%</td>
 <td class="nw" style="text-align: right;">+3.0%</td>
-<td class="nw" style="text-align: right;">0.44%</td>
-<td class="nw" style="text-align: right;">62.2%</td>
+<td class="nw" style="text-align: right;">0.46%</td>
+<td class="nw" style="text-align: right;">63.6%</td>
 </tr>
 <tr class="odd">
 <td class="nw">1957</td>
-<td class="nw" style="text-align: right;">62.2%</td>
+<td class="nw" style="text-align: right;">63.6%</td>
 <td class="nw" style="text-align: right;">−10.5%</td>
 <td class="nw" style="text-align: right;">+6.8%</td>
-<td class="nw" style="text-align: right;">0.52%</td>
-<td class="nw" style="text-align: right;">+1.18%</td>
+<td class="nw" style="text-align: right;">0.54%</td>
+<td class="nw" style="text-align: right;">+0.93%</td>
 <td class="nw" style="text-align: right;">+2.9%</td>
-<td class="nw" style="text-align: right;">0.14%</td>
-<td class="nw" style="text-align: right;">59.1%</td>
+<td class="nw" style="text-align: right;">0.15%</td>
+<td class="nw" style="text-align: right;">60.2%</td>
 </tr>
 <tr class="even">
 <td class="nw">1958</td>
-<td class="nw" style="text-align: right;">59.1%</td>
+<td class="nw" style="text-align: right;">60.2%</td>
 <td class="nw" style="text-align: right;">+43.7%</td>
 <td class="nw" style="text-align: right;">−2.1%</td>
-<td class="nw" style="text-align: right;">0.50%</td>
-<td class="nw" style="text-align: right;">+10.59%</td>
+<td class="nw" style="text-align: right;">0.53%</td>
+<td class="nw" style="text-align: right;">+11.18%</td>
 <td class="nw" style="text-align: right;">+1.8%</td>
 <td class="nw" style="text-align: right;">0.00%</td>
-<td class="nw" style="text-align: right;">62.1%</td>
+<td class="nw" style="text-align: right;">63.6%</td>
 </tr>
 <tr class="odd">
 <td class="nw">1959</td>
-<td class="nw" style="text-align: right;">62.1%</td>
+<td class="nw" style="text-align: right;">63.6%</td>
 <td class="nw" style="text-align: right;">+12.1%</td>
 <td class="nw" style="text-align: right;">−2.6%</td>
-<td class="nw" style="text-align: right;">0.55%</td>
-<td class="nw" style="text-align: right;">+0.98%</td>
+<td class="nw" style="text-align: right;">0.57%</td>
+<td class="nw" style="text-align: right;">+1.15%</td>
 <td class="nw" style="text-align: right;">+1.7%</td>
-<td class="nw" style="text-align: right;">0.54%</td>
-<td class="nw" style="text-align: right;">59.1%</td>
+<td class="nw" style="text-align: right;">0.56%</td>
+<td class="nw" style="text-align: right;">60.7%</td>
 </tr>
 <tr class="even">
 <td class="nw">1960</td>
-<td class="nw" style="text-align: right;">59.1%</td>
+<td class="nw" style="text-align: right;">60.7%</td>
 <td class="nw" style="text-align: right;">+0.3%</td>
 <td class="nw" style="text-align: right;">+11.6%</td>
-<td class="nw" style="text-align: right;">0.62%</td>
-<td class="nw" style="text-align: right;">+7.65%</td>
+<td class="nw" style="text-align: right;">0.65%</td>
+<td class="nw" style="text-align: right;">+7.47%</td>
 <td class="nw" style="text-align: right;">+1.4%</td>
-<td class="nw" style="text-align: right;">0.22%</td>
-<td class="nw" style="text-align: right;">60.4%</td>
+<td class="nw" style="text-align: right;">0.23%</td>
+<td class="nw" style="text-align: right;">62.0%</td>
 </tr>
 <tr class="odd">
 <td class="nw">1961</td>
-<td class="nw" style="text-align: right;">60.4%</td>
+<td class="nw" style="text-align: right;">62.0%</td>
 <td class="nw" style="text-align: right;">+26.6%</td>
 <td class="nw" style="text-align: right;">+2.1%</td>
-<td class="nw" style="text-align: right;">0.53%</td>
-<td class="nw" style="text-align: right;">+8.56%</td>
+<td class="nw" style="text-align: right;">0.56%</td>
+<td class="nw" style="text-align: right;">+8.87%</td>
 <td class="nw" style="text-align: right;">+0.7%</td>
 <td class="nw" style="text-align: right;">0.00%</td>
-<td class="nw" style="text-align: right;">63.0%</td>
+<td class="nw" style="text-align: right;">64.9%</td>
 </tr>
 <tr class="even">
 <td class="nw">1962</td>
-<td class="nw" style="text-align: right;">63.0%</td>
+<td class="nw" style="text-align: right;">64.9%</td>
 <td class="nw" style="text-align: right;">−8.8%</td>
 <td class="nw" style="text-align: right;">+5.7%</td>
-<td class="nw" style="text-align: right;">0.54%</td>
-<td class="nw" style="text-align: right;">+0.85%</td>
+<td class="nw" style="text-align: right;">0.57%</td>
+<td class="nw" style="text-align: right;">+0.63%</td>
 <td class="nw" style="text-align: right;">+1.3%</td>
-<td class="nw" style="text-align: right;">0.33%</td>
-<td class="nw" style="text-align: right;">60.4%</td>
+<td class="nw" style="text-align: right;">0.35%</td>
+<td class="nw" style="text-align: right;">62.1%</td>
 </tr>
 <tr class="odd">
 <td class="nw">1963</td>
-<td class="nw" style="text-align: right;">60.4%</td>
+<td class="nw" style="text-align: right;">62.1%</td>
 <td class="nw" style="text-align: right;">+22.6%</td>
 <td class="nw" style="text-align: right;">+1.7%</td>
-<td class="nw" style="text-align: right;">0.53%</td>
-<td class="nw" style="text-align: right;">+7.13%</td>
+<td class="nw" style="text-align: right;">0.56%</td>
+<td class="nw" style="text-align: right;">+7.38%</td>
 <td class="nw" style="text-align: right;">+1.6%</td>
 <td class="nw" style="text-align: right;">0.00%</td>
-<td class="nw" style="text-align: right;">61.5%</td>
+<td class="nw" style="text-align: right;">63.5%</td>
 </tr>
 <tr class="even">
 <td class="nw">1964</td>
-<td class="nw" style="text-align: right;">61.5%</td>
+<td class="nw" style="text-align: right;">63.5%</td>
 <td class="nw" style="text-align: right;">+16.4%</td>
 <td class="nw" style="text-align: right;">+3.7%</td>
-<td class="nw" style="text-align: right;">0.56%</td>
-<td class="nw" style="text-align: right;">+6.76%</td>
+<td class="nw" style="text-align: right;">0.58%</td>
+<td class="nw" style="text-align: right;">+6.91%</td>
 <td class="nw" style="text-align: right;">+1.0%</td>
-<td class="nw" style="text-align: right;">0.27%</td>
-<td class="nw" style="text-align: right;">62.6%</td>
+<td class="nw" style="text-align: right;">0.28%</td>
+<td class="nw" style="text-align: right;">64.8%</td>
 </tr>
 <tr class="odd">
 <td class="nw">1965</td>
-<td class="nw" style="text-align: right;">62.6%</td>
+<td class="nw" style="text-align: right;">64.8%</td>
 <td class="nw" style="text-align: right;">+12.4%</td>
 <td class="nw" style="text-align: right;">+0.7%</td>
-<td class="nw" style="text-align: right;">0.55%</td>
-<td class="nw" style="text-align: right;">+3.46%</td>
+<td class="nw" style="text-align: right;">0.58%</td>
+<td class="nw" style="text-align: right;">+3.59%</td>
 <td class="nw" style="text-align: right;">+1.9%</td>
-<td class="nw" style="text-align: right;">0.19%</td>
-<td class="nw" style="text-align: right;">61.4%</td>
+<td class="nw" style="text-align: right;">0.20%</td>
+<td class="nw" style="text-align: right;">63.7%</td>
 </tr>
 <tr class="even">
 <td class="nw">1966</td>
-<td class="nw" style="text-align: right;">61.4%</td>
+<td class="nw" style="text-align: right;">63.7%</td>
 <td class="nw" style="text-align: right;">−10.0%</td>
 <td class="nw" style="text-align: right;">+2.9%</td>
-<td class="nw" style="text-align: right;">0.60%</td>
-<td class="nw" style="text-align: right;">−1.51%</td>
+<td class="nw" style="text-align: right;">0.63%</td>
+<td class="nw" style="text-align: right;">−1.71%</td>
 <td class="nw" style="text-align: right;">+3.5%</td>
-<td class="nw" style="text-align: right;">0.18%</td>
-<td class="nw" style="text-align: right;">56.3%</td>
+<td class="nw" style="text-align: right;">0.19%</td>
+<td class="nw" style="text-align: right;">58.4%</td>
 </tr>
 <tr class="odd">
 <td class="nw">1967</td>
-<td class="nw" style="text-align: right;">56.3%</td>
+<td class="nw" style="text-align: right;">58.4%</td>
 <td class="nw" style="text-align: right;">+23.8%</td>
 <td class="nw" style="text-align: right;">−1.6%</td>
-<td class="nw" style="text-align: right;">0.62%</td>
-<td class="nw" style="text-align: right;">+5.08%</td>
+<td class="nw" style="text-align: right;">0.64%</td>
+<td class="nw" style="text-align: right;">+5.39%</td>
 <td class="nw" style="text-align: right;">+3.0%</td>
 <td class="nw" style="text-align: right;">0.00%</td>
-<td class="nw" style="text-align: right;">55.4%</td>
+<td class="nw" style="text-align: right;">57.7%</td>
 </tr>
 <tr class="even">
 <td class="nw">1968</td>
-<td class="nw" style="text-align: right;">55.4%</td>
+<td class="nw" style="text-align: right;">57.7%</td>
 <td class="nw" style="text-align: right;">+10.8%</td>
 <td class="nw" style="text-align: right;">+3.3%</td>
-<td class="nw" style="text-align: right;">0.70%</td>
-<td class="nw" style="text-align: right;">+4.67%</td>
+<td class="nw" style="text-align: right;">0.73%</td>
+<td class="nw" style="text-align: right;">+4.74%</td>
 <td class="nw" style="text-align: right;">+4.7%</td>
-<td class="nw" style="text-align: right;">0.30%</td>
-<td class="nw" style="text-align: right;">53.1%</td>
+<td class="nw" style="text-align: right;">0.32%</td>
+<td class="nw" style="text-align: right;">55.4%</td>
 </tr>
 <tr class="odd">
 <td class="nw">1969</td>
-<td class="nw" style="text-align: right;">53.1%</td>
+<td class="nw" style="text-align: right;">55.4%</td>
 <td class="nw" style="text-align: right;">−8.2%</td>
 <td class="nw" style="text-align: right;">−5.0%</td>
-<td class="nw" style="text-align: right;">0.75%</td>
-<td class="nw" style="text-align: right;">−6.79%</td>
+<td class="nw" style="text-align: right;">0.78%</td>
+<td class="nw" style="text-align: right;">−6.86%</td>
 <td class="nw" style="text-align: right;">+6.2%</td>
 <td class="nw" style="text-align: right;">0.12%</td>
-<td class="nw" style="text-align: right;">44.7%</td>
+<td class="nw" style="text-align: right;">46.7%</td>
 </tr>
 <tr class="even">
 <td class="nw">1970</td>
-<td class="nw" style="text-align: right;">44.7%</td>
+<td class="nw" style="text-align: right;">46.7%</td>
 <td class="nw" style="text-align: right;">+3.6%</td>
 <td class="nw" style="text-align: right;">+16.8%</td>
-<td class="nw" style="text-align: right;">0.95%</td>
-<td class="nw" style="text-align: right;">+11.89%</td>
+<td class="nw" style="text-align: right;">0.99%</td>
+<td class="nw" style="text-align: right;">+11.67%</td>
 <td class="nw" style="text-align: right;">+5.6%</td>
 <td class="nw" style="text-align: right;">0.00%</td>
-<td class="nw" style="text-align: right;">45.3%</td>
+<td class="nw" style="text-align: right;">47.3%</td>
 </tr>
 <tr class="odd">
 <td class="nw">1971</td>
-<td class="nw" style="text-align: right;">45.3%</td>
+<td class="nw" style="text-align: right;">47.3%</td>
 <td class="nw" style="text-align: right;">+14.2%</td>
 <td class="nw" style="text-align: right;">+9.8%</td>
-<td class="nw" style="text-align: right;">0.78%</td>
-<td class="nw" style="text-align: right;">+10.20%</td>
+<td class="nw" style="text-align: right;">0.82%</td>
+<td class="nw" style="text-align: right;">+10.22%</td>
 <td class="nw" style="text-align: right;">+3.3%</td>
 <td class="nw" style="text-align: right;">0.00%</td>
-<td class="nw" style="text-align: right;">46.2%</td>
+<td class="nw" style="text-align: right;">48.3%</td>
 </tr>
 <tr class="even">
 <td class="nw">1972</td>
-<td class="nw" style="text-align: right;">46.2%</td>
+<td class="nw" style="text-align: right;">48.3%</td>
 <td class="nw" style="text-align: right;">+18.8%</td>
 <td class="nw" style="text-align: right;">+2.8%</td>
-<td class="nw" style="text-align: right;">0.74%</td>
-<td class="nw" style="text-align: right;">+6.61%</td>
+<td class="nw" style="text-align: right;">0.77%</td>
+<td class="nw" style="text-align: right;">+6.79%</td>
 <td class="nw" style="text-align: right;">+3.4%</td>
 <td class="nw" style="text-align: right;">0.07%</td>
-<td class="nw" style="text-align: right;">45.5%</td>
+<td class="nw" style="text-align: right;">47.8%</td>
 </tr>
 <tr class="odd">
 <td class="nw">1973</td>
-<td class="nw" style="text-align: right;">45.5%</td>
+<td class="nw" style="text-align: right;">47.8%</td>
 <td class="nw" style="text-align: right;">−14.3%</td>
 <td class="nw" style="text-align: right;">+3.7%</td>
-<td class="nw" style="text-align: right;">0.77%</td>
-<td class="nw" style="text-align: right;">−2.42%</td>
+<td class="nw" style="text-align: right;">0.81%</td>
+<td class="nw" style="text-align: right;">−2.69%</td>
 <td class="nw" style="text-align: right;">+8.7%</td>
-<td class="nw" style="text-align: right;">0.18%</td>
-<td class="nw" style="text-align: right;">38.9%</td>
+<td class="nw" style="text-align: right;">0.19%</td>
+<td class="nw" style="text-align: right;">40.8%</td>
 </tr>
 <tr class="even">
 <td class="nw">1974</td>
-<td class="nw" style="text-align: right;">38.9%</td>
+<td class="nw" style="text-align: right;">40.8%</td>
 <td class="nw" style="text-align: right;">−25.9%</td>
 <td class="nw" style="text-align: right;">+2.0%</td>
-<td class="nw" style="text-align: right;">0.87%</td>
-<td class="nw" style="text-align: right;">−7.06%</td>
+<td class="nw" style="text-align: right;">0.91%</td>
+<td class="nw" style="text-align: right;">−7.47%</td>
 <td class="nw" style="text-align: right;">+12.3%</td>
 <td class="nw" style="text-align: right;">0.00%</td>
-<td class="nw" style="text-align: right;">30.5%</td>
+<td class="nw" style="text-align: right;">31.9%</td>
 </tr>
 <tr class="odd">
 <td class="nw">1975</td>
-<td class="nw" style="text-align: right;">30.5%</td>
+<td class="nw" style="text-align: right;">31.9%</td>
 <td class="nw" style="text-align: right;">+37.0%</td>
 <td class="nw" style="text-align: right;">+3.6%</td>
-<td class="nw" style="text-align: right;">0.98%</td>
-<td class="nw" style="text-align: right;">+12.22%</td>
+<td class="nw" style="text-align: right;">1.03%</td>
+<td class="nw" style="text-align: right;">+12.62%</td>
 <td class="nw" style="text-align: right;">+6.9%</td>
 <td class="nw" style="text-align: right;">0.00%</td>
-<td class="nw" style="text-align: right;">29.9%</td>
+<td class="nw" style="text-align: right;">31.5%</td>
 </tr>
 <tr class="even">
 <td class="nw">1976</td>
-<td class="nw" style="text-align: right;">29.9%</td>
+<td class="nw" style="text-align: right;">31.5%</td>
 <td class="nw" style="text-align: right;">+23.8%</td>
 <td class="nw" style="text-align: right;">+16.0%</td>
-<td class="nw" style="text-align: right;">0.95%</td>
-<td class="nw" style="text-align: right;">+17.22%</td>
+<td class="nw" style="text-align: right;">1.00%</td>
+<td class="nw" style="text-align: right;">+17.28%</td>
 <td class="nw" style="text-align: right;">+4.9%</td>
-<td class="nw" style="text-align: right;">0.16%</td>
-<td class="nw" style="text-align: right;">31.0%</td>
+<td class="nw" style="text-align: right;">0.17%</td>
+<td class="nw" style="text-align: right;">32.9%</td>
 </tr>
 <tr class="odd">
 <td class="nw">1977</td>
-<td class="nw" style="text-align: right;">31.0%</td>
+<td class="nw" style="text-align: right;">32.9%</td>
 <td class="nw" style="text-align: right;">−7.0%</td>
 <td class="nw" style="text-align: right;">+1.3%</td>
-<td class="nw" style="text-align: right;">0.91%</td>
-<td class="nw" style="text-align: right;">−2.11%</td>
+<td class="nw" style="text-align: right;">0.95%</td>
+<td class="nw" style="text-align: right;">−2.26%</td>
 <td class="nw" style="text-align: right;">+6.7%</td>
-<td class="nw" style="text-align: right;">0.07%</td>
-<td class="nw" style="text-align: right;">26.6%</td>
+<td class="nw" style="text-align: right;">0.08%</td>
+<td class="nw" style="text-align: right;">28.2%</td>
 </tr>
 <tr class="even">
 <td class="nw">1978</td>
-<td class="nw" style="text-align: right;">26.6%</td>
+<td class="nw" style="text-align: right;">28.2%</td>
 <td class="nw" style="text-align: right;">+6.5%</td>
 <td class="nw" style="text-align: right;">−0.8%</td>
-<td class="nw" style="text-align: right;">1.04%</td>
-<td class="nw" style="text-align: right;">+0.21%</td>
+<td class="nw" style="text-align: right;">1.09%</td>
+<td class="nw" style="text-align: right;">+0.26%</td>
 <td class="nw" style="text-align: right;">+9.0%</td>
 <td class="nw" style="text-align: right;">0.00%</td>
-<td class="nw" style="text-align: right;">22.6%</td>
+<td class="nw" style="text-align: right;">24.1%</td>
 </tr>
 <tr class="odd">
 <td class="nw">1979</td>
-<td class="nw" style="text-align: right;">22.6%</td>
+<td class="nw" style="text-align: right;">24.1%</td>
 <td class="nw" style="text-align: right;">+18.5%</td>
 <td class="nw" style="text-align: right;">+0.7%</td>
-<td class="nw" style="text-align: right;">1.15%</td>
-<td class="nw" style="text-align: right;">+4.61%</td>
+<td class="nw" style="text-align: right;">1.20%</td>
+<td class="nw" style="text-align: right;">+4.79%</td>
 <td class="nw" style="text-align: right;">+13.3%</td>
 <td class="nw" style="text-align: right;">0.05%</td>
-<td class="nw" style="text-align: right;">19.0%</td>
+<td class="nw" style="text-align: right;">20.4%</td>
 </tr>
 <tr class="even">
 <td class="nw">1980</td>
-<td class="nw" style="text-align: right;">19.0%</td>
+<td class="nw" style="text-align: right;">20.4%</td>
 <td class="nw" style="text-align: right;">+31.7%</td>
 <td class="nw" style="text-align: right;">−3.0%</td>
-<td class="nw" style="text-align: right;">1.33%</td>
-<td class="nw" style="text-align: right;">+5.67%</td>
+<td class="nw" style="text-align: right;">1.39%</td>
+<td class="nw" style="text-align: right;">+6.07%</td>
 <td class="nw" style="text-align: right;">+12.5%</td>
-<td class="nw" style="text-align: right;">0.08%</td>
-<td class="nw" style="text-align: right;">15.8%</td>
+<td class="nw" style="text-align: right;">0.09%</td>
+<td class="nw" style="text-align: right;">17.2%</td>
 </tr>
 <tr class="odd">
 <td class="nw">1981</td>
-<td class="nw" style="text-align: right;">15.8%</td>
+<td class="nw" style="text-align: right;">17.2%</td>
 <td class="nw" style="text-align: right;">−4.7%</td>
 <td class="nw" style="text-align: right;">+8.2%</td>
-<td class="nw" style="text-align: right;">1.48%</td>
-<td class="nw" style="text-align: right;">+2.88%</td>
+<td class="nw" style="text-align: right;">1.55%</td>
+<td class="nw" style="text-align: right;">+2.64%</td>
 <td class="nw" style="text-align: right;">+8.9%</td>
-<td class="nw" style="text-align: right;">0.14%</td>
-<td class="nw" style="text-align: right;">12.9%</td>
+<td class="nw" style="text-align: right;">0.16%</td>
+<td class="nw" style="text-align: right;">14.2%</td>
 </tr>
 <tr class="even">
 <td class="nw">1982</td>
-<td class="nw" style="text-align: right;">12.9%</td>
+<td class="nw" style="text-align: right;">14.2%</td>
 <td class="nw" style="text-align: right;">+20.4%</td>
 <td class="nw" style="text-align: right;">+32.8%</td>
-<td class="nw" style="text-align: right;">1.74%</td>
-<td class="nw" style="text-align: right;">+27.39%</td>
+<td class="nw" style="text-align: right;">1.82%</td>
+<td class="nw" style="text-align: right;">+27.15%</td>
 <td class="nw" style="text-align: right;">+3.8%</td>
-<td class="nw" style="text-align: right;">0.02%</td>
-<td class="nw" style="text-align: right;">13.4%</td>
+<td class="nw" style="text-align: right;">0.01%</td>
+<td class="nw" style="text-align: right;">14.9%</td>
 </tr>
 <tr class="odd">
 <td class="nw">1983</td>
-<td class="nw" style="text-align: right;">13.4%</td>
+<td class="nw" style="text-align: right;">14.9%</td>
 <td class="nw" style="text-align: right;">+22.3%</td>
 <td class="nw" style="text-align: right;">+3.2%</td>
-<td class="nw" style="text-align: right;">1.27%</td>
-<td class="nw" style="text-align: right;">+7.39%</td>
+<td class="nw" style="text-align: right;">1.33%</td>
+<td class="nw" style="text-align: right;">+7.58%</td>
 <td class="nw" style="text-align: right;">+3.8%</td>
 <td class="nw" style="text-align: right;">0.02%</td>
-<td class="nw" style="text-align: right;">11.8%</td>
+<td class="nw" style="text-align: right;">13.4%</td>
 </tr>
 <tr class="even">
 <td class="nw">1984</td>
-<td class="nw" style="text-align: right;">11.8%</td>
+<td class="nw" style="text-align: right;">13.4%</td>
 <td class="nw" style="text-align: right;">+6.1%</td>
 <td class="nw" style="text-align: right;">+13.7%</td>
-<td class="nw" style="text-align: right;">1.38%</td>
-<td class="nw" style="text-align: right;">+10.07%</td>
+<td class="nw" style="text-align: right;">1.44%</td>
+<td class="nw" style="text-align: right;">+9.90%</td>
 <td class="nw" style="text-align: right;">+3.9%</td>
-<td class="nw" style="text-align: right;">0.10%</td>
-<td class="nw" style="text-align: right;">10.2%</td>
+<td class="nw" style="text-align: right;">0.11%</td>
+<td class="nw" style="text-align: right;">11.9%</td>
 </tr>
 <tr class="odd">
 <td class="nw">1985</td>
-<td class="nw" style="text-align: right;">10.2%</td>
+<td class="nw" style="text-align: right;">11.9%</td>
 <td class="nw" style="text-align: right;">+31.2%</td>
 <td class="nw" style="text-align: right;">+25.7%</td>
-<td class="nw" style="text-align: right;">1.35%</td>
-<td class="nw" style="text-align: right;">+25.87%</td>
+<td class="nw" style="text-align: right;">1.42%</td>
+<td class="nw" style="text-align: right;">+25.88%</td>
 <td class="nw" style="text-align: right;">+3.8%</td>
 <td class="nw" style="text-align: right;">0.04%</td>
-<td class="nw" style="text-align: right;">10.0%</td>
+<td class="nw" style="text-align: right;">12.0%</td>
 </tr>
 <tr class="even">
 <td class="nw">1986</td>
-<td class="nw" style="text-align: right;">10.0%</td>
+<td class="nw" style="text-align: right;">12.0%</td>
 <td class="nw" style="text-align: right;">+18.5%</td>
 <td class="nw" style="text-align: right;">+24.3%</td>
-<td class="nw" style="text-align: right;">1.10%</td>
-<td class="nw" style="text-align: right;">+21.41%</td>
+<td class="nw" style="text-align: right;">1.15%</td>
+<td class="nw" style="text-align: right;">+21.28%</td>
 <td class="nw" style="text-align: right;">+1.1%</td>
-<td class="nw" style="text-align: right;">0.07%</td>
-<td class="nw" style="text-align: right;">9.5%</td>
+<td class="nw" style="text-align: right;">0.08%</td>
+<td class="nw" style="text-align: right;">11.9%</td>
 </tr>
 </tbody>
 </table></div>
 </details>
-<p>The tax on gains adds up to 4.5% of the starting portfolio over these 50 years. At the end 9.5% of the starting portfolio is left. Both figures are after inflation. The results for all 49 starting years:</p>
+<p>The tax on gains adds up to 4.7% of the starting portfolio over these 50 years. At the end 12% of the starting portfolio is left. Both figures are after inflation. The results for all 49 starting years:</p>
 <div class="tbl"><table>
 
 <thead>
@@ -15278,26 +15336,27 @@ All 50 years from 1937
 <tr class="odd">
 <td><strong>Maximum Sharpe ratio</strong></td>
 <td style="text-align: right;">0 of 49</td>
-<td style="text-align: right;">1937: 9.5%</td>
-<td class="nw" style="text-align: right;">2.11%</td>
+<td style="text-align: right;">1937: 12%</td>
+<td class="nw" style="text-align: right;">2.14%</td>
 </tr>
 <tr class="even">
 <td>Compromise</td>
 <td style="text-align: right;">0 of 49</td>
-<td style="text-align: right;">1937: 78%</td>
-<td class="nw" style="text-align: right;">2.60%</td>
+<td style="text-align: right;">1937: 86%</td>
+<td class="nw" style="text-align: right;">2.61%</td>
 </tr>
 <tr class="odd">
 <td>Maximum geometric mean</td>
 <td style="text-align: right;">0 of 49</td>
-<td style="text-align: right;">1929: 181%</td>
-<td class="nw" style="text-align: right;">2.93%</td>
+<td style="text-align: right;">1929: 183%</td>
+<td class="nw" style="text-align: right;">2.94%</td>
 </tr>
 </tbody>
 </table></div>
 <p><em>The last column was found by trial: I raised the spending until one of the 49 periods ran out of money. The periods overlap heavily, so they hold less evidence than the number suggests.</em></p>
-<p><strong>Why a tax of 20% on bond interest?</strong> It's a round figure. It's a little below the 22% used elsewhere on this page, because the first part of everyone's income is taxed at lower rates. The choice matters little. With 12% instead, the 2.11% in the table would be 2.18%, and with 25% it would be 2.07%.</p>
-<p><strong>This is the most important caution on this page.</strong> At 2% nothing ever failed. But the maximum Sharpe ratio portfolio had the thinnest margin. The worst starting year, 1937, left only 9.5% of the starting portfolio, and it runs out if you spend more than 2.11% a year.</p>
+<p><strong>Why a tax of 20% on bond interest?</strong> It's a round figure. It's a little below the 22% used elsewhere on this page, because the first part of everyone's income is taxed at lower rates. The choice matters little. With 12% instead, the 2.14% in the table would be 2.21%, and with 25% it would be 2.09%.</p>
+<p><strong>What if you aim for 29% of your own money instead?</strong> Then you hold slightly fewer stocks, and 2.10% takes the place of the 2.14%.</p>
+<p><strong>This is the most important caution on this page.</strong> At 2% nothing ever failed. But the maximum Sharpe ratio portfolio had the thinnest margin. The worst starting year, 1937, left only 12% of the starting portfolio, and it runs out if you spend more than 2.14% a year.</p>
 <p><strong>Why 1937?</strong> The danger for a bond-heavy portfolio isn't a crash. It's <strong>decades of inflation with low bond yields</strong>, as in the 1940s and again in the 1970s. Prices rose while the bonds' payments didn't. From 1940 to 1951, prices rose 5.5% a year and Treasuries returned only 2.1%. Over those 12 years, each dollar in bonds lost about a third of what it could buy:</p>
 <div class="eq"><math display="block"><mrow><mn>1</mn><mo>−</mo><msup><mrow><mo form="prefix" stretchy="true">(</mo><mfrac><mn>1.021</mn><mn>1.055</mn></mfrac><mo form="postfix" stretchy="true">)</mo></mrow><mn>12</mn></msup><mo>=</mo><mn>32.5</mn><mtext>%</mtext></mrow></math></div>
 <p>By the end of 1950 the portfolio of 1937 was down to 59% of its starting size.</p>
@@ -15315,19 +15374,19 @@ All 50 years from 1937
 <tbody>
 <tr class="odd">
 <td>Test 2, history</td>
-<td style="text-align: right;">48% − 29% = 19%</td>
+<td style="text-align: right;">50% − 30% = 20%</td>
 <td class="nw" style="text-align: right;">5.3%</td>
-<td style="text-align: right;">0.19 × 5.3% = 1.0%</td>
+<td style="text-align: right;">0.20 × 5.3% = 1.1%</td>
 </tr>
 <tr class="even">
 <td>Test 1, today's yields</td>
-<td style="text-align: right;">38% − 24% = 14%</td>
+<td style="text-align: right;">40% − 25% = 15%</td>
 <td class="nw" style="text-align: right;">0.9%</td>
-<td style="text-align: right;">0.14 × 0.9% = 0.1%</td>
+<td style="text-align: right;">0.15 × 0.9% = 0.1%</td>
 </tr>
 </tbody>
 </table></div>
-<p>More stocks also mean larger swings. In history the extra 1.0% a year more than made up for them. In Test 1 the extra 0.1% doesn't, so the compromise lasts slightly less often: 96% of the time against 98%. If the future looks like the past, the compromise portfolio is safer even at 2%. If it looks like today's yields, the maximum Sharpe ratio portfolio is.</p>
+<p>More stocks also mean larger swings. In history the extra 1.1% a year more than made up for them. In Test 1 the extra 0.1% doesn't, so the compromise lasts slightly less often: 96% of the time against 98%. If the future looks like the past, the compromise portfolio is safer even at 2%. If it looks like today's yields, the maximum Sharpe ratio portfolio is.</p>
 <p><strong>Three reasons to be less worried than the table suggests:</strong></p>
 <ol type="1">
 <li>Bonds start from much better yields today. In 1937 the 10-year Treasury paid about 2.7%. It now pays 5.02%.</li>
@@ -15338,7 +15397,7 @@ All 50 years from 1937
 <h2 id="verdict">What I'd do with this</h2>
 <ul>
 <li><strong>At spending of 2% a year,</strong> the maximum Sharpe ratio portfolio is a sound choice. It survived every 50-year stretch of US history. It also lasted in 98% of the imagined futures at today's yields and 84% at the book's returns.</li>
-<li><strong>There is little room above that.</strong> At 2.1% it only just survives the start in 1937. In the imagined futures it lasts 97% of the time at today's yields, and 80% at the book's returns.</li>
+<li><strong>There is little room above that.</strong> At 2.1% it only just survives the start in 1937. In the imagined futures it lasts 96% of the time at today's yields, and 80% at the book's returns.</li>
 <li><strong>If your spending may rise above that,</strong> or leaving money to others matters a lot, use the <em>compromise</em> portfolio instead: about 38% / 54% / 8% in stocks, bonds and alternatives. History never broke it below 2.6% a year. Even the boldest of the three failed above about 2.9%. The price is bigger falls. Since 2019 the compromise's worst was −19.5%, against −17.0% for this plan.</li>
 <li><strong>Decide now, not after a crash.</strong> Moving to more stocks later, when they feel safe, is the mistake described in <a href="#t45">takeaway 45</a>.</li>
 </ul>
@@ -15744,7 +15803,7 @@ All 50 years from 1937
 <h2 id="sources">Sources</h2>
 <p><strong>The book.</strong> Robert Carver, <em>Smart Portfolios: A practical guide to building and maintaining intelligent investment portfolios</em>, Harriman House, 2017.</p>
 <p><strong>Yields.</strong> <a href="https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&amp;field_tdr_date_value=2026" rel="noopener" target="_blank">Treasury yield curve</a> and <a href="https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_real_yield_curve&amp;field_tdr_date_value=2026" rel="noopener" target="_blank">inflation-protected yields</a>, US Treasury. <a href="https://live.euronext.com/en/financial-news/global-central-banks-enter-2027-different-hike-speeds" rel="noopener" target="_blank">ECB and Bank of Japan rates</a>, Euronext. <a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html" rel="noopener" target="_blank">Euro exchange rates since 1999</a>, European Central Bank (for the test of currency hedging).</p>
-<p><strong>Tax.</strong> <a href="https://www.irs.gov/pub/irs-drop/rp-26-35.pdf" rel="noopener" target="_blank">Revenue Procedure 2026-35</a> (the 2027 standard deduction and the limits of the 0% capital gains bracket) · <a href="https://www.irs.gov/publications/p550" rel="noopener" target="_blank">Publication 550</a> (reinvested dividends, wash sales) and <a href="https://www.irs.gov/pub/irs-drop/rr-08-05.pdf" rel="noopener" target="_blank">Revenue Ruling 2008-5</a> (wash sales and IRAs) · <a href="https://www.irs.gov/taxtopics/tc557" rel="noopener" target="_blank">Topic 557</a> and <a href="https://www.irs.gov/taxtopics/tc558" rel="noopener" target="_blank">Topic 558</a> (withdrawals before 59½), with the IRS pages on <a href="https://www.irs.gov/retirement-plans/substantially-equal-periodic-payments" rel="noopener" target="_blank">payments over your life expectancy</a> and on <a href="https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-exceptions-to-tax-on-early-distributions" rel="noopener" target="_blank">all the exceptions</a> · <a href="https://www.irs.gov/publications/p590b" rel="noopener" target="_blank">Publication 590-B</a> (withdrawals from a Roth) · <a href="https://www.irs.gov/retirement-plans/plan-participant-employee/rollovers-of-retirement-plan-and-ira-distributions" rel="noopener" target="_blank">Rollovers</a> · <a href="https://www.irs.gov/taxtopics/tc409" rel="noopener" target="_blank">Topic 409</a> (28% rate on collectibles) · <a href="https://www.irs.gov/taxtopics/tc559" rel="noopener" target="_blank">Topic 559</a> (the extra 3.8%) · <a href="https://www.irs.gov/publications/p514" rel="noopener" target="_blank">Publication 514</a> (foreign taxes paid by funds) and <a href="https://www.law.cornell.edu/uscode/text/26/853" rel="noopener" target="_blank">section 853 of the tax code</a> (only a fund with more than half its money abroad can pass the credit on) · <a href="https://www.irs.gov/publications/p915" rel="noopener" target="_blank">Publication 915</a> (which income makes Social Security taxable) · <a href="https://secure.ssa.gov/poms.nsf/lnx/0601101010" rel="noopener" target="_blank">Medicare premiums and income</a>, Social Security Administration · <a href="https://www.irs.gov/publications/p551" rel="noopener" target="_blank">Publication 551</a> (inherited shares) · <a href="https://www.irs.gov/retirement-plans/retirement-plan-and-ira-required-minimum-distributions-faqs" rel="noopener" target="_blank">Required withdrawals</a></p>
+<p><strong>Tax.</strong> <a href="https://www.irs.gov/pub/irs-drop/rp-26-35.pdf" rel="noopener" target="_blank">Revenue Procedure 2026-35</a> (the 2027 standard deduction and the limits of the 0% capital gains bracket) · <a href="https://www.irs.gov/publications/p550" rel="noopener" target="_blank">Publication 550</a> (reinvested dividends, wash sales) and <a href="https://www.irs.gov/pub/irs-drop/rr-08-05.pdf" rel="noopener" target="_blank">Revenue Ruling 2008-5</a> (wash sales and IRAs) · <a href="https://www.irs.gov/taxtopics/tc557" rel="noopener" target="_blank">Topic 557</a> and <a href="https://www.irs.gov/taxtopics/tc558" rel="noopener" target="_blank">Topic 558</a> (withdrawals before 59½), with the IRS pages on <a href="https://www.irs.gov/retirement-plans/substantially-equal-periodic-payments" rel="noopener" target="_blank">payments over your life expectancy</a> (<a href="https://www.irs.gov/pub/irs-drop/n-22-06.pdf" rel="noopener" target="_blank">Notice 2022-6</a> has the methods) and on <a href="https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-exceptions-to-tax-on-early-distributions" rel="noopener" target="_blank">all the exceptions</a> · <a href="https://www.irs.gov/publications/p590b" rel="noopener" target="_blank">Publication 590-B</a> (withdrawals from a Roth) · <a href="https://www.irs.gov/retirement-plans/plan-participant-employee/rollovers-of-retirement-plan-and-ira-distributions" rel="noopener" target="_blank">Rollovers</a> · <a href="https://www.irs.gov/taxtopics/tc409" rel="noopener" target="_blank">Topic 409</a> (28% rate on collectibles) · <a href="https://www.irs.gov/taxtopics/tc559" rel="noopener" target="_blank">Topic 559</a> (the extra 3.8%) · <a href="https://www.irs.gov/publications/p514" rel="noopener" target="_blank">Publication 514</a> (foreign taxes paid by funds) and <a href="https://www.law.cornell.edu/uscode/text/26/853" rel="noopener" target="_blank">section 853 of the tax code</a> (only a fund with more than half its money abroad can pass the credit on) · <a href="https://www.irs.gov/publications/p915" rel="noopener" target="_blank">Publication 915</a> (which income makes Social Security taxable) · <a href="https://secure.ssa.gov/poms.nsf/lnx/0601101010" rel="noopener" target="_blank">Medicare premiums and income</a>, Social Security Administration · <a href="https://www.irs.gov/publications/p551" rel="noopener" target="_blank">Publication 551</a> (inherited shares) · <a href="https://www.irs.gov/retirement-plans/retirement-plan-and-ira-required-minimum-distributions-faqs" rel="noopener" target="_blank">Required withdrawals</a></p>
 <p><strong>Funds.</strong> Vanguard: <a href="https://advisors.vanguard.com/investments/bidaskspread" rel="noopener" target="_blank">spreads</a>, <a href="https://investor.vanguard.com/investment-products/etfs/profile/bndx" rel="noopener" target="_blank">BNDX</a>, <a href="https://investor.vanguard.com/investment-products/etfs/profile/vteb" rel="noopener" target="_blank">VTEB</a>, <a href="https://investor.vanguard.com/investment-products/etfs/profile/vwob" rel="noopener" target="_blank">VWOB</a>, <a href="https://investor.vanguard.com/investment-products/etfs/profile/vcit" rel="noopener" target="_blank">VCIT</a>, fact sheets for <a href="https://fund-docs.vanguard.com/F0936.pdf" rel="noopener" target="_blank">VEA</a>, <a href="https://fund-docs.vanguard.com/F3141.pdf" rel="noopener" target="_blank">VT</a>, <a href="https://fund-docs.vanguard.com/F0964.pdf" rel="noopener" target="_blank">VWO</a> and <a href="https://fund-docs.vanguard.com/F3061.pdf" rel="noopener" target="_blank">BNDW</a>, <a href="https://investor.vanguard.com/investor-resources-education/taxes/qdi-yearend-qualified-dividend-income" rel="noopener" target="_blank">qualified dividends</a> and <a href="https://investor.vanguard.com/content/dam/retail/us/en/pdfs/taxes/ftcws-012026.pdf" rel="noopener" target="_blank">foreign tax</a>, <a href="https://investor.vanguard.com/investor-resources-education/etfs/what-is-an-etf" rel="noopener" target="_blank">turning a mutual fund into its ETF</a> · BlackRock: <a href="https://www.blackrock.com/us/individual/products/259622/HEFA" rel="noopener" target="_blank">HEFA</a> (hedged foreign stocks) · State Street: <a href="https://www.ssga.com/us/en/intermediary/etfs/state-street-spdr-portfolio-high-yield-bond-etf-sphy" rel="noopener" target="_blank">SPHY</a>, <a href="https://www.ssga.com/us/en/intermediary/etfs/spdr-gold-minishares-trust-gldm" rel="noopener" target="_blank">GLDM</a>, <a href="https://www.ssga.com/us/en/intermediary/etfs/state-street-spdr-portfolio-developed-world-ex-us-etf-spdw" rel="noopener" target="_blank">SPDW</a> and its <a href="https://www.ssga.com/us/en/intermediary/library-content/products/fund-data/etfs/us/holdings-daily-us-en-spdw.xlsx" rel="noopener" target="_blank">holdings</a>, <a href="https://www.ssga.com/library-content/products/fund-data/etfs/us/holdings-daily-us-en-spy.xlsx" rel="noopener" target="_blank">S&amp;P 500 holdings</a> · <a href="https://www.dbmf.com/" rel="noopener" target="_blank">DBMF</a> · mutual fund fees: Schwab's research pages, for example <a href="https://www.schwab.wallst.com/Prospect/Research/mutualfunds/summary.asp?symbol=vtsax" rel="noopener" target="_blank">the one on VTSAX</a> (Vanguard also has <a href="https://investor.vanguard.com/investment-products/mutual-funds/profile/vtsax" rel="noopener" target="_blank">a page on it</a>) · SCHP's fee, yield and duration: <a href="https://www.schwab.wallst.com/Prospect/Research/etfs/summary.asp?symbol=SCHP" rel="noopener" target="_blank">Schwab's research page on SCHP</a> · South Korea: developed for FTSE (VEA's fact sheet above), and still emerging in MSCI's review of <a href="https://www.koreatimes.co.kr/economy/20260624/seoul-to-continue-push-for-msci-developed-market-status-bid-after-remaining-in-emerging-category" rel="noopener" target="_blank">June 2026</a> · payouts of the past 12 months: the fund pages of stockanalysis.com on 16 December 2026, for example <a href="https://stockanalysis.com/etf/vti/" rel="noopener" target="_blank">VTI</a></p>
 <p><strong>Brokers.</strong> <a href="https://www.schwab.com/mutual-funds/costs-fees" rel="noopener" target="_blank">Schwab's mutual fund charges</a> · <a href="https://www.fidelity.com/trading/commissions-margin" rel="noopener" target="_blank">Fidelity's charges</a> and its <a href="https://www.fidelity.com/bin-public/060_www_fidelity_com/documents/noindex/service-fee-eligible-ETFs.pdf" rel="noopener" target="_blank">list of ETFs with a purchase fee</a> · <a href="https://investor.vanguard.com/client-benefits/investment-fees/compare-fees" rel="noopener" target="_blank">Vanguard's comparison of broker charges</a> and its <a href="https://investor.vanguard.com/content/dam/retail/us/en/pdfs/dollar-based-trading-and-recurring-transactions-terms.pdf" rel="noopener" target="_blank">recurring-transaction terms</a></p>
 <p><strong>Mutual funds and ETFs.</strong> <a href="https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/mutual-fund-conversion-exchange-traded-fund" rel="noopener" target="_blank">Investor.gov on taxes</a> · <a href="https://www.govinfo.gov/content/pkg/FR-2026-03-20/pdf/2026-05473.pdf" rel="noopener" target="_blank">SEC order on ETF share classes, Federal Register</a> · <a href="https://public-inspection.federalregister.gov/2026-11997.pdf" rel="noopener" target="_blank">SEC order on the smallest price step</a> (one cent until November 2027 at least)</p>
@@ -15760,7 +15819,7 @@ All 50 years from 1937
 
 </main>
 </div>
-<script type="application/json" id="chart-data">{"cash":{"x":[0.0,0.1,0.2,0.3,0.4,0.5,0.6,0.7,0.8,0.9,1.0,1.1,1.2,1.3,1.4,1.5,1.6,1.7,1.8,1.9,2.0,2.1,2.2,2.3,2.4,2.5,2.6,2.7,2.8,2.9,3.0,3.1,3.2,3.3,3.4,3.5,3.6,3.7,3.8,3.9,4.0,4.1,4.2,4.3,4.4,4.5,4.6,4.7,4.8,4.9,5.0,5.1,5.2,5.3,5.4,5.5,5.6,5.7,5.8,5.9,6.0,6.1,6.2,6.3,6.4,6.5,6.6,6.7,6.8,6.9,7.0,7.1,7.2,7.3,7.4,7.5,7.6,7.7,7.8,7.9,8.0,8.1,8.2,8.27,8.3,8.4,8.5,8.6,8.68,8.7,8.8,8.9,9.0,9.1,9.2,9.3,9.4,9.5,9.6,9.7,9.8,9.9,10.0,10.1,10.2,10.3,10.4,10.5,10.6,10.7,10.8,10.9,11.0,11.1,11.2,11.3,11.4,11.5,11.6,11.7,11.8,11.9,12.0,12.1,12.2,12.3,12.4,12.5,12.6,12.7,12.8,12.9,13.0,13.1,13.2,13.3,13.4,13.5,13.6,13.7,13.8,13.9,14.0,14.1,14.2,14.3,14.4,14.5,14.6,14.7,14.8,14.9,15.0,15.1,15.2,15.3,15.4,15.5,15.6,15.7,15.8,15.9,16.0,16.1,16.2,16.3,16.4,16.5,16.6,16.7,16.8,16.9,17.0,17.1,17.2,17.3,17.4,17.5,17.6,17.7,17.8,17.9,18.0,18.1,18.2,18.3,18.4,18.5,18.6,18.7,18.8,18.9,19.0,19.1,19.2,19.3,19.4,19.5,19.6,19.7,19.8,19.9,20.0],"y":[[0.0,0.019,0.039,0.058,0.077,0.097,0.116,0.135,0.155,0.174,0.193,0.213,0.232,0.252,0.271,0.29,0.31,0.329,0.348,0.368,0.387,0.406,0.426,0.445,0.464,0.484,0.503,0.522,0.542,0.561,0.58,0.6,0.619,0.638,0.658,0.677,0.696,0.716,0.735,0.755,0.774,0.793,0.813,0.832,0.851,0.871,0.89,0.909,0.929,0.948,0.967,0.987,1.006,1.025,1.045,1.064,1.083,1.103,1.122,1.141,1.161,1.18,1.2,1.219,1.238,1.258,1.277,1.296,1.316,1.335,1.354,1.374,1.393,1.412,1.432,1.451,1.47,1.49,1.509,1.528,1.548,1.567,1.586,1.6],[0.0,0.031,0.062,0.093,0.124,0.155,0.186,0.217,0.248,0.279,0.31,0.341,0.372,0.403,0.434,0.465,0.495,0.526,0.557,0.588,0.619,0.65,0.681,0.712,0.743,0.774,0.805,0.836,0.867,0.898,0.929,0.96,0.991,1.022,1.053,1.084,1.115,1.146,1.177,1.208,1.239,1.27,1.301,1.332,1.363,1.394,1.425,1.455,1.486,1.517,1.548,1.579,1.61,1.641,1.672,1.703,1.734,1.765,1.796,1.827,1.858,1.889,1.92,1.951,1.982,2.013,2.044,2.075,2.106,2.137,2.168,2.199,2.23,2.261,2.292,2.323,2.354,2.385,2.415,2.446,2.477,2.508,2.539,2.561,2.57,2.601,2.632,2.663,2.688],[0.0,0.025,0.051,0.076,0.101,0.126,0.152,0.177,0.202,0.227,0.253,0.278,0.303,0.328,0.354,0.379,0.404,0.429,0.455,0.48,0.505,0.53,0.556,0.581,0.606,0.631,0.657,0.682,0.707,0.732,0.758,0.783,0.808,0.833,0.859,0.884,0.909,0.934,0.96,0.985,1.01,1.035,1.061,1.086,1.111,1.136,1.162,1.187,1.212,1.237,1.263,1.288,1.313,1.338,1.364,1.389,1.414,1.439,1.465,1.49,1.515,1.54,1.566,1.591,1.616,1.641,1.667,1.692,1.717,1.742,1.768,1.793,1.818,1.843,1.869,1.894,1.919,1.944,1.97,1.995,2.02,2.045,2.071,2.088,2.096,2.121,2.146,2.172,2.192,2.197,2.222,2.247,2.273,2.298,2.323,2.348,2.374,2.399,2.424,2.449,2.475,2.5,2.525,2.551,2.576,2.601,2.626,2.652,2.677,2.702,2.727,2.753,2.778,2.803,2.828,2.854,2.879,2.904,2.929,2.955,2.98,3.005,3.03,3.056,3.081,3.106,3.131,3.157,3.182,3.207,3.232,3.258,3.283,3.308,3.333,3.359,3.384,3.409,3.434,3.46,3.485,3.51,3.535,3.561,3.586,3.611,3.636,3.662,3.687,3.712,3.737,3.763,3.788,3.813,3.838,3.864,3.889,3.914,3.939,3.965,3.99,4.015,4.04,4.066,4.091,4.116,4.141,4.167,4.192,4.217,4.242,4.268,4.293,4.318,4.343,4.369,4.394,4.419,4.444,4.47,4.495,4.52,4.545,4.571,4.596,4.621,4.646,4.672,4.697,4.722,4.747,4.773,4.798,4.823,4.848,4.874,4.899,4.924,4.949,4.975,5.0]]},"bell":{"x":[-4.2,-4.1,-4.0,-3.9,-3.8,-3.7,-3.6,-3.5,-3.4,-3.3,-3.2,-3.1,-3.0,-2.9,-2.8,-2.7,-2.6,-2.5,-2.4,-2.3,-2.2,-2.1,-2.0,-1.9,-1.8,-1.7,-1.6,-1.5,-1.4,-1.3,-1.2,-1.1,-1.0,-0.9,-0.8,-0.7,-0.6,-0.5,-0.4,-0.3,-0.2,-0.1,0.0,0.1,0.2,0.3,0.4,0.5,0.6,0.7,0.8,0.9,1.0,1.1,1.2,1.3,1.4,1.5,1.6,1.7,1.8,1.9,2.0,2.1,2.2,2.3,2.4,2.5,2.6,2.7,2.8,2.9,3.0,3.1,3.2,3.3,3.4,3.5,3.6,3.7,3.8,3.9,4.0,4.1,4.2,4.3,4.4,4.5,4.6,4.7,4.8,4.9,5.0,5.1,5.2,5.3,5.4,5.5,5.6,5.7,5.8,5.9,6.0,6.1,6.2,6.3,6.4,6.5,6.6,6.7,6.8,6.9,7.0,7.1,7.2,7.3,7.4,7.5,7.6,7.7,7.8,7.9,8.0,8.1,8.2,8.3,8.4,8.5,8.6],"y":[0.0036,0.0043,0.005,0.006,0.007,0.0082,0.0097,0.0113,0.0131,0.0153,0.0177,0.0205,0.0236,0.0272,0.0311,0.0356,0.0406,0.0463,0.0525,0.0594,0.0671,0.0755,0.0848,0.0949,0.106,0.1181,0.1312,0.1454,0.1606,0.177,0.1946,0.2134,0.2333,0.2544,0.2767,0.3001,0.3247,0.3503,0.3769,0.4045,0.433,0.4623,0.4922,0.5226,0.5535,0.5847,0.6159,0.6471,0.6781,0.7087,0.7387,0.7679,0.7961,0.8232,0.849,0.8733,0.8958,0.9165,0.9352,0.9518,0.966,0.9779,0.9873,0.9942,0.9984,1.0,0.9989,0.9952,0.9889,0.98,0.9686,0.9548,0.9387,0.9204,0.9001,0.8779,0.854,0.8285,0.8017,0.7736,0.7446,0.7147,0.6842,0.6533,0.6222,0.5909,0.5597,0.5288,0.4982,0.4682,0.4388,0.4102,0.3824,0.3555,0.3297,0.3049,0.2813,0.2587,0.2374,0.2172,0.1983,0.1805,0.1638,0.1483,0.1339,0.1206,0.1084,0.0971,0.0867,0.0773,0.0687,0.0609,0.0538,0.0474,0.0417,0.0366,0.032,0.0279,0.0243,0.0211,0.0182,0.0157,0.0136,0.0116,0.01,0.0085,0.0072,0.0062,0.0052],"p":[0.04,0.05,0.06,0.07,0.08,0.1,0.12,0.14,0.16,0.19,0.23,0.26,0.31,0.36,0.42,0.49,0.57,0.66,0.76,0.87,1.0,1.15,1.32,1.5,1.71,1.94,2.19,2.48,2.79,3.14,3.52,3.94,4.4,4.9,5.45,6.04,6.68,7.37,8.12,8.93,9.79,10.71,11.69,12.73,13.84,15.01,16.24,17.54,18.9,20.33,21.82,23.37,24.98,26.64,28.36,30.13,31.95,33.81,35.72,37.66,39.63,41.63,43.65,45.69,47.74,49.79,51.85,53.9,55.94,57.97,59.97,61.95,63.9,65.81,67.68,69.51,71.29,73.02,74.7,76.32,77.88,79.38,80.82,82.19,83.5,84.75,85.93,87.05,88.11,89.1,90.03,90.91,91.72,92.48,93.18,93.84,94.44,94.99,95.5,95.97,96.4,96.79,97.14,97.46,97.75,98.01,98.25,98.46,98.65,98.82,98.97,99.1,99.22,99.32,99.41,99.49,99.57,99.63,99.68,99.73,99.77,99.8,99.83,99.86,99.88,99.9,99.92,99.93,99.94]},"split":{"rows":[{"n":"Risk weight","v":[45,45,10]},{"n":"Share of the money","v":[24,69,7]}],"parts":[{"n":"Stocks","k":"s1"},{"n":"Bonds","k":"s2"},{"n":"Alternatives","k":"s3"}]},"hill":{"x":[0,2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42,44,46,48,50,52,54,56,58,60,62,64,66,68,70,72,74,76,78,80,82,84,86,88,90,92,94,96,98,100],"g":[1.258,1.337,1.415,1.49,1.564,1.636,1.706,1.775,1.842,1.906,1.97,2.031,2.091,2.148,2.205,2.259,2.311,2.362,2.411,2.458,2.504,2.547,2.589,2.629,2.667,2.704,2.739,2.772,2.803,2.832,2.86,2.886,2.91,2.932,2.953,2.972,2.989,3.004,3.017,3.029,3.039,3.047,3.053,3.058,3.06,3.061,3.061,3.058,3.054,3.048,3.04],"v":[8.27,8.134,8.018,7.923,7.849,7.797,7.768,7.761,7.778,7.817,7.879,7.962,8.067,8.192,8.336,8.499,8.679,8.876,9.088,9.314,9.554,9.806,10.069,10.342,10.626,10.918,11.218,11.526,11.841,12.163,12.49,12.823,13.161,13.504,13.851,14.202,14.557,14.915,15.276,15.641,16.008,16.378,16.75,17.125,17.502,17.88,18.261,18.643,19.027,19.413,19.8],"i":[16,30,40]},"cost":{"x":[0,5,10,15,20,25,30,35,40,45,50],"a":[100.0,99.56,99.1,98.66,98.22,97.78,97.34,96.9,96.46,96.02,95.6],"b":[100.0,97.52,95.12,92.76,90.46,88.22,86.04,83.9,81.84,79.8,77.84],"c":[100.0,95.1,90.44,86.0,81.8,77.78,73.98,70.34,66.9,63.62,60.5]},"mom":[{"n":"The book's own test","y":"1871–2016","v":1.0,"k":"mute","l":"+1.0"},{"n":"Same kind of data, trading at once","y":"1872–2016","v":0.16,"k":"s1","l":"+0.16"},{"n":"The same, trading a month later","y":"1872–2016","v":0,"k":"s1","l":"0.00"},{"n":"US stocks and Treasuries","y":"1963–2016","v":0.18,"k":"s1","l":"+0.18"},{"n":"The same, since the book","y":"2017–2026","v":0.7,"k":"s1","l":"+0.70"},{"n":"US and other developed stocks","y":"1991–2026","v":0.22,"k":"s1","l":"+0.22"}],"share":{"years":[1963.083,1964.083,1965.083,1966.083,1967.083,1968.083,1969.083,1970.083,1971.083,1972.083,1973.083,1974.083,1975.083,1976.083,1977.083,1978.083,1979.083,1980.083,1981.083,1982.083,1983.083,1984.083,1985.083,1986.083,1987.083,1988.083,1989.083,1990.083,1991.083,1992.083,1993.083,1994.083,1995.083,1996.083,1997.083,1998.083,1999.083,2000.083,2001.083,2002.083,2003.083,2004.083,2005.083,2006.083,2007.083,2008.083,2009.083,2010.083,2011.083,2012.083,2013.083,2014.083,2015.083,2016.083,2017.083,2018.083,2019.083,2020.083,2021.083,2022.083,2023.083,2024.083,2025.083,2026.083,2026.75],"rebal":[28.18,28.92,28.7,28.84,29.05,27.82,27.45,28.4,28.9,29.02,27.69,28.49,29.54,28.53,28.19,28.39,28.13,30.21,29.55,27.21,28.39,27.97,29.64,28.67,29.43,29.34,28.49,28.88,29.95,28.67,28.0,28.77,28.71,29.65,28.49,30.12,28.7,28.66,26.06,27.78,27.68,28.54,29.29,28.54,27.73,27.73,26.73,29.17,29.28,29.77,28.62,29.44,30.4,28.18,29.09,28.05,29.39,26.17,29.84,28.18,28.7,30.09,27.52,27.88,30.86],"drift":[28.18,32.05,34.55,37.13,35.47,37.82,41.07,38.78,38.01,39.75,39.9,35.77,31.67,36.19,35.38,33.63,37.19,46.08,49.38,44.74,45.03,46.81,48.43,46.84,49.31,47.5,50.18,50.53,50.67,52.14,50.67,51.94,53.38,57.25,61.29,65.23,66.67,71.71,64.32,61.01,51.68,60.07,61.48,63.17,64.67,60.81,45.31,56.68,60.81,58.28,60.72,67.4,68.42,65.56,71.56,75.21,75.31,73.51,79.75,81.63,82.5,85.79,87.25,88.27,89.68],"mom":[21.64,39.37,35.94,39.91,23.05,45.97,43.53,28.4,25.51,31.68,32.91,23.81,25.94,36.28,23.38,23.98,47.4,51.38,47.44,27.21,28.39,37.27,24.62,28.67,29.43,29.65,41.16,25.49,24.12,28.67,24.89,26.67,37.06,29.65,49.02,30.12,28.7,47.27,14.8,15.89,13.43,34.43,28.15,37.6,37.08,17.62,12.88,43.7,30.76,24.33,37.33,44.84,28.79,27.45,43.01,37.69,24.66,26.17,31.78,46.91,32.47,49.22,48.12,29.91,46.16]},"lag":[{"n":"1 month","s":"1m","f":"1 month ahead","v":0.019,"l":"+0.02","lo":-0.0672,"hi":0.0552},{"n":"3 months","s":"3m","f":"3 months ahead","v":-0.012,"l":"−0.01","lo":-0.1102,"hi":0.0901},{"n":"6 months","s":"6m","f":"6 months ahead","v":-0.028,"l":"−0.03","lo":-0.1478,"hi":0.1212},{"n":"1 year","s":"1y","f":"1 year ahead","v":-0.046,"l":"−0.05","lo":-0.1871,"hi":0.1453},{"n":"2 years","s":"2y","f":"2 years ahead","v":-0.143,"l":"−0.14","lo":-0.2173,"hi":0.1542},{"n":"3 years","s":"3y","f":"3 years ahead","v":-0.106,"l":"−0.11","lo":-0.2345,"hi":0.1529},{"n":"5 years","s":"5y","f":"5 years ahead","v":-0.152,"l":"−0.15","lo":-0.2539,"hi":0.1467}],"fan":[{"t":"Today's yields","lo":[95.6,89.086,86.524,84.657,82.785,81.349,80.152,78.825,77.616,76.604,75.393,74.268,73.38,72.622,71.542,70.645,69.814,68.88,67.871,66.991,66.36,65.353,64.322,63.53,62.598,61.613,60.419,59.641,58.444,57.442,56.292,55.493,54.636,53.526,52.64,51.604,50.546,49.37,48.394,47.233,46.088,44.908,43.727,42.51,41.41,39.946,38.538,37.28,36.061,34.572,33.456],"mid":[95.6,96.122,96.766,97.319,97.876,98.481,99.073,99.808,100.425,100.985,101.794,102.47,103.061,103.613,104.464,105.211,105.781,106.572,106.986,108.09,108.778,109.551,110.614,111.406,112.452,113.427,114.275,115.061,116.345,117.301,118.329,119.519,120.809,121.788,122.841,123.852,125.188,126.119,127.571,128.784,129.956,131.703,133.206,134.121,135.869,137.6,139.044,140.191,142.054,143.389,145.307],"hi":[95.6,104.001,108.757,112.606,116.1,119.585,122.891,126.341,129.968,133.175,136.679,139.966,143.531,146.823,150.55,155.063,159.531,163.154,166.977,170.977,176.035,180.394,185.092,189.718,195.122,199.216,204.103,210.156,215.396,220.873,226.052,232.766,237.996,246.057,252.53,257.652,265.147,272.873,279.751,287.961,295.544,303.818,314.484,322.332,332.017,341.274,350.263,360.981,371.567,381.602,392.989]},{"t":"The book's returns","lo":[95.6,88.014,84.436,81.577,78.744,76.376,74.214,71.967,69.876,67.93,65.844,63.851,62.062,60.384,58.442,56.641,54.974,53.176,51.278,49.582,48.032,46.195,44.355,42.652,40.99,39.101,37.201,35.415,33.604,31.797,29.839,28.173,26.366,24.559,22.791,20.944,19.079,17.177,15.361,13.486,11.503,9.566,7.721,5.687,3.697,1.693,0.0,0.0,0.0,0.0,0.0],"mid":[95.6,94.976,94.444,93.788,93.122,92.494,91.809,91.252,90.533,89.732,89.154,88.418,87.601,86.7,86.038,85.264,84.353,83.541,82.379,81.772,80.809,79.883,79.192,78.111,77.414,76.415,75.441,74.305,73.38,72.55,71.474,70.599,69.486,68.391,67.411,66.27,65.019,63.702,62.676,61.504,60.254,59.146,57.873,56.715,55.281,54.088,52.741,51.26,49.886,48.651,47.048],"hi":[95.6,102.748,106.146,108.536,110.49,112.336,113.936,115.529,117.286,118.562,119.968,121.13,122.44,123.335,124.765,126.646,128.098,129.069,130.037,131.047,132.861,134.063,135.388,136.222,137.989,138.677,139.565,141.201,142.319,143.369,143.975,145.941,146.506,148.726,149.728,150.355,152.058,153.551,154.184,155.997,157.271,158.042,160.327,161.947,164.007,165.204,166.415,167.927,169.486,170.781,172.673]}]}</script>
+<script type="application/json" id="chart-data">{"cash":{"x":[0.0,0.1,0.2,0.3,0.4,0.5,0.6,0.7,0.8,0.9,1.0,1.1,1.2,1.3,1.4,1.5,1.6,1.7,1.8,1.9,2.0,2.1,2.2,2.3,2.4,2.5,2.6,2.7,2.8,2.9,3.0,3.1,3.2,3.3,3.4,3.5,3.6,3.7,3.8,3.9,4.0,4.1,4.2,4.3,4.4,4.5,4.6,4.7,4.8,4.9,5.0,5.1,5.2,5.3,5.4,5.5,5.6,5.7,5.8,5.9,6.0,6.1,6.2,6.3,6.4,6.5,6.6,6.7,6.8,6.9,7.0,7.1,7.2,7.3,7.4,7.5,7.6,7.7,7.8,7.9,8.0,8.1,8.2,8.27,8.3,8.4,8.5,8.6,8.68,8.7,8.8,8.9,9.0,9.1,9.2,9.3,9.4,9.5,9.6,9.7,9.8,9.9,10.0,10.1,10.2,10.3,10.4,10.5,10.6,10.7,10.8,10.9,11.0,11.1,11.2,11.3,11.4,11.5,11.6,11.7,11.8,11.9,12.0,12.1,12.2,12.3,12.4,12.5,12.6,12.7,12.8,12.9,13.0,13.1,13.2,13.3,13.4,13.5,13.6,13.7,13.8,13.9,14.0,14.1,14.2,14.3,14.4,14.5,14.6,14.7,14.8,14.9,15.0,15.1,15.2,15.3,15.4,15.5,15.6,15.7,15.8,15.9,16.0,16.1,16.2,16.3,16.4,16.5,16.6,16.7,16.8,16.9,17.0,17.1,17.2,17.3,17.4,17.5,17.6,17.7,17.8,17.9,18.0,18.1,18.2,18.3,18.4,18.5,18.6,18.7,18.8,18.9,19.0,19.1,19.2,19.3,19.4,19.5,19.6,19.7,19.8,19.9,20.0],"y":[[0.0,0.019,0.039,0.058,0.077,0.097,0.116,0.135,0.155,0.174,0.193,0.213,0.232,0.252,0.271,0.29,0.31,0.329,0.348,0.368,0.387,0.406,0.426,0.445,0.464,0.484,0.503,0.522,0.542,0.561,0.58,0.6,0.619,0.638,0.658,0.677,0.696,0.716,0.735,0.755,0.774,0.793,0.813,0.832,0.851,0.871,0.89,0.909,0.929,0.948,0.967,0.987,1.006,1.025,1.045,1.064,1.083,1.103,1.122,1.141,1.161,1.18,1.2,1.219,1.238,1.258,1.277,1.296,1.316,1.335,1.354,1.374,1.393,1.412,1.432,1.451,1.47,1.49,1.509,1.528,1.548,1.567,1.586,1.6],[0.0,0.031,0.062,0.093,0.124,0.155,0.186,0.217,0.248,0.279,0.31,0.341,0.372,0.403,0.434,0.465,0.495,0.526,0.557,0.588,0.619,0.65,0.681,0.712,0.743,0.774,0.805,0.836,0.867,0.898,0.929,0.96,0.991,1.022,1.053,1.084,1.115,1.146,1.177,1.208,1.239,1.27,1.301,1.332,1.363,1.394,1.425,1.455,1.486,1.517,1.548,1.579,1.61,1.641,1.672,1.703,1.734,1.765,1.796,1.827,1.858,1.889,1.92,1.951,1.982,2.013,2.044,2.075,2.106,2.137,2.168,2.199,2.23,2.261,2.292,2.323,2.354,2.385,2.415,2.446,2.477,2.508,2.539,2.561,2.57,2.601,2.632,2.663,2.688],[0.0,0.025,0.051,0.076,0.101,0.126,0.152,0.177,0.202,0.227,0.253,0.278,0.303,0.328,0.354,0.379,0.404,0.429,0.455,0.48,0.505,0.53,0.556,0.581,0.606,0.631,0.657,0.682,0.707,0.732,0.758,0.783,0.808,0.833,0.859,0.884,0.909,0.934,0.96,0.985,1.01,1.035,1.061,1.086,1.111,1.136,1.162,1.187,1.212,1.237,1.263,1.288,1.313,1.338,1.364,1.389,1.414,1.439,1.465,1.49,1.515,1.54,1.566,1.591,1.616,1.641,1.667,1.692,1.717,1.742,1.768,1.793,1.818,1.843,1.869,1.894,1.919,1.944,1.97,1.995,2.02,2.045,2.071,2.088,2.096,2.121,2.146,2.172,2.192,2.197,2.222,2.247,2.273,2.298,2.323,2.348,2.374,2.399,2.424,2.449,2.475,2.5,2.525,2.551,2.576,2.601,2.626,2.652,2.677,2.702,2.727,2.753,2.778,2.803,2.828,2.854,2.879,2.904,2.929,2.955,2.98,3.005,3.03,3.056,3.081,3.106,3.131,3.157,3.182,3.207,3.232,3.258,3.283,3.308,3.333,3.359,3.384,3.409,3.434,3.46,3.485,3.51,3.535,3.561,3.586,3.611,3.636,3.662,3.687,3.712,3.737,3.763,3.788,3.813,3.838,3.864,3.889,3.914,3.939,3.965,3.99,4.015,4.04,4.066,4.091,4.116,4.141,4.167,4.192,4.217,4.242,4.268,4.293,4.318,4.343,4.369,4.394,4.419,4.444,4.47,4.495,4.52,4.545,4.571,4.596,4.621,4.646,4.672,4.697,4.722,4.747,4.773,4.798,4.823,4.848,4.874,4.899,4.924,4.949,4.975,5.0]]},"bell":{"x":[-4.2,-4.1,-4.0,-3.9,-3.8,-3.7,-3.6,-3.5,-3.4,-3.3,-3.2,-3.1,-3.0,-2.9,-2.8,-2.7,-2.6,-2.5,-2.4,-2.3,-2.2,-2.1,-2.0,-1.9,-1.8,-1.7,-1.6,-1.5,-1.4,-1.3,-1.2,-1.1,-1.0,-0.9,-0.8,-0.7,-0.6,-0.5,-0.4,-0.3,-0.2,-0.1,0.0,0.1,0.2,0.3,0.4,0.5,0.6,0.7,0.8,0.9,1.0,1.1,1.2,1.3,1.4,1.5,1.6,1.7,1.8,1.9,2.0,2.1,2.2,2.3,2.4,2.5,2.6,2.7,2.8,2.9,3.0,3.1,3.2,3.3,3.4,3.5,3.6,3.7,3.8,3.9,4.0,4.1,4.2,4.3,4.4,4.5,4.6,4.7,4.8,4.9,5.0,5.1,5.2,5.3,5.4,5.5,5.6,5.7,5.8,5.9,6.0,6.1,6.2,6.3,6.4,6.5,6.6,6.7,6.8,6.9,7.0,7.1,7.2,7.3,7.4,7.5,7.6,7.7,7.8,7.9,8.0,8.1,8.2,8.3,8.4,8.5,8.6],"y":[0.0036,0.0043,0.005,0.006,0.007,0.0082,0.0097,0.0113,0.0131,0.0153,0.0177,0.0205,0.0236,0.0272,0.0311,0.0356,0.0406,0.0463,0.0525,0.0594,0.0671,0.0755,0.0848,0.0949,0.106,0.1181,0.1312,0.1454,0.1606,0.177,0.1946,0.2134,0.2333,0.2544,0.2767,0.3001,0.3247,0.3503,0.3769,0.4045,0.433,0.4623,0.4922,0.5226,0.5535,0.5847,0.6159,0.6471,0.6781,0.7087,0.7387,0.7679,0.7961,0.8232,0.849,0.8733,0.8958,0.9165,0.9352,0.9518,0.966,0.9779,0.9873,0.9942,0.9984,1.0,0.9989,0.9952,0.9889,0.98,0.9686,0.9548,0.9387,0.9204,0.9001,0.8779,0.854,0.8285,0.8017,0.7736,0.7446,0.7147,0.6842,0.6533,0.6222,0.5909,0.5597,0.5288,0.4982,0.4682,0.4388,0.4102,0.3824,0.3555,0.3297,0.3049,0.2813,0.2587,0.2374,0.2172,0.1983,0.1805,0.1638,0.1483,0.1339,0.1206,0.1084,0.0971,0.0867,0.0773,0.0687,0.0609,0.0538,0.0474,0.0417,0.0366,0.032,0.0279,0.0243,0.0211,0.0182,0.0157,0.0136,0.0116,0.01,0.0085,0.0072,0.0062,0.0052],"p":[0.04,0.05,0.06,0.07,0.08,0.1,0.12,0.14,0.16,0.19,0.23,0.26,0.31,0.36,0.42,0.49,0.57,0.66,0.76,0.87,1.0,1.15,1.32,1.5,1.71,1.94,2.19,2.48,2.79,3.14,3.52,3.94,4.4,4.9,5.45,6.04,6.68,7.37,8.12,8.93,9.79,10.71,11.69,12.73,13.84,15.01,16.24,17.54,18.9,20.33,21.82,23.37,24.98,26.64,28.36,30.13,31.95,33.81,35.72,37.66,39.63,41.63,43.65,45.69,47.74,49.79,51.85,53.9,55.94,57.97,59.97,61.95,63.9,65.81,67.68,69.51,71.29,73.02,74.7,76.32,77.88,79.38,80.82,82.19,83.5,84.75,85.93,87.05,88.11,89.1,90.03,90.91,91.72,92.48,93.18,93.84,94.44,94.99,95.5,95.97,96.4,96.79,97.14,97.46,97.75,98.01,98.25,98.46,98.65,98.82,98.97,99.1,99.22,99.32,99.41,99.49,99.57,99.63,99.68,99.73,99.77,99.8,99.83,99.86,99.88,99.9,99.92,99.93,99.94]},"split":{"rows":[{"n":"Risk weight","v":[45,45,10]},{"n":"Share of the money","v":[24,69,7]}],"parts":[{"n":"Stocks","k":"s1"},{"n":"Bonds","k":"s2"},{"n":"Alternatives","k":"s3"}]},"hill":{"x":[0,2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42,44,46,48,50,52,54,56,58,60,62,64,66,68,70,72,74,76,78,80,82,84,86,88,90,92,94,96,98,100],"g":[1.258,1.337,1.415,1.49,1.564,1.636,1.706,1.775,1.842,1.906,1.97,2.031,2.091,2.148,2.205,2.259,2.311,2.362,2.411,2.458,2.504,2.547,2.589,2.629,2.667,2.704,2.739,2.772,2.803,2.832,2.86,2.886,2.91,2.932,2.953,2.972,2.989,3.004,3.017,3.029,3.039,3.047,3.053,3.058,3.06,3.061,3.061,3.058,3.054,3.048,3.04],"v":[8.27,8.134,8.018,7.923,7.849,7.797,7.768,7.761,7.778,7.817,7.879,7.962,8.067,8.192,8.336,8.499,8.679,8.876,9.088,9.314,9.554,9.806,10.069,10.342,10.626,10.918,11.218,11.526,11.841,12.163,12.49,12.823,13.161,13.504,13.851,14.202,14.557,14.915,15.276,15.641,16.008,16.378,16.75,17.125,17.502,17.88,18.261,18.643,19.027,19.413,19.8],"i":[16,30,40]},"cost":{"x":[0,5,10,15,20,25,30,35,40,45,50],"a":[100.0,99.56,99.1,98.66,98.22,97.78,97.34,96.9,96.46,96.02,95.6],"b":[100.0,97.52,95.12,92.76,90.46,88.22,86.04,83.9,81.84,79.8,77.84],"c":[100.0,95.1,90.44,86.0,81.8,77.78,73.98,70.34,66.9,63.62,60.5]},"mom":[{"n":"The book's own test","y":"1871–2016","v":1.0,"k":"mute","l":"+1.0"},{"n":"Same kind of data, trading at once","y":"1872–2016","v":0.16,"k":"s1","l":"+0.16"},{"n":"The same, trading a month later","y":"1872–2016","v":0,"k":"s1","l":"0.00"},{"n":"US stocks and Treasuries","y":"1963–2016","v":0.18,"k":"s1","l":"+0.18"},{"n":"The same, since the book","y":"2017–2026","v":0.7,"k":"s1","l":"+0.70"},{"n":"US and other developed stocks","y":"1991–2026","v":0.22,"k":"s1","l":"+0.22"}],"share":{"years":[1963.083,1964.083,1965.083,1966.083,1967.083,1968.083,1969.083,1970.083,1971.083,1972.083,1973.083,1974.083,1975.083,1976.083,1977.083,1978.083,1979.083,1980.083,1981.083,1982.083,1983.083,1984.083,1985.083,1986.083,1987.083,1988.083,1989.083,1990.083,1991.083,1992.083,1993.083,1994.083,1995.083,1996.083,1997.083,1998.083,1999.083,2000.083,2001.083,2002.083,2003.083,2004.083,2005.083,2006.083,2007.083,2008.083,2009.083,2010.083,2011.083,2012.083,2013.083,2014.083,2015.083,2016.083,2017.083,2018.083,2019.083,2020.083,2021.083,2022.083,2023.083,2024.083,2025.083,2026.083,2026.75],"rebal":[28.18,28.92,28.7,28.84,29.05,27.82,27.45,28.4,28.9,29.02,27.69,28.49,29.54,28.53,28.19,28.39,28.13,30.21,29.55,27.21,28.39,27.97,29.64,28.67,29.43,29.34,28.49,28.88,29.95,28.67,28.0,28.77,28.71,29.65,28.49,30.12,28.7,28.66,26.06,27.78,27.68,28.54,29.29,28.54,27.73,27.73,26.73,29.17,29.28,29.77,28.62,29.44,30.4,28.18,29.09,28.05,29.39,26.17,29.84,28.18,28.7,30.09,27.52,27.88,30.86],"drift":[28.18,32.05,34.55,37.13,35.47,37.82,41.07,38.78,38.01,39.75,39.9,35.77,31.67,36.19,35.38,33.63,37.19,46.08,49.38,44.74,45.03,46.81,48.43,46.84,49.31,47.5,50.18,50.53,50.67,52.14,50.67,51.94,53.38,57.25,61.29,65.23,66.67,71.71,64.32,61.01,51.68,60.07,61.48,63.17,64.67,60.81,45.31,56.68,60.81,58.28,60.72,67.4,68.42,65.56,71.56,75.21,75.31,73.51,79.75,81.63,82.5,85.79,87.25,88.27,89.68],"mom":[21.64,39.37,35.94,39.91,23.05,45.97,43.53,28.4,25.51,31.68,32.91,23.81,25.94,36.28,23.38,23.98,47.4,51.38,47.44,27.21,28.39,37.27,24.62,28.67,29.43,29.65,41.16,25.49,24.12,28.67,24.89,26.67,37.06,29.65,49.02,30.12,28.7,47.27,14.8,15.89,13.43,34.43,28.15,37.6,37.08,17.62,12.88,43.7,30.76,24.33,37.33,44.84,28.79,27.45,43.01,37.69,24.66,26.17,31.78,46.91,32.47,49.22,48.12,29.91,46.16]},"lag":[{"n":"1 month","s":"1m","f":"1 month ahead","v":0.019,"l":"+0.02","lo":-0.0672,"hi":0.0552},{"n":"3 months","s":"3m","f":"3 months ahead","v":-0.012,"l":"−0.01","lo":-0.1102,"hi":0.0901},{"n":"6 months","s":"6m","f":"6 months ahead","v":-0.028,"l":"−0.03","lo":-0.1478,"hi":0.1212},{"n":"1 year","s":"1y","f":"1 year ahead","v":-0.046,"l":"−0.05","lo":-0.1871,"hi":0.1453},{"n":"2 years","s":"2y","f":"2 years ahead","v":-0.143,"l":"−0.14","lo":-0.2173,"hi":0.1542},{"n":"3 years","s":"3y","f":"3 years ahead","v":-0.106,"l":"−0.11","lo":-0.2345,"hi":0.1529},{"n":"5 years","s":"5y","f":"5 years ahead","v":-0.152,"l":"−0.15","lo":-0.2539,"hi":0.1467}],"fan":[{"t":"Today's yields","lo":[95.6,88.989,86.428,84.553,82.635,81.256,79.986,78.704,77.525,76.438,75.264,74.145,73.26,72.501,71.364,70.449,69.681,68.669,67.811,66.786,66.138,65.115,64.15,63.33,62.472,61.351,60.216,59.267,58.243,57.258,56.167,55.144,54.309,53.275,52.482,51.376,50.485,49.332,48.211,47.07,45.968,44.672,43.516,42.28,41.186,39.721,38.293,36.697,35.758,34.426,33.042],"mid":[95.6,96.134,96.802,97.347,97.927,98.53,99.159,99.905,100.524,101.123,101.932,102.672,103.346,103.779,104.771,105.504,106.01,106.801,107.213,108.498,109.161,110.023,111.042,111.755,113.071,113.952,114.767,115.543,116.908,117.928,118.897,120.246,121.534,122.468,123.723,124.689,125.965,126.815,128.515,129.952,131.094,132.695,134.246,135.612,137.325,138.716,140.036,141.561,143.391,144.875,146.571],"hi":[95.6,104.085,108.933,112.908,116.443,119.915,123.373,126.786,130.48,133.94,137.414,140.772,144.407,147.995,151.493,156.476,160.622,164.346,168.468,172.21,177.486,182.311,187.3,191.347,196.972,201.504,206.891,212.732,218.162,223.766,229.045,235.834,241.924,249.474,256.279,261.476,269.874,276.659,284.556,293.03,300.192,309.525,319.675,328.446,338.35,347.784,357.014,366.958,379.017,388.988,400.961]},{"t":"The book's returns","lo":[95.6,87.928,84.363,81.507,78.662,76.343,74.137,71.95,69.842,67.862,65.83,63.837,62.081,60.398,58.457,56.67,54.977,53.127,51.335,49.572,48.055,46.154,44.331,42.696,40.925,39.125,37.171,35.478,33.632,31.817,29.965,28.231,26.431,24.661,22.83,20.979,19.09,17.284,15.512,13.717,11.631,9.675,7.809,5.823,3.852,1.817,0.0,0.0,0.0,0.0,0.0],"mid":[95.6,94.995,94.502,93.861,93.22,92.581,91.978,91.414,90.715,89.979,89.374,88.695,88.003,87.015,86.457,85.673,84.707,83.932,82.772,82.3,81.384,80.481,79.72,78.668,78.112,77.019,76.018,75.031,74.286,73.207,72.196,71.51,70.38,69.186,68.372,67.098,65.913,64.71,63.556,62.471,61.397,60.168,59.122,57.791,56.591,55.304,53.974,52.654,51.348,50.066,48.515],"hi":[95.6,102.864,106.366,108.883,110.874,112.715,114.462,116.121,117.805,119.325,120.786,122.016,123.401,124.562,125.7,128.028,129.368,130.35,131.425,132.559,134.491,135.851,137.273,137.861,139.819,140.534,141.644,143.494,144.583,145.877,146.732,148.695,149.677,151.832,153.114,153.501,155.214,156.778,158.103,160.133,161.486,162.591,164.632,166.274,168.777,169.796,171.294,172.858,174.304,176.363,178.266]}]}</script>
 <script>
 (function(){
 'use strict';
