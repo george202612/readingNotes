@@ -849,7 +849,7 @@ Money
 </tr>
 <tr class="even">
 <td>IRA, 401(k)</td>
-<td>US retirement accounts. In a traditional one, nothing is taxed until you take it out. In a Roth, you pay the tax before the money goes in, and none later.</td>
+<td>US retirement accounts. In a traditional one, nothing is taxed until you take it out. In a Roth, you pay the tax before the money goes in, and qualified withdrawals are tax-free (<a href="#t42">takeaway 42</a>).</td>
 </tr>
 </tbody>
 </table></div>
@@ -7360,7 +7360,7 @@ Years
 </tr>
 </tbody>
 </table></div>
-<p>One month proves nothing, of course. Over all the months, the results are below. Each of my tests starts as early as the data allow, in the first month with a full year of returns behind it. (Only the one for 2017–2026 starts later, with the year the book came out.) The last column uses the signal as described above, with cash subtracted. The figure after ± is its standard error (<a href="#tool2">tool 2</a>).</p>
+<p>One month proves nothing, of course. Over all the months, the results are below. Each of my tests starts as early as the data allow, in the first month with a full year of returns behind it. (Only the one for 2017–2026 starts later, with the year the book came out.) The last column uses the signal as described above, with cash subtracted.</p>
 <div class="tbl"><table style="width:100%;">
 
 <thead>
@@ -7394,19 +7394,19 @@ Years
 <td>US stocks and 10-year Treasuries, month-end prices</td>
 <td>Feb 1963–Dec 2016</td>
 <td class="nw" style="text-align: right;">+0.03%</td>
-<td style="text-align: right;">+0.18% ± 0.25%</td>
+<td class="nw" style="text-align: right;">+0.18%</td>
 </tr>
 <tr class="odd">
 <td>The same, since the book came out</td>
 <td>Jan 2017–Oct 2026</td>
 <td class="nw" style="text-align: right;">+0.38%</td>
-<td style="text-align: right;">+0.70% ± 0.51%</td>
+<td class="nw" style="text-align: right;">+0.70%</td>
 </tr>
 <tr class="even">
 <td>US stocks against other developed markets</td>
 <td>Jul 1991–Oct 2026</td>
 <td class="nw" style="text-align: right;">+0.17%</td>
-<td style="text-align: right;">+0.22% ± 0.13%</td>
+<td class="nw" style="text-align: right;">+0.22%</td>
 </tr>
 </tbody>
 </table></div>
@@ -7512,7 +7512,40 @@ US and other developed stocks
 </div>
 </details>
 </figure>
-<p><strong>Is that more than luck?</strong> To be 95% sure, a gain has to be more than 1.645 standard errors above zero (<a href="#bellcurve">bell curve table</a>). Of the three results in the last column, only the bottom one gets there, and only just: <span class="nb"><math><mrow><mfrac><mn>0.22</mn><mn>0.13</mn></mfrac><mo>=</mo><mn>1.69</mn></mrow></math>.</span> That's weak evidence, because three tests have three chances to be lucky. By luck alone, each one passes 5% of the time. So the chance that at least one of them does is up to <span class="nb"><math><mrow><mn>3</mn><mo>×</mo><mn>5</mn><mtext>%</mtext><mo>=</mo><mn>15</mn><mtext>%</mtext></mrow></math>.</span> The result for 2017–2026, with <span class="nb"><math><mrow><mfrac><mn>0.70</mn><mn>0.51</mn></mfrac><mo>=</mo><mn>1.37</mn></mrow></math>,</span> passes only the easier 90% test of <a href="#t35">takeaway 35</a>, which asks for 1.28. So there may well be a real effect. But it's small, and I can't be sure of it.</p>
+<p><strong>Is that more than luck?</strong> Each gain is a difference between two <em>compound</em> returns, so the test has to be about compound growth too. A compound return comes from the average of <math><mrow><mo lspace="0" rspace="0">ln</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>1</mn><mo>+</mo><mi>r</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow></math> (<a href="#tool1">tool 1</a>). So for each month I take <math><mrow><mo lspace="0" rspace="0">ln</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>1</mn><mo>+</mo><mi>r</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow></math> of the tilted portfolio minus <math><mrow><mo lspace="0" rspace="0">ln</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>1</mn><mo>+</mo><mi>r</mi><mo form="postfix" stretchy="true">)</mo></mrow></mrow></math> of the normal one, and call it <em>d</em>. If both grow equally fast in the long run, the average of <em>d</em> is zero. The standard error of that average is the standard deviation of <em>d</em> divided by the square root of the number of months (<a href="#tool2">tool 2</a>). The table shows the average and the standard deviation of <em>d</em>. The last column is the average divided by its standard error:</p>
+<div class="tbl"><table>
+
+<thead>
+<tr class="header">
+<th>Test, with cash subtracted</th>
+<th style="text-align: right;">Average</th>
+<th style="text-align: right;">Standard deviation</th>
+<th style="text-align: right;">Ratio</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>US stocks and Treasuries, 1963–2016 (647 months)</td>
+<td class="nw" style="text-align: right;">0.0139%</td>
+<td class="nw" style="text-align: right;">0.5363%</td>
+<td class="nw" style="text-align: right;">0.66</td>
+</tr>
+<tr class="even">
+<td>The same, 2017–2026 (118 months)</td>
+<td class="nw" style="text-align: right;">0.0552%</td>
+<td class="nw" style="text-align: right;">0.4608%</td>
+<td class="nw" style="text-align: right;">1.30</td>
+</tr>
+<tr class="odd">
+<td>US stocks against other developed markets, 1991–2026 (424 months)</td>
+<td class="nw" style="text-align: right;">0.0170%</td>
+<td class="nw" style="text-align: right;">0.2186%</td>
+<td class="nw" style="text-align: right;">1.60</td>
+</tr>
+</tbody>
+</table></div>
+<p>The last row, for example, is <math><mfrac><mrow><mn>0.0170</mn><mtext>%</mtext><mo>×</mo><msqrt><mn>424</mn></msqrt></mrow><mrow><mn>0.2186</mn><mtext>%</mtext></mrow></mfrac></math> <span class="nb"><math><mo form="infix" lspace="0">=</mo><mn>1.60</mn></math>.</span></p>
+<p>To be 95% sure, the average has to be more than 1.645 standard errors above zero (<a href="#bellcurve">bell curve table</a>). None of the three gets there. The last one comes closest. But even if the tilt did nothing, luck alone would give a result that good 5.5% of the time. And three tests have three chances to be lucky, so the chance that at least one of them looks that good is up to <span class="nb"><math><mrow><mn>3</mn><mo>×</mo><mn>5.5</mn><mtext>%</mtext><mo>=</mo><mn>16.5</mn><mtext>%</mtext></mrow></math>.</span> The last two pass only the easier 90% test of <a href="#t35">takeaway 35</a>, which asks for 1.28. So there may be a real effect. But it's small, and I can't be sure of it.</p>
 <p><strong>Why long-run data can fool you.</strong> The book's chart starts in 1871, which points to Robert Shiller's long history. Its monthly prices are <em>averages</em> of daily prices. That creates momentum on paper. Suppose a price climbs steadily from $100 to $110 during January, then stays at $110 all February.</p>
 <div class="tbl st"><table class="steps">
 
@@ -8884,6 +8917,26 @@ The six lines with US history
 </tr>
 </tbody>
 </table></div>
+<p><strong>Foreign tax isn't in this table.</strong> VEA and VWO pay tax abroad: 6.46% and 10.93% of their payouts in 2025. That counts as extra dividends for you, and you may get a credit for it (<a href="#income">Part 5</a> has the conditions). At the rates above, with the full credit:</p>
+<div class="tbl"><table>
+<thead>
+<tr class="header">
+<th>Fund</th>
+<th style="text-align: right;">Lost to tax + tax on the extra dividends − credit</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>VEA</td>
+<td style="text-align: right;">0.46% + 0.03% − 0.17% = 0.32%</td>
+</tr>
+<tr class="even">
+<td>VWO</td>
+<td style="text-align: right;">0.45% + 0.05% − 0.25% = 0.25%</td>
+</tr>
+</tbody>
+</table></div>
+<p>With or without the credit, both lose far less than the funds in the IRA. So the placement stays the same.</p>
 <p><strong>Two things this table doesn't show.</strong> <em>Gold</em> pays nothing, but it has a tax rule of its own. The law treats a gold fund as a collectible. If you sell at a gain after more than a year, the rate is your ordinary rate, up to 28%, and not the 15% for shares (<a href="#sources">IRS Topic 409</a>). The fund also sells a little gold each year to pay its fee, and you owe tax on the gain in that small part. I still keep it in the taxable account, because you'll rarely sell it. <em>Municipal bond interest</em> is free of federal income tax, but it still counts when the government works out how much of your Social Security is taxed (IRS Publication 915) and what you pay for Medicare.</p>
 <p><strong>With lower rates</strong> every loss is smaller. At 12% on interest and 0% on qualified dividends, SPHY loses <math><mn>7.54</mn><mtext>%</mtext><mo>×</mo><mn>12</mn><mtext>%</mtext></math> <math><mo form="infix" lspace="0">=</mo><mn>0.90</mn><mtext>%</mtext></math> and VEA <math><mn>2.66</mn><mtext>%</mtext><mo>×</mo><mn>0.3371</mn><mo>×</mo><mn>12</mn><mtext>%</mtext></math> <span class="nb"><math><mo form="infix" lspace="0">=</mo><mn>0.11</mn><mtext>%</mtext></math>,</span> where 0.3371 is the part that isn't qualified. But the bond funds and DBMF are still at the top, in the same order, so the same funds belong in the IRA.</p>
 <p><strong>With a state tax</strong> the order can change a little. States don't tax the interest on Treasuries, which SCHP holds. They do tax the other interest here, and most of what VTEB pays. At a state rate of 8%, for example, interest is taxed at <span class="nb"><math><mrow><mn>22</mn><mtext>%</mtext><mo>+</mo><mn>8</mn><mtext>%</mtext><mo>=</mo><mn>30</mn><mtext>%</mtext></mrow></math>.</span> SPHY then loses <math><mn>7.54</mn><mtext>%</mtext><mo>×</mo><mn>30</mn><mtext>%</mtext></math> <span class="nb"><math><mo form="infix" lspace="0">=</mo><mn>2.26</mn><mtext>%</mtext></math>,</span> VWOB 1.87%, VCIT 1.52%, DBMF 1.50% and BNDX 1.39%, while SCHP stays at 1.12%. So SCHP falls behind DBMF and BNDX.</p>
@@ -9024,8 +9077,9 @@ The six lines with US history
 </table></div>
 <p>The plan saves <math><mn>0.6240</mn><mtext>%</mtext><mo>−</mo><mn>0.4990</mn><mtext>%</mtext></math> <math><mo form="infix" lspace="0">=</mo><mn>0.1250</mn><mtext>%</mtext></math> of the portfolio a year, $12.50 for each $10,000. (The totals were added up before rounding, so the last digit can differ from the sum of the rows.) The real bill can be lower, because the first part of everyone's income is taxed at 0%, 10% and 12%.</p>
 <p>DBMF goes in ahead of VCIT and SCHP, although last year it cost slightly less in tax. It fits the room left in the IRA exactly, and its payouts can jump (9.6% in 2021). With a bigger IRA, VCIT and SCHP would go in next. If your state taxes interest at more than about 2%, BNDX goes in before SCHP.</p>
-<p>Foreign stock funds have one more reason to stay in the taxable account. You can claim a credit for the foreign taxes they pay (IRS Publication 514). In an IRA you'd lose it.</p>
-<p><strong>Caveats.</strong> An ordinary IRA is only tax-<em>deferred</em>: you'll pay income tax when you withdraw. A Roth is truly tax-free. If you have both, it matters little which of the two holds what. Suppose withdrawals are taxed at 22% and an investment doubles:</p>
+<p>Foreign stock funds have one more reason to stay in the taxable account. There you can claim a credit for the foreign taxes they pay, within limits (IRS Publication 514). In an IRA you'd lose it.</p>
+<p><strong>Caveats.</strong> An ordinary IRA is only tax-<em>deferred</em>: you'll pay income tax when you withdraw. With a Roth you've paid the tax already. What you put in yourself generally comes out tax-free at any time. The growth is tax-free only in a <em>qualified</em> withdrawal: usually from age 59½, and at least five years after your first Roth contribution (IRS Publication 590-B). Below I assume qualified withdrawals.</p>
+<p><strong>Is a Roth the better place for fast growth?</strong> Start with the same money before tax, $100. Withdrawals from the ordinary IRA are taxed at 22%, and an investment doubles:</p>
 <div class="tbl"><table>
 <thead>
 <tr class="header">
@@ -9080,7 +9134,36 @@ The six lines with US history
 </tr>
 </tbody>
 </table></div>
-<p>So fast growth is no reason to choose the Roth. I'd still put bonds in the ordinary IRA and stocks in the Roth, for another reason. From age 73 (75 if you were born in 1960 or later) you must withdraw a share of the ordinary IRA every year (<a href="#ira">US rules</a>). If it grows more slowly, those taxed withdrawals stay smaller.</p>
+<p>So fast growth is no reason to pay into one rather than the other.</p>
+<p><strong>If you already have both, it does matter which one holds the stocks.</strong> Say each account holds $100. You own $100 of stocks and $100 of bonds, and the bonds don't move. This is what you can spend at the end:</p>
+<div class="tbl"><table>
+<thead>
+<tr class="header">
+<th>Stocks are in</th>
+<th style="text-align: right;">You can spend</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>the Roth, and they double</td>
+<td style="text-align: right;">$200 + $100 × 0.78 = $278</td>
+</tr>
+<tr class="even">
+<td>the ordinary IRA, and they double</td>
+<td style="text-align: right;">$200 × 0.78 + $100 = $256</td>
+</tr>
+<tr class="odd">
+<td>the Roth, and they halve</td>
+<td style="text-align: right;">$50 + $100 × 0.78 = $128</td>
+</tr>
+<tr class="even">
+<td>the ordinary IRA, and they halve</td>
+<td style="text-align: right;">$50 × 0.78 + $100 = $139</td>
+</tr>
+</tbody>
+</table></div>
+<p>In the Roth, all $100 of the stocks are yours. In the ordinary IRA only $78 are, and the rest belongs to the IRS. So stocks in the Roth are simply a bolder mix: you win more and lose more. To compare fairly, count each dollar in the ordinary IRA as 78 cents when you work out your share of stocks.</p>
+<p>With that done, I'd put bonds in the ordinary IRA and stocks in the Roth, for another reason. From age 73 (75 if you were born in 1960 or later) you must withdraw a share of the ordinary IRA every year (<a href="#ira">US rules</a>). If it grows more slowly, those taxed withdrawals stay smaller.</p>
 <h2 id="chapters-17-18-and-the-epilogue-upkeep-repair-and-staying-the-course">Chapters 17, 18 and the Epilogue: upkeep, repair, and staying the course</h2>
 <h3 class="take" id="t43">43. Do your upkeep once a year, in a fixed order</h3>
 <p class="do"><strong>What to do.</strong> Choose one month, not December, and follow the same steps every year.</p>
@@ -9827,7 +9910,7 @@ Range from pure chance
 </tr>
 </tbody>
 </table></div>
-<p><strong>The yearly tilt was lucky with its month.</strong> It resets every February, and gained 0.33 points a year over plain yearly rebalancing (7.76% against 7.43%). When I tried all twelve months, February and July came out best, and April worst with −0.10. The average is 0.20 points, with a standard error of 0.18 (<a href="#tool2">tool 2</a>). So this gain could be luck too.</p>
+<p><strong>The yearly tilt was lucky with its month.</strong> It resets every February, and gained 0.33 points a year over plain yearly rebalancing (7.76% against 7.43%). When I tried all twelve months, February and July came out best, and April worst with −0.10. The average is 0.20 points. By the test of <a href="#t31">takeaway 31</a> that is only 1.05 standard errors above zero, so this gain could be luck too.</p>
 <figure class="viz" data-chart="share">
 <figcaption>
 <span class="t">Left alone, a careful portfolio turned into a bold one</span><span class="s">Share of the portfolio in US stocks at the end of each February, and of October 2026. It was set to 29% at the start of February 1963.</span>
@@ -11849,7 +11932,7 @@ All correlations between the 11 funds, five years of weekly returns
 <li><strong>The bond funds make the difference.</strong> Go from four funds to 11 in two steps, with the last column of the first table. Split VT into three stock funds, and the gain rises from 0.18% to 0.19%. Then split BNDW into six bond funds, and it falls to 0.14%. That's because emerging-market and high-yield bonds move with stocks: their correlations with VTI are 0.56 and 0.75, against 0.25 for BNDW.</li>
 <li><strong>The book expects more from splitting.</strong> Its table in <a href="#t23">takeaway 23</a> promises up to 0.24% a year on the stock part of the money and 0.12% on the bond part. On the whole portfolio that is <math><mn>0.24</mn><mtext>%</mtext><mo>×</mo><mn>23.6</mn><mtext>%</mtext><mo>+</mo><mn>0.12</mn><mtext>%</mtext><mo>×</mo><mn>68.0</mn><mtext>%</mtext></math> <math><mo form="infix" lspace="0">=</mo><mn>0.14</mn><mtext>%</mtext></math> a year in favour of the plan. So the two estimates point in opposite directions, and both are small.</li>
 </ul>
-<p><strong>So why 11 funds?</strong> For things the score can't see. Munis save tax if your top rate is above 18.5% (<a href="#munis">worked out below</a>). TIPS protect you from inflation. BNDW holds neither. And the stocks depend less on one country: the US has 20% of their risk weight, where VT has 62% of its money there (<a href="#t27">takeaway 27</a>).</p>
+<p><strong>So why 11 funds?</strong> For things the score can't see. Munis save tax if the interest would otherwise be taxed at more than 18.5% (<a href="#munis">worked out below</a>). TIPS protect you from inflation. BNDW holds neither. And the stocks depend less on one country: the US has 20% of their risk weight, where VT has 62% of its money there (<a href="#t27">takeaway 27</a>).</p>
 <p><strong>If 11 funds feels like too many, hold four:</strong> VT, BNDW, GLDM and DBMF at about 23%, 71%, 2% and 4%. You'd lose the three things above, but no diversification that I can measure, and you'd have far fewer funds to look after. Put DBMF in the IRA (about 3.5% of the whole portfolio, reserve included) and fill the rest of it with BNDW (about 16.5%), because their income is taxed at the full rate (<a href="#t42">takeaway 42</a>). The rest goes in the taxable account. The weights come from the same rule as before, risk weight ÷ volatility:</p>
 <div class="tbl"><table>
 <thead>
@@ -12286,6 +12369,40 @@ All correlations between the 11 funds, five years of weekly returns
 </tbody>
 </table></div>
 <p><em>The first part of everyone's income is taxed at 0%, 10% and 12%, so the real bill can be lower. State tax comes on top. So does an extra 3.8% federal tax if your income is above $200,000 (single) or $250,000 (a couple). You pay it on your investment income or on the part of your income above that limit, whichever is smaller (<a href="#sources">IRS Topic 559</a>). The IRA pays out nothing here. The income of VWOB, SPHY and DBMF stays inside: <math><mn>0.7215</mn><mtext>%</mtext><mo>+</mo><mn>0.3393</mn><mtext>%</mtext><mo>+</mo><mn>0.1950</mn><mtext>%</mtext></math> <math><mo form="infix" lspace="0">=</mo><mn>1.2558</mn><mtext>%</mtext></math> of the portfolio a year. (<a href="#t41">Takeaway 41</a> works out each one.)</em></p>
+<p><strong>The foreign tax credit is left out of these sums.</strong> VEA and VWO pay tax abroad. In a taxable account you may get it back as a credit. Here is what it adds with the rates of 22% and 15%:</p>
+<div class="tbl st"><table class="steps">
+
+<thead>
+<tr class="header">
+<th>#</th>
+<th>Step</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td class="n">1</td>
+<td class="s"><math><mn>0.3458</mn><mtext>%</mtext><mo>×</mo><mn>6.46</mn><mtext>%</mtext></math> <math><mo form="infix" lspace="0">+</mo><mn>0.1369</mn><mtext>%</mtext><mo>×</mo><mn>10.93</mn><mtext>%</mtext></math> <math><mo form="infix" lspace="0">=</mo><mn>0.0373</mn><mtext>%</mtext></math></td>
+<td class="w">The foreign tax that VEA and VWO paid for you: income × Vanguard's percentages for 2025. It counts as extra dividends on your tax return.</td>
+</tr>
+<tr class="even">
+<td class="n">2</td>
+<td class="s"><math><mn>0.0223</mn><mtext>%</mtext><mo>×</mo><mn>17.36</mn><mtext>%</mtext></math> <math><mo form="infix" lspace="0">+</mo><mn>0.0150</mn><mtext>%</mtext><mo>×</mo><mn>19.58</mn><mtext>%</mtext></math> <math><mo form="infix" lspace="0">=</mo><mn>0.0068</mn><mtext>%</mtext></math></td>
+<td class="w">The US tax on those extra dividends, at the rates of <a href="#t42">takeaway 42</a></td>
+</tr>
+<tr class="odd">
+<td class="n">3</td>
+<td class="s"><math><mn>0.0373</mn><mtext>%</mtext><mo>−</mo><mn>0.0068</mn><mtext>%</mtext></math> <math><mo form="infix" lspace="0">=</mo><mn>0.0305</mn><mtext>%</mtext></math></td>
+<td class="w">What you gain if you can use the whole credit</td>
+</tr>
+<tr class="even">
+<td class="n">4</td>
+<td class="s"><math><mn>0.4394</mn><mtext>%</mtext><mo>+</mo><mn>0.0305</mn><mtext>%</mtext></math> <math><mo form="infix" lspace="0">=</mo><mn>0.4699</mn><mtext>%</mtext></math></td>
+<td class="w">Left over each year with the full credit</td>
+</tr>
+</tbody>
+</table></div>
+<p>That is about $3.05 a year for each $10,000 in the portfolio. How much of the credit you can use depends on you. You must have held the shares for at least 16 days around each dividend. And once your foreign tax is above $300 a year ($600 for a couple filing jointly), the credit can't be more than the US tax on your foreign income. That can matter at low rates. (Your Form 1099-DIV has the real figures. Its box 1a already includes the foreign tax, so don't add it twice.) All other sums on this page leave out both the credit and the extra dividends.</p>
 <p>So spending of 2% is covered from the taxable account alone, at today's yields and with either pair of rates. That matters to anyone under 59½, when IRA withdrawals usually carry a 10% extra tax.</p>
 <p><strong>This depends on yields staying up.</strong> The same shares of the same funds, without the reserve, would have paid 2.7% of the portfolio in 2025, but only about 1.3% in 2020, when yields were very low. (For past years I took each payout as a share of the price on the day before, and added up the year.)</p>
 <div class="tbl"><table>
@@ -12442,7 +12559,7 @@ All correlations between the 11 funds, five years of weekly returns
 </table></div>
 <p>So with 3% inflation the payouts fall behind after about 13 years. With today's expected inflation of 2.16%, it takes 22. At the lower rates of 12% and 0% they keep up for 24 years with 3% inflation, and for more than 50 with 2.16%. Falling behind isn't a failure of the plan. It means you then sell a little each year, as <a href="#t5">takeaway 5</a> explains.</p>
 <h3 id="munis">Municipal bonds or Treasuries?</h3>
-<p>It depends on your top bracket. VTEB's duration is 7.3 years (<a href="#t29">takeaway 29</a>), so compare it with a seven-year Treasury, which yields 4.92%. VTEB yields 4.01%. (That is the official yield of the mutual fund with the same portfolio, 3.97%, plus the 0.04% that VTEB charges less.) In the 22% bracket you keep 78% of the Treasury's interest: <math><mn>4.92</mn><mtext>%</mtext><mo>×</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>1</mn><mo>−</mo><mn>0.22</mn><mo form="postfix" stretchy="true">)</mo></mrow></math> <span class="nb"><math><mo form="infix" lspace="0">=</mo><mn>3.84</mn><mtext>%</mtext></math>.</span></p>
+<p>It depends on how much tax you'd pay on the interest. VTEB's duration is 7.3 years (<a href="#t29">takeaway 29</a>), so compare it with a seven-year Treasury, which yields 4.92%. VTEB yields 4.01%. (That is the official yield of the mutual fund with the same portfolio, 3.97%, plus the 0.04% that VTEB charges less.) If all of the interest is taxed at 22%, you keep 78% of the Treasury's: <math><mn>4.92</mn><mtext>%</mtext><mo>×</mo><mrow><mo form="prefix" stretchy="true">(</mo><mn>1</mn><mo>−</mo><mn>0.22</mn><mo form="postfix" stretchy="true">)</mo></mrow></math> <span class="nb"><math><mo form="infix" lspace="0">=</mo><mn>3.84</mn><mtext>%</mtext></math>.</span></p>
 <div class="tbl"><table>
 <thead>
 <tr class="header">
@@ -12479,7 +12596,7 @@ All correlations between the 11 funds, five years of weekly returns
 </tr>
 </tbody>
 </table></div>
-<p>At which bracket <math><mi>b</mi></math> are they equal?</p>
+<p>At which rate <math><mi>b</mi></math> are they equal?</p>
 <div class="tbl st"><table class="steps">
 
 <thead>
@@ -12540,7 +12657,50 @@ All correlations between the 11 funds, five years of weekly returns
 </tr>
 </tbody>
 </table></div>
-<p>So the choice depends on your own top rate. If it's above 18.5%, hold munis. If it's below, hold a Treasury fund of about the same duration in that slot. Work out the rate with the Treasury interest included, because that interest can itself lift the top part of your income into the next bracket.</p>
+<p><strong>Your top bracket alone can mislead you.</strong> The sums above tax all of the interest at one rate. But the interest can start in one bracket and end in the next. Suppose you put $50,000 in this slot, and your taxable income before that is $2,000 below the top of the 12% bracket:</p>
+<div class="tbl st"><table class="steps">
+
+<thead>
+<tr class="header">
+<th>#</th>
+<th>Step</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td class="n">1</td>
+<td class="s"><math><mtext>$</mtext><mn>50,000</mn><mo>×</mo><mn>4.92</mn><mtext>%</mtext></math> <math><mo form="infix" lspace="0">=</mo><mtext>$</mtext><mn>2,460</mn></math></td>
+<td class="w">The Treasury's interest. The first $2,000 is taxed at 12%, and the other $460 at 22%.</td>
+</tr>
+<tr class="even">
+<td class="n">2</td>
+<td class="s"><math><mtext>$</mtext><mn>2,000</mn><mo>×</mo><mn>12</mn><mtext>%</mtext><mo>+</mo><mtext>$</mtext><mn>460</mn><mo>×</mo><mn>22</mn><mtext>%</mtext></math> <math><mo form="infix" lspace="0">=</mo><mtext>$</mtext><mn>341.20</mn></math></td>
+<td class="w">The extra tax</td>
+</tr>
+<tr class="odd">
+<td class="n">3</td>
+<td class="s"><math><mtext>$</mtext><mn>2,460</mn><mo>−</mo><mtext>$</mtext><mn>341.20</mn></math> <math><mo form="infix" lspace="0">=</mo><mtext>$</mtext><mn>2,118.80</mn></math></td>
+<td class="w">What you keep</td>
+</tr>
+<tr class="even">
+<td class="n">4</td>
+<td class="s"><math><mtext>$</mtext><mn>50,000</mn><mo>×</mo><mn>4.01</mn><mtext>%</mtext></math> <math><mo form="infix" lspace="0">=</mo><mtext>$</mtext><mn>2,005</mn></math></td>
+<td class="w">What the muni fund pays, free of federal tax</td>
+</tr>
+<tr class="odd">
+<td class="n">5</td>
+<td class="s"><math><mtext>$</mtext><mn>2,118.80</mn><mo>−</mo><mtext>$</mtext><mn>2,005</mn></math> <math><mo form="infix" lspace="0">=</mo><mtext>$</mtext><mn>113.80</mn></math></td>
+<td class="w">The Treasury wins by this much, although your top bracket is now 22%</td>
+</tr>
+<tr class="even">
+<td class="n">6</td>
+<td class="s"><math><mfrac><mrow><mtext>$</mtext><mn>341.20</mn></mrow><mrow><mtext>$</mtext><mn>2,460</mn></mrow></mfrac></math> <math><mo form="infix" lspace="0">=</mo><mn>13.87</mn><mtext>%</mtext></math></td>
+<td class="w">The average rate on the extra interest, which is below 18.5%</td>
+</tr>
+</tbody>
+</table></div>
+<p>So compare your whole tax bill under each choice. Divide the extra tax by the Treasury's interest. If the result is above 18.5%, hold munis. If it's below, hold a Treasury fund of about the same duration in that slot. Count every effect: the extra interest can also push some of your qualified dividends from the 0% rate to 15%.</p>
 <p>States matter too. They don't tax Treasury interest, but they do tax most of what VTEB pays. So a high state income tax favours Treasuries or your own state's muni fund. And the higher your federal bracket is, the more munis save.</p>
 <h2 id="setup">Setting it up</h2>
 <ol type="1">
@@ -12817,7 +12977,7 @@ All 15 trades of the replay
 </tr>
 </tbody>
 </table></div>
-<p>Only VEA has left its zone. How much do you buy? The year's leftover cash (<a href="#income">worked out above</a>) isn't in the table yet. It belongs to the portfolio too, so count it first. Everything is in percent of the portfolio before the fall. With tax at 22% and 15%:</p>
+<p>Only VEA has left its zone. How much do you buy? The year's leftover cash (<a href="#income">worked out above</a>, without the foreign tax credit) isn't in the table yet. It belongs to the portfolio too, so count it first. Everything is in percent of the portfolio before the fall. With tax at 22% and 15%:</p>
 <div class="tbl st"><table class="steps">
 
 <thead>
@@ -12877,10 +13037,12 @@ All 15 trades of the replay
 <p><em>(The book is British, and this part is mine.)</em></p>
 <ul>
 <li><strong>A 401(k) may not offer the three funds I put there.</strong> Most have a short menu. Once you've left that employer you can usually move the money to an IRA without tax. Ask for a <em>direct rollover</em>, and check the next point first.</li>
-<li><strong>Before 59½,</strong> withdrawals usually cost 10% extra on top of income tax. Two exceptions matter here: a fixed schedule of payments, and money in the 401(k) of an employer you left at 55 or later. A rollover to an IRA gives up the second one.</li>
+<li><strong>Before 59½,</strong> withdrawals usually cost 10% extra on top of income tax. Two exceptions matter here, and both have strict conditions. They are the next two points.</li>
+<li><strong>Exception 1: payments spread over your life expectancy.</strong> The IRS calls them "substantially equal periodic payments". You must work out the amount with one of its three methods. Equal withdrawals of your own choosing don't count. From a 401(k), the payments can start only after you've left that employer. Then you mustn't change them, or take anything extra from that account, until you're 59½ or until five years after the first payment, whichever comes later. If you start at 57, that means until 62. If you break the rule, you generally owe the 10% on the earlier payments as well, plus interest (<a href="#sources">IRS questions and answers</a>). Get advice before you start.</li>
+<li><strong>Exception 2: you left your job at 55 or later.</strong> What counts is the calendar year. If you leave in March and turn 55 in November of the same year, you qualify. The exception covers only the 401(k) of the employer you left. A rollover to an IRA gives it up.</li>
 <li><strong>From age 73</strong> (75 if you were born in 1960 or later), you must withdraw a minimum each year from a traditional IRA. Move the money to the taxable account and buy whatever is below target there.</li>
-<li><strong>A traditional IRA isn't all yours.</strong> At a 22% tax rate, each $100 in it is worth $78 to you. The test in <a href="#fifty">Part 6</a> counts it that way. A Roth IRA is all yours.</li>
-<li><strong>Foreign taxes come back to you in the taxable account.</strong> VEA and VWO pay some foreign tax, and you can claim a credit for it. In an IRA the credit is lost, which is one more reason to keep them out of it.</li>
+<li><strong>A traditional IRA isn't all yours.</strong> At a 22% tax rate, each $100 in it is worth $78 to you. The test in <a href="#fifty">Part 6</a> counts it that way. A Roth IRA is all yours, if the withdrawal is qualified (<a href="#t42">takeaway 42</a>).</li>
+<li><strong>You may get foreign taxes back in the taxable account.</strong> VEA and VWO pay some foreign tax, and you can claim a credit for it, within limits (<a href="#income">worked out above</a>). In an IRA there is no credit, which is one more reason to keep them out of it.</li>
 <li><strong>Leave your winners to your heirs if you can.</strong> Under current law, the cost basis of shares in a taxable account is reset to their value when you die, so the gain is never taxed. Money in a traditional IRA doesn't get this.</li>
 </ul>
 <h1 id="fifty">Part 6. Does the money last 50 years?</h1>
@@ -15582,7 +15744,7 @@ All 50 years from 1937
 <h2 id="sources">Sources</h2>
 <p><strong>The book.</strong> Robert Carver, <em>Smart Portfolios: A practical guide to building and maintaining intelligent investment portfolios</em>, Harriman House, 2017.</p>
 <p><strong>Yields.</strong> <a href="https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&amp;field_tdr_date_value=2026" rel="noopener" target="_blank">Treasury yield curve</a> and <a href="https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_real_yield_curve&amp;field_tdr_date_value=2026" rel="noopener" target="_blank">inflation-protected yields</a>, US Treasury. <a href="https://live.euronext.com/en/financial-news/global-central-banks-enter-2027-different-hike-speeds" rel="noopener" target="_blank">ECB and Bank of Japan rates</a>, Euronext. <a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html" rel="noopener" target="_blank">Euro exchange rates since 1999</a>, European Central Bank (for the test of currency hedging).</p>
-<p><strong>Tax.</strong> <a href="https://www.irs.gov/pub/irs-drop/rp-26-35.pdf" rel="noopener" target="_blank">Revenue Procedure 2026-35</a> (the 2027 standard deduction and the limits of the 0% capital gains bracket) · <a href="https://www.irs.gov/publications/p550" rel="noopener" target="_blank">Publication 550</a> (reinvested dividends, wash sales) and <a href="https://www.irs.gov/pub/irs-drop/rr-08-05.pdf" rel="noopener" target="_blank">Revenue Ruling 2008-5</a> (wash sales and IRAs) · <a href="https://www.irs.gov/taxtopics/tc557" rel="noopener" target="_blank">Topic 557</a> and <a href="https://www.irs.gov/taxtopics/tc558" rel="noopener" target="_blank">Topic 558</a> (withdrawals before 59½) · <a href="https://www.irs.gov/retirement-plans/plan-participant-employee/rollovers-of-retirement-plan-and-ira-distributions" rel="noopener" target="_blank">Rollovers</a> · <a href="https://www.irs.gov/taxtopics/tc409" rel="noopener" target="_blank">Topic 409</a> (28% rate on collectibles) · <a href="https://www.irs.gov/taxtopics/tc559" rel="noopener" target="_blank">Topic 559</a> (the extra 3.8%) · <a href="https://www.irs.gov/publications/p514" rel="noopener" target="_blank">Publication 514</a> (foreign taxes paid by funds) and <a href="https://www.law.cornell.edu/uscode/text/26/853" rel="noopener" target="_blank">section 853 of the tax code</a> (only a fund with more than half its money abroad can pass the credit on) · <a href="https://www.irs.gov/publications/p915" rel="noopener" target="_blank">Publication 915</a> (which income makes Social Security taxable) · <a href="https://secure.ssa.gov/poms.nsf/lnx/0601101010" rel="noopener" target="_blank">Medicare premiums and income</a>, Social Security Administration · <a href="https://www.irs.gov/publications/p551" rel="noopener" target="_blank">Publication 551</a> (inherited shares) · <a href="https://www.irs.gov/retirement-plans/retirement-plan-and-ira-required-minimum-distributions-faqs" rel="noopener" target="_blank">Required withdrawals</a></p>
+<p><strong>Tax.</strong> <a href="https://www.irs.gov/pub/irs-drop/rp-26-35.pdf" rel="noopener" target="_blank">Revenue Procedure 2026-35</a> (the 2027 standard deduction and the limits of the 0% capital gains bracket) · <a href="https://www.irs.gov/publications/p550" rel="noopener" target="_blank">Publication 550</a> (reinvested dividends, wash sales) and <a href="https://www.irs.gov/pub/irs-drop/rr-08-05.pdf" rel="noopener" target="_blank">Revenue Ruling 2008-5</a> (wash sales and IRAs) · <a href="https://www.irs.gov/taxtopics/tc557" rel="noopener" target="_blank">Topic 557</a> and <a href="https://www.irs.gov/taxtopics/tc558" rel="noopener" target="_blank">Topic 558</a> (withdrawals before 59½), with the IRS pages on <a href="https://www.irs.gov/retirement-plans/substantially-equal-periodic-payments" rel="noopener" target="_blank">payments over your life expectancy</a> and on <a href="https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-exceptions-to-tax-on-early-distributions" rel="noopener" target="_blank">all the exceptions</a> · <a href="https://www.irs.gov/publications/p590b" rel="noopener" target="_blank">Publication 590-B</a> (withdrawals from a Roth) · <a href="https://www.irs.gov/retirement-plans/plan-participant-employee/rollovers-of-retirement-plan-and-ira-distributions" rel="noopener" target="_blank">Rollovers</a> · <a href="https://www.irs.gov/taxtopics/tc409" rel="noopener" target="_blank">Topic 409</a> (28% rate on collectibles) · <a href="https://www.irs.gov/taxtopics/tc559" rel="noopener" target="_blank">Topic 559</a> (the extra 3.8%) · <a href="https://www.irs.gov/publications/p514" rel="noopener" target="_blank">Publication 514</a> (foreign taxes paid by funds) and <a href="https://www.law.cornell.edu/uscode/text/26/853" rel="noopener" target="_blank">section 853 of the tax code</a> (only a fund with more than half its money abroad can pass the credit on) · <a href="https://www.irs.gov/publications/p915" rel="noopener" target="_blank">Publication 915</a> (which income makes Social Security taxable) · <a href="https://secure.ssa.gov/poms.nsf/lnx/0601101010" rel="noopener" target="_blank">Medicare premiums and income</a>, Social Security Administration · <a href="https://www.irs.gov/publications/p551" rel="noopener" target="_blank">Publication 551</a> (inherited shares) · <a href="https://www.irs.gov/retirement-plans/retirement-plan-and-ira-required-minimum-distributions-faqs" rel="noopener" target="_blank">Required withdrawals</a></p>
 <p><strong>Funds.</strong> Vanguard: <a href="https://advisors.vanguard.com/investments/bidaskspread" rel="noopener" target="_blank">spreads</a>, <a href="https://investor.vanguard.com/investment-products/etfs/profile/bndx" rel="noopener" target="_blank">BNDX</a>, <a href="https://investor.vanguard.com/investment-products/etfs/profile/vteb" rel="noopener" target="_blank">VTEB</a>, <a href="https://investor.vanguard.com/investment-products/etfs/profile/vwob" rel="noopener" target="_blank">VWOB</a>, <a href="https://investor.vanguard.com/investment-products/etfs/profile/vcit" rel="noopener" target="_blank">VCIT</a>, fact sheets for <a href="https://fund-docs.vanguard.com/F0936.pdf" rel="noopener" target="_blank">VEA</a>, <a href="https://fund-docs.vanguard.com/F3141.pdf" rel="noopener" target="_blank">VT</a>, <a href="https://fund-docs.vanguard.com/F0964.pdf" rel="noopener" target="_blank">VWO</a> and <a href="https://fund-docs.vanguard.com/F3061.pdf" rel="noopener" target="_blank">BNDW</a>, <a href="https://investor.vanguard.com/investor-resources-education/taxes/qdi-yearend-qualified-dividend-income" rel="noopener" target="_blank">qualified dividends</a> and <a href="https://investor.vanguard.com/content/dam/retail/us/en/pdfs/taxes/ftcws-012026.pdf" rel="noopener" target="_blank">foreign tax</a>, <a href="https://investor.vanguard.com/investor-resources-education/etfs/what-is-an-etf" rel="noopener" target="_blank">turning a mutual fund into its ETF</a> · BlackRock: <a href="https://www.blackrock.com/us/individual/products/259622/HEFA" rel="noopener" target="_blank">HEFA</a> (hedged foreign stocks) · State Street: <a href="https://www.ssga.com/us/en/intermediary/etfs/state-street-spdr-portfolio-high-yield-bond-etf-sphy" rel="noopener" target="_blank">SPHY</a>, <a href="https://www.ssga.com/us/en/intermediary/etfs/spdr-gold-minishares-trust-gldm" rel="noopener" target="_blank">GLDM</a>, <a href="https://www.ssga.com/us/en/intermediary/etfs/state-street-spdr-portfolio-developed-world-ex-us-etf-spdw" rel="noopener" target="_blank">SPDW</a> and its <a href="https://www.ssga.com/us/en/intermediary/library-content/products/fund-data/etfs/us/holdings-daily-us-en-spdw.xlsx" rel="noopener" target="_blank">holdings</a>, <a href="https://www.ssga.com/library-content/products/fund-data/etfs/us/holdings-daily-us-en-spy.xlsx" rel="noopener" target="_blank">S&amp;P 500 holdings</a> · <a href="https://www.dbmf.com/" rel="noopener" target="_blank">DBMF</a> · mutual fund fees: Schwab's research pages, for example <a href="https://www.schwab.wallst.com/Prospect/Research/mutualfunds/summary.asp?symbol=vtsax" rel="noopener" target="_blank">the one on VTSAX</a> (Vanguard also has <a href="https://investor.vanguard.com/investment-products/mutual-funds/profile/vtsax" rel="noopener" target="_blank">a page on it</a>) · SCHP's fee, yield and duration: <a href="https://www.schwab.wallst.com/Prospect/Research/etfs/summary.asp?symbol=SCHP" rel="noopener" target="_blank">Schwab's research page on SCHP</a> · South Korea: developed for FTSE (VEA's fact sheet above), and still emerging in MSCI's review of <a href="https://www.koreatimes.co.kr/economy/20260624/seoul-to-continue-push-for-msci-developed-market-status-bid-after-remaining-in-emerging-category" rel="noopener" target="_blank">June 2026</a> · payouts of the past 12 months: the fund pages of stockanalysis.com on 16 December 2026, for example <a href="https://stockanalysis.com/etf/vti/" rel="noopener" target="_blank">VTI</a></p>
 <p><strong>Brokers.</strong> <a href="https://www.schwab.com/mutual-funds/costs-fees" rel="noopener" target="_blank">Schwab's mutual fund charges</a> · <a href="https://www.fidelity.com/trading/commissions-margin" rel="noopener" target="_blank">Fidelity's charges</a> and its <a href="https://www.fidelity.com/bin-public/060_www_fidelity_com/documents/noindex/service-fee-eligible-ETFs.pdf" rel="noopener" target="_blank">list of ETFs with a purchase fee</a> · <a href="https://investor.vanguard.com/client-benefits/investment-fees/compare-fees" rel="noopener" target="_blank">Vanguard's comparison of broker charges</a> and its <a href="https://investor.vanguard.com/content/dam/retail/us/en/pdfs/dollar-based-trading-and-recurring-transactions-terms.pdf" rel="noopener" target="_blank">recurring-transaction terms</a></p>
 <p><strong>Mutual funds and ETFs.</strong> <a href="https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/mutual-fund-conversion-exchange-traded-fund" rel="noopener" target="_blank">Investor.gov on taxes</a> · <a href="https://www.govinfo.gov/content/pkg/FR-2026-03-20/pdf/2026-05473.pdf" rel="noopener" target="_blank">SEC order on ETF share classes, Federal Register</a> · <a href="https://public-inspection.federalregister.gov/2026-11997.pdf" rel="noopener" target="_blank">SEC order on the smallest price step</a> (one cent until November 2027 at least)</p>
